@@ -26,8 +26,8 @@ jobs:
       - name: Use the barrel imports
         if: matrix.variant == 'base'
         run: |
-          git fetch --depth=1 origin 41553654
-          git checkout 41553654 -- packages
+          git fetch --depth=1 origin 41553654172ef4712283c691a609d2c51ce927c2
+          git checkout 41553654172ef4712283c691a609d2c51ce927c2 -- packages
 
       - name: Drop tests that mock the barrel
         run: git grep -l "vi.mock('@n8n/design-system'" -- packages | xargs rm -f
