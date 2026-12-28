@@ -1,0 +1,50 @@
+# Times editor-ui's unit tests and production build with and without the @n8n/design-system barrel.
+# The last commit rewrites barrel imports to direct paths; the base variant restores the commit before it.
+# Test files that vi.mock the barrel are deleted in both variants, because the rewrite bypasses those mocks.
+name: Bench design-system barrel
+
+on:
+  push:
+    branches: [bench/no-ds-barrel]
+  workflow_dispatch:
+
+jobs:
+  bench:
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [base, direct]
+        task: [test-1, test-2, test-3, test-4, build]
+    name: ${{ matrix.variant }} ${{ matrix.task }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Use the barrel imports
+        if: matrix.variant == 'base'
+        run: git checkout HEAD~1 -- packages
+
+      - name: Drop tests that mock the barrel
+        run: git grep -l "vi.mock('@n8n/design-system'" -- packages | xargs rm -f
+
+      - name: Install and build editor-ui's dependencies
+        uses: ./.github/actions/setup-nodejs
+        with:
+          build-command: pnpm turbo run build build:test-tooling --filter=n8n-editor-ui^...
+
+      - name: Run ${{ matrix.task }}
+        working-directory: packages/frontend/editor-ui
+        run: |
+          task="${{ matrix.task }}"
+          case "$task" in
+            build) cmd=(pnpm build) ;;
+            *) cmd=(pnpm exec vitest run --shard=${task#test-}/4) ;;
+          esac
+          start=$(date +%s); status=0
+          "${cmd[@]}" > out.log 2>&1 || status=$?
+          secs=$(( $(date +%s) - start ))
+          summary=$(grep -aE "Test Files|^ +Tests " out.log | tr -s ' ' | tr '\n' ';')
+          echo "::notice title=${{ matrix.variant }} ${{ matrix.task }}::${secs} s, exit ${status}. ${summary}"
+          tail -40 out.log
