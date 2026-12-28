@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        variant: [base, direct]
+        variant: [base] # direct already measured in run 52368217128
         task: [test-1, test-2, test-3, test-4, build]
         run: [1, 2]
     name: ${{ matrix.variant }} ${{ matrix.task }} run ${{ matrix.run }}
@@ -25,7 +25,9 @@ jobs:
 
       - name: Use the barrel imports
         if: matrix.variant == 'base'
-        run: git checkout 41553654 -- packages
+        run: |
+          git fetch --depth=1 origin 41553654
+          git checkout 41553654 -- packages
 
       - name: Drop tests that mock the barrel
         run: git grep -l "vi.mock('@n8n/design-system'" -- packages | xargs rm -f
