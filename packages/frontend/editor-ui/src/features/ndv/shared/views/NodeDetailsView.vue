@@ -61,7 +61,7 @@ import {
 } from '@n8n/frontend-module-type-availability-policies';
 import { useTelemetryContext } from '@/app/composables/useTelemetryContext';
 import { nodeViewEventBus } from '@/app/event-bus';
-import { N8nResizeWrapper } from '@n8n/design-system';
+import N8nResizeWrapper from '@n8n/design-system/components/N8nResizeWrapper';
 import NDVFloatingNodes from '@/features/ndv/panel/components/NDVFloatingNodes.vue';
 import { useNodeIconSource } from '@/app/composables/useNodeIconSource';
 const emit = defineEmits<{

@@ -1,6 +1,8 @@
 import { defineComponent } from 'vue';
 import { flushPromises, mount } from '@vue/test-utils';
-import { N8nInputNumber, N8nSlider, N8nSwitch } from '@n8n/design-system';
+import N8nInputNumber from '@n8n/design-system/components/N8nInputNumber';
+import N8nSlider from '@n8n/design-system/components/N8nSlider';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 import AgentBudgetMonthlyModal from '../components/AgentBudgetMonthlyModal.vue';

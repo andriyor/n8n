@@ -17,19 +17,17 @@ import { getResourcePermissions } from '@n8n/permissions';
 import { usePageRedirectionHelper } from '@/app/composables/usePageRedirectionHelper';
 import { I18nT } from 'vue-i18n';
 
-import {
-	N8nBadge,
-	N8nButton,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogDescription,
-	N8nDialogFooter,
-	N8nInfoTip,
-	N8nInput,
-	N8nNotice,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogDescription from '@n8n/design-system/components/N8nDialog/DialogDescription.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import EulaAcceptanceModal from '../components/EulaAcceptanceModal.vue';
 
 const usageStore = useUsageStore();

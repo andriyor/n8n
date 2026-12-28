@@ -4,7 +4,7 @@ import {
 	type ModelUsageCallItem,
 	type ModelUsageCallsResponse,
 } from '@n8n/api-types';
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 // The server table has no replacement outside the legacy entry yet. Assistant usage uses it too.
 import { N8nDataTableServer, type TableHeader, type TableOptions } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';

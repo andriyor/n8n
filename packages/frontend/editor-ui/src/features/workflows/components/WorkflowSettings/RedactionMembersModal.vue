@@ -1,14 +1,12 @@
 <script setup lang="ts">
 import { useRolesStore } from '@n8n/stores/roles.store';
-import {
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogHeader,
-	N8nDialogTitle,
-	N8nIconButton,
-	N8nText,
-	N8nUserInfo,
-} from '@n8n/design-system';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogHeader from '@n8n/design-system/components/N8nDialog/DialogHeader.vue';
+import N8nDialogTitle from '@n8n/design-system/components/N8nDialog/DialogTitle.vue';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nUserInfo from '@n8n/design-system/components/N8nUserInfo';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
 import { ref, watch } from 'vue';

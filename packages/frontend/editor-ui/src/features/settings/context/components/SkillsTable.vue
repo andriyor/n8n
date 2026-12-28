@@ -6,17 +6,15 @@ import type {
 	SkillListSourceRange,
 	SkillSourceListItem,
 } from '@n8n/api-types';
-import {
-	N8nActionDropdown,
-	N8nBadge,
-	N8nIcon,
-	N8nSpinner,
-	N8nStatusDot,
-	N8nText,
-	N8nTooltip,
-	N8nUserInfo,
-	type ActionDropdownItem,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nStatusDot from '@n8n/design-system/components/N8nStatusDot';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nUserInfo from '@n8n/design-system/components/N8nUserInfo';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import { N8nDataTableServer } from '@n8n/design-system/legacy';
 import type { TableHeader, TableOptions } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';

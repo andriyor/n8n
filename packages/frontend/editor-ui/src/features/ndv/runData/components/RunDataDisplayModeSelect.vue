@@ -2,12 +2,13 @@
 import { useI18n } from '@n8n/i18n';
 import type { IRunDataDisplayMode } from '@/Interface';
 import { computed, watch } from 'vue';
-import type { IconName } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import type { RunDataDisplayModeContribution } from '@n8n/frontend-module-sdk';
 import { isBuiltInDisplayMode } from '@/features/ndv/shared/ndv.utils';
 import { iconFor } from './runDataDisplayModeIcons';
 
-import { N8nIcon, N8nSegmentControl } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
 const {
 	compact,
 	value,

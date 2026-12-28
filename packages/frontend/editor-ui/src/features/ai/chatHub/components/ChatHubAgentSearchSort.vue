@@ -1,6 +1,8 @@
 <script setup lang="ts">
-import { N8nIcon, N8nInput, N8nSelect2 } from '@n8n/design-system';
-import type { SelectValue } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import type { SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
 import { computed, ref, watch } from 'vue';
 import { useI18n } from '@n8n/i18n';
 import { refDebounced } from '@vueuse/core';

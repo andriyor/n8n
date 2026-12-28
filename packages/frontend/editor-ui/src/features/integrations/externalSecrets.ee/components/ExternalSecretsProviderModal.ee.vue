@@ -20,17 +20,15 @@ import ExternalSecretsProviderConnectionSwitch from './ExternalSecretsProviderCo
 import { createEventBus } from '@n8n/utils/event-bus';
 import { I18nT } from 'vue-i18n';
 
-import {
-	N8nButton,
-	N8nCallout,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogClose,
-	N8nDialogHeader,
-	N8nDialogTitle,
-	N8nLink,
-	N8nNotice,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogClose from '@n8n/design-system/components/N8nDialog/DialogClose.vue';
+import N8nDialogHeader from '@n8n/design-system/components/N8nDialog/DialogHeader.vue';
+import N8nDialogTitle from '@n8n/design-system/components/N8nDialog/DialogTitle.vue';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
 
 defineOptions({ inheritAttrs: false });
 const props = defineProps<{

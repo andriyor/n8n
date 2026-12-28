@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { N8nButton, N8nSpinner, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { ResponseError } from '@n8n/rest-api-client';
 import { useRootStore } from '@n8n/stores/useRootStore';

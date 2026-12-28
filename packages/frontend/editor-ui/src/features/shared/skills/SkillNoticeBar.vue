@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { N8nCallout, type CalloutTheme, type IconName } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import { type CalloutTheme } from '@n8n/design-system/types/callout';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 
 /**
  * A callout as a strip across the top of the skill editor, for a notice about the whole skill:

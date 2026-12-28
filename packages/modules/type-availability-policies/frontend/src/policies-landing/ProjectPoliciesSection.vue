@@ -1,17 +1,15 @@
 <script setup lang="ts">
 import type { ProjectPolicySummary } from '@n8n/api-types';
-import {
-	N8nButton,
-	N8nEmptyState,
-	N8nSettingsRow,
-	N8nSettingsRowConfigure,
-	N8nSettingsRowGroup,
-	N8nSettingsSection,
-	N8nText,
-	N8nTimeAgo,
-	N8nTooltip,
-	type EmptyStateIconCards,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSettingsRowConfigure from '@n8n/design-system/components/N8nSettingsRowConfigure/SettingsRowConfigure.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSettingsSection from '@n8n/design-system/components/N8nSettingsSection/SettingsSection.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTimeAgo from '@n8n/design-system/components/N8nTimeAgo';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type EmptyStateIconCards } from '@n8n/design-system/components/N8nEmptyState/types';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';

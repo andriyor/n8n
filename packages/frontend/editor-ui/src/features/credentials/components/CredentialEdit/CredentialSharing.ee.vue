@@ -25,7 +25,11 @@ import { computed, onMounted, ref, watch } from 'vue';
 import { getResourcePermissions } from '@n8n/permissions';
 import { useDependencies } from '@/app/composables/useDependencies';
 
-import { N8nButton, N8nEmptyState, N8nInfoTip, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 type Props = {
 	credentialId: string;
 	credentialData: ICredentialDataDecryptedObject;

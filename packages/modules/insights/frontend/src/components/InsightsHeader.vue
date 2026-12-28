@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { N8nTabs, N8nText, type TabOptions } from '@n8n/design-system';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type TabOptions } from '@n8n/design-system/types/tabs';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { capabilities, capabilityRegistry } from '@n8n/frontend-module-sdk';
 import { useI18n } from '@n8n/i18n';

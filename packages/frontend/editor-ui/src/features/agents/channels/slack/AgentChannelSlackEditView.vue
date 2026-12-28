@@ -5,7 +5,10 @@ import {
 	type AgentChatAccessEntry,
 	type AgentSlackIntegrationSettings,
 } from '@n8n/api-types';
-import { N8nSettingsRow, N8nSettingsRowGroup, N8nSwitch, N8nText } from '@n8n/design-system';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 
 import AgentSlackAccessMenu from './AgentSlackAccessMenu.vue';

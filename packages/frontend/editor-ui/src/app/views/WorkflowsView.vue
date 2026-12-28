@@ -108,7 +108,7 @@ import {
 	type ProjectSharingData,
 	ProjectTypes,
 } from '@/features/collaboration/projects/projects.types';
-import type { PathItem } from '@n8n/design-system';
+import type { PathItem } from '@n8n/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
 // Experiment cleanup (169_clarify_publishing): restore `useI18n` from '@n8n/i18n' and `const i18n = useI18n();`
 import { useClarifyPublishingI18n } from '@/experiments/clarifyPublishing/composables/useClarifyPublishingI18n';
 // EOF Experiment cleanup
@@ -120,20 +120,18 @@ import { type IUser, PROJECT_ROOT } from 'n8n-workflow';
 import { computed, onBeforeUnmount, onMounted, ref, useTemplateRef, watch } from 'vue';
 import { type LocationQueryRaw, useRoute, useRouter } from 'vue-router';
 
-import {
-	N8nEmptyState,
-	N8nButton,
-	N8nCallout,
-	N8nCard,
-	N8nCheckbox,
-	N8nIcon,
-	N8nInfoTip,
-	N8nBreadcrumbsCurrentItem,
-	N8nInlineTextEdit,
-	N8nInputLabel,
-	N8nLink,
-	N8nText,
-} from '@n8n/design-system';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nBreadcrumbsCurrentItem from '@n8n/design-system/components/N8nBreadcrumbs/BreadcrumbsCurrentItem.vue';
+import N8nInlineTextEdit from '@n8n/design-system/components/N8nInlineTextEdit';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nLoading, N8nOption, N8nSelect } from '@n8n/design-system/legacy';
 
 const SEARCH_DEBOUNCE_TIME = getDebounceTime(DEBOUNCE_TIME.INPUT.SEARCH);

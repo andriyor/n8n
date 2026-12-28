@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import { useI18n } from '@n8n/i18n';
-import { N8nLink, N8nText } from '@n8n/design-system';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import type { ProjectSharingData } from 'n8n-workflow';
 import { useRouter } from 'vue-router';

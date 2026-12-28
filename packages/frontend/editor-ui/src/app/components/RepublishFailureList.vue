@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 
 defineProps<{ failures: Array<{ id: string; name: string; reason: string }> }>();

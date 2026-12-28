@@ -3,7 +3,7 @@ import { useClipboard } from '@n8n/composables/useClipboard';
 import { useI18n } from '@n8n/i18n';
 import { useToast } from '@n8n/composables/useToast';
 
-import { N8nInputLabel } from '@n8n/design-system';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
 type Props = {
 	label?: string;
 	hint?: string;

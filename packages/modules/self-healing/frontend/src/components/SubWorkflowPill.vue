@@ -1,12 +1,10 @@
 <script setup lang="ts">
-import {
-	N8nBadge,
-	N8nDropdownMenu,
-	N8nIcon,
-	N8nTag,
-	N8nTooltip,
-	type DropdownMenuItemProps,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTag from '@n8n/design-system/components/N8nTag';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';

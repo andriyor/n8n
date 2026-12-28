@@ -2,7 +2,10 @@
 import { computed, ref, watch } from 'vue';
 import { useAgentsN8nChatVariantC } from '../composables/useAgentsN8nChatVariantC';
 import { missingRequiredFieldIssues } from '../utils/validationIssues';
-import { N8nIcon, N8nItemGroup, N8nTabs, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nItemGroup from '@n8n/design-system/components/N8nItem/ItemGroup.vue';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { formatStorageSize } from '@n8n/utils/number/bytes';
 import { useI18n } from '@n8n/i18n';
 import type {

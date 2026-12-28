@@ -5,17 +5,15 @@ import { useI18n } from '@n8n/i18n';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useToast } from '@n8n/composables/useToast';
 import { TELEMETRY_EVENT } from '@n8n/telemetry';
-import {
-	N8nButton,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nCombobox,
-	N8nFormInput,
-	N8nInputLabel,
-	N8nText,
-	type IconOrEmoji,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nCombobox from '@n8n/design-system/v2/components/Combobox/Combobox.vue';
+import N8nFormInput from '@n8n/design-system/components/N8nFormInput';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 import { useUsersStore } from '@n8n/stores/users.store';
 import type { Rule, RuleGroup } from '@/Interface';
 

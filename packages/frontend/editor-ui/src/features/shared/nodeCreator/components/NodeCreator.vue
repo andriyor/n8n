@@ -21,7 +21,8 @@ import { useAiGateway } from '@/app/composables/useAiGateway';
 import type { NodeTypeSelectedPayload } from '@/Interface';
 import { onClickOutside, useElementBounding } from '@vueuse/core';
 
-import { N8nIconButton, OVERLAY_LAYER_SELECTOR } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import { OVERLAY_LAYER_SELECTOR } from '@n8n/design-system/constants';
 import { useI18n } from '@n8n/i18n';
 // elements that should not trigger onClickOutside
 const OUTSIDE_CLICK_WHITELIST = [

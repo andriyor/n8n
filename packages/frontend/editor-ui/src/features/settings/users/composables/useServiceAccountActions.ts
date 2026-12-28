@@ -1,7 +1,7 @@
 import { computed, ref } from 'vue';
 import type { ServiceAccountResponse } from '@n8n/api-types';
 import { useToast } from '@n8n/composables/useToast';
-import type { ActionDropdownItem } from '@n8n/design-system';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import { useI18n } from '@n8n/i18n';
 import {
 	deleteServiceAccount,

@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import type { ActionDropdownItem } from '@n8n/design-system';
-import { useDropdownSearch } from '@n8n/design-system';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
+import { useDropdownSearch } from '@n8n/design-system/components/N8nDropdownMenu/composables/useDropdownSearch';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 

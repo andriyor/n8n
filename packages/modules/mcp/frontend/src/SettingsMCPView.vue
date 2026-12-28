@@ -8,23 +8,21 @@ import {
 	type McpPreferencesEntryPoint,
 } from '@n8n/frontend-module-sdk';
 import type { OAuthClientResponseDto } from '@n8n/api-types';
-import {
-	N8nButton,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogClose,
-	N8nDialogDescription,
-	N8nDialogFooter,
-	N8nNotice,
-	N8nSettingsLayout,
-	N8nSettingsEnableRow,
-	N8nSettingsPageHeader,
-	N8nSettingsRow,
-	N8nSettingsRowConfigure,
-	N8nSettingsRowGroup,
-	N8nSettingsSection,
-	N8nSwitch,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogClose from '@n8n/design-system/components/N8nDialog/DialogClose.vue';
+import N8nDialogDescription from '@n8n/design-system/components/N8nDialog/DialogDescription.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSettingsEnableRow from '@n8n/design-system/components/N8nSettingsEnableRow/SettingsEnableRow.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSettingsRowConfigure from '@n8n/design-system/components/N8nSettingsRowConfigure/SettingsRowConfigure.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSettingsSection from '@n8n/design-system/components/N8nSettingsSection/SettingsSection.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
 
 import { useDocumentTitle } from '@n8n/composables/useDocumentTitle';
 import { VIEWS } from '@n8n/frontend-constants/views';

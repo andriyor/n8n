@@ -1,6 +1,6 @@
 import { type Component, computed } from 'vue';
 import { useI18n } from '@n8n/i18n';
-import { N8nIcon } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { useNodeTypesStore } from '@/app/stores/nodeTypes.store';
 import { STICKY_NODE_TYPE } from '@/app/constants';
 import { useCredentialsStore } from '@/features/credentials/credentials.store';

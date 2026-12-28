@@ -51,7 +51,10 @@ import { I18nT } from 'vue-i18n';
 import { useTelemetryContext } from '@/app/composables/useTelemetryContext';
 import NDVEmptyState from '@/features/ndv/panel/components/NDVEmptyState.vue';
 
-import { N8nCallout, N8nIcon, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 type Props = {
 	nodes?: IConnectedNode[];
 	node?: INodeUi | null;

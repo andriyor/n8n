@@ -1,14 +1,12 @@
 <script lang="ts" setup>
-import {
-	N8nBadge,
-	N8nButton,
-	N8nCheckbox,
-	N8nCombobox,
-	N8nPopover,
-	N8nSegmentControl,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nCombobox from '@n8n/design-system/v2/components/Combobox/Combobox.vue';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref } from 'vue';
 import {

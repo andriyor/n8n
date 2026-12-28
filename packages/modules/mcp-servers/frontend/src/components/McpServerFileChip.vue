@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { N8nIcon, N8nSpinner, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 // One file chip, with the look of McpServerToolChip.
 withDefaults(defineProps<{ fileName: string; busy?: boolean }>(), { busy: false });

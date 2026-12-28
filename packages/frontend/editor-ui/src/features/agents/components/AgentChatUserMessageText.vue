@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { N8nChatToken } from '@n8n/design-system';
+import N8nChatToken from '@n8n/design-system/components/N8nChatToken';
 import { useI18n } from '@n8n/i18n';
 import { splitChatTokens } from '@n8n/utils/chat-tokens';
 import { computed, inject } from 'vue';

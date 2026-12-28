@@ -5,13 +5,11 @@ import type {
 	PublicApiRateLimitSettings,
 	PublicApiRateLimitSettingsResponse,
 } from '@n8n/api-types';
-import {
-	N8nSettingsRow,
-	N8nSettingsRowConfigure,
-	N8nText,
-	N8nTooltip,
-	N8nVisuallyHidden,
-} from '@n8n/design-system';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSettingsRowConfigure from '@n8n/design-system/components/N8nSettingsRowConfigure/SettingsRowConfigure.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nVisuallyHidden from '@n8n/design-system/components/N8nVisuallyHidden/VisuallyHidden.vue';
 import { useI18n } from '@n8n/i18n';
 import { useToast } from '@n8n/composables/useToast';
 import * as rateLimitSettingsApi from '@n8n/rest-api-client/api/public-api-rate-limit-settings';

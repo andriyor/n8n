@@ -10,7 +10,10 @@ import {
 } from '@/features/execution/logs/logs.utils';
 import type { IExecutionResponse } from '@/features/execution/executions/executions.types';
 import { getScrollbarWidth } from '@/app/utils/htmlUtils';
-import { N8nButton, N8nSegmentControl, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 

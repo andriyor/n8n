@@ -4,7 +4,8 @@ import { useWorkflowSetupState } from '@/features/setupPanel/composables/useWork
 import NodeSetupCard from '@/features/setupPanel/components/cards/NodeSetupCard.vue';
 import NodeGroupSetupCard from '@/features/setupPanel/components/cards/NodeGroupSetupCard.vue';
 import RestrictedNodeSetupCard from '@/features/setupPanel/components/cards/RestrictedNodeSetupCard.vue';
-import { N8nIcon, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { useInjectWorkflowId } from '@/app/composables/useInjectWorkflowId';
 import { useTelemetry } from '@n8n/composables/useTelemetry';

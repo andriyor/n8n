@@ -1,7 +1,7 @@
 import type { AgentSseEvent } from '@n8n/api-types';
 import { useClipboard } from '@n8n/composables/useClipboard';
 import { useToast } from '@n8n/composables/useToast';
-import type { ActionDropdownItem } from '@n8n/design-system';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import { useI18n } from '@n8n/i18n';
 import { saveAs } from 'file-saver';
 import type { DeepReadonly } from 'vue';

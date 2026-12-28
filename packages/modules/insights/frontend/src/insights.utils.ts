@@ -1,7 +1,7 @@
 import type { DateValue } from '@internationalized/date';
 import { getLocalTimeZone, isToday, now, toCalendarDateTime, today } from '@internationalized/date';
 import type { InsightsDateRange, InsightsSummary, InsightsSummaryType } from '@n8n/api-types';
-import type { DateRange } from '@n8n/design-system';
+import type { DateRange } from '@n8n/design-system/components/DateRangePicker';
 import { useI18n } from '@n8n/i18n';
 import dateformat from 'dateformat';
 

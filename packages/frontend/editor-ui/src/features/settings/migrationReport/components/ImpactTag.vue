@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { BreakingChangeRuleImpact } from '@n8n/api-types';
-import { N8nBadge } from '@n8n/design-system';
-import type { BadgeVariant } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import type { BadgeVariant } from '@n8n/design-system/components/N8nBadge/Badge.type';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 

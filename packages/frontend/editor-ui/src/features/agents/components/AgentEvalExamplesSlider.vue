@@ -6,7 +6,11 @@
  */
 import { computed, ref, useId, watch } from 'vue';
 import type { AgentEvalDraftCase } from '@n8n/api-types';
-import { N8nIcon, N8nSlider, N8nSpinner, N8nText, type SliderValue } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSlider from '@n8n/design-system/components/N8nSlider';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type SliderValue } from '@n8n/design-system/components/N8nSlider/Slider.types';
 import { useI18n } from '@n8n/i18n';
 import AgentAvatar from '@/features/agents/components/AgentAvatar.vue';
 import AgentEvalTryRow from '@/features/agents/components/AgentEvalTryRow.vue';

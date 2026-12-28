@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import { N8nChatActions, N8nIconButton, N8nTooltip } from '@n8n/design-system';
+import N8nChatActions from '@n8n/design-system/components/N8nChatActions/ChatActions.vue';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n } from '@n8n/i18n';
 
 const props = defineProps<{

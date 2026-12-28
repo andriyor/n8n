@@ -10,7 +10,11 @@ import {
 	type ChatHubSemanticSearchSettings,
 	type ChatHubVectorStoreProvider,
 } from '@n8n/api-types';
-import { N8nIcon, N8nSelect2, N8nText, N8nTooltip, type SelectValue } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { computed, ref, watch } from 'vue';

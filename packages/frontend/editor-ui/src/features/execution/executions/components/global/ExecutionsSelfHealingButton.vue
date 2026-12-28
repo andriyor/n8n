@@ -1,5 +1,8 @@
 <script setup lang="ts">
-import { N8nButton, N8nIcon, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { fetchConfigurations } from '@n8n/frontend-module-self-healing';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';

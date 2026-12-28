@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { useToast } from '@n8n/composables/useToast';
-import { N8nItem, N8nSwitch } from '@n8n/design-system';
+import N8nItem from '@n8n/design-system/components/N8nItem/Item.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { ref, watch } from 'vue';

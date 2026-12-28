@@ -4,7 +4,9 @@ import { injectNDVStore } from '@/features/ndv/shared/ndv.store';
 import { useFreeAiCredits } from '@/app/composables/useFreeAiCredits';
 import { computed } from 'vue';
 import { OPEN_AI_API_CREDENTIAL_TYPE } from 'n8n-workflow';
-import { N8nButton, N8nCallout, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 type Props = {
 	credentialTypeName?: string;

@@ -14,14 +14,18 @@ import humanizeDuration from 'humanize-duration';
 import type { Events } from 'v3-infinite-loading';
 import InfiniteLoading from 'v3-infinite-loading';
 import { useSettingsStore } from '@n8n/stores/settings.store';
-import { createFormEventBus } from '@n8n/design-system';
+import { createFormEventBus } from '@n8n/design-system/utils/form-event-bus';
 import type { TableColumnCtx } from 'element-plus';
 import { useI18n } from '@n8n/i18n';
 import { usePageRedirectionHelper } from '@/app/composables/usePageRedirectionHelper';
 import { useSSOStore } from '../sso.store';
 
 import { ElTable, ElTableColumn } from 'element-plus';
-import { N8nEmptyState, N8nButton, N8nFormInputs, N8nText, N8nInfoTip } from '@n8n/design-system';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nFormInputs from '@n8n/design-system/components/N8nFormInputs';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
 import AuthenticationBackLink from '../components/AuthenticationBackLink.vue';
 type TableRow = {
 	status: string;

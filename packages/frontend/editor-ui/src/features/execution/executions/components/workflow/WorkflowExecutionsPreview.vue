@@ -32,7 +32,9 @@ import { isFailedExecutionStatus } from '@/features/execution/executions/executi
 import { useSelfHealingEntry } from '@/features/shared/selfHealing/useSelfHealingEntry';
 import { useSelfHealingStatus } from '@/features/shared/selfHealing/useSelfHealingStatus';
 
-import { N8nButton, N8nSpinner, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 const props = defineProps<{
 	execution?: ExecutionSummary;

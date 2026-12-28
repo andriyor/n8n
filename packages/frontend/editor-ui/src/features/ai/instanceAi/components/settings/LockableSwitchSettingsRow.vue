@@ -1,13 +1,11 @@
 <script setup lang="ts">
 import { computed, useId } from 'vue';
-import {
-	N8nExternalLink,
-	N8nPreviewBadge,
-	N8nSettingsRow,
-	N8nSwitch,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nExternalLink from '@n8n/design-system/components/N8nExternalLink';
+import N8nPreviewBadge from '@n8n/design-system/components/PreviewBadge/PreviewBadge.vue';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n } from '@n8n/i18n';
 
 /**

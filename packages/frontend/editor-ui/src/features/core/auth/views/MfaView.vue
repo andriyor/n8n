@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { IFormInputs, InputAutocompletePropType } from '@/Interface';
-import { N8nLogo } from '@n8n/design-system';
+import N8nLogo from '@n8n/design-system/components/N8nLogo';
 import {
 	MFA_AUTHENTICATION_RECOVERY_CODE_INPUT_MAX_LENGTH,
 	MFA_AUTHENTICATION_CODE_INPUT_MAX_LENGTH,
@@ -12,7 +12,10 @@ import { useI18n } from '@n8n/i18n';
 import { toRefs } from '@vueuse/core';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 
-import { N8nButton, N8nCard, N8nFormInputs, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nFormInputs from '@n8n/design-system/components/N8nFormInputs';
+import N8nText from '@n8n/design-system/components/N8nText';
 // ---------------------------------------------------------------------------
 // #region Props
 // ---------------------------------------------------------------------------

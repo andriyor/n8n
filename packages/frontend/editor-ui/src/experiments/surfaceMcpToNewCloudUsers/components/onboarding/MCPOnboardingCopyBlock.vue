@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { useClipboard } from '@n8n/composables/useClipboard';
-import { N8nIconButton, N8nMarkdown, N8nTooltip } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nMarkdown from '@n8n/design-system/components/N8nMarkdown';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref } from 'vue';
 

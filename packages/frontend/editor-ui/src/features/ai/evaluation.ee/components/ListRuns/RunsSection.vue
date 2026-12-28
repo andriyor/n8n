@@ -2,7 +2,7 @@
 import type { TestRunRecord } from '../../evaluation.api';
 import MetricsChart from './MetricsChart.vue';
 import TestRunsTable from './TestRunsTable.vue';
-import { N8nPagination } from '@n8n/design-system';
+import N8nPagination from '@n8n/design-system/components/N8nPagination';
 import { useI18n } from '@n8n/i18n';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { convertToDisplayDate } from '@/app/utils/formatters/dateFormatter';

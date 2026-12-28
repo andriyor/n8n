@@ -1,16 +1,14 @@
 <script setup lang="ts">
 import { computed, ref, useId, watch } from 'vue';
 import dateformat from 'dateformat';
-import {
-	N8nActionDropdown,
-	N8nBadge,
-	N8nCard,
-	N8nIcon,
-	N8nIconButton,
-	N8nText,
-	N8nTooltip,
-	type ActionDropdownItem,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { MODAL_CONFIRM } from '@/app/constants';

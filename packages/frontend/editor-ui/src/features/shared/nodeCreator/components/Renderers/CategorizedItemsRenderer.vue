@@ -23,7 +23,8 @@ export interface Props {
 
 import { useI18n } from '@n8n/i18n';
 
-import { N8nIcon, N8nTooltip } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { injectWorkflowDocumentStore } from '@/app/stores/workflowDocument.store';
 const props = withDefaults(defineProps<Props>(), {
 	elements: () => [],

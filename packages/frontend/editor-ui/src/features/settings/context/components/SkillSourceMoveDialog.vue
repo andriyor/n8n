@@ -12,20 +12,18 @@ import { useLatestFetch } from '@n8n/composables/useLatestFetch';
 import { useRouter } from 'vue-router';
 import { useEventListener } from '@vueuse/core';
 import { useI18n } from '@n8n/i18n';
-import {
-	N8nBadge,
-	N8nButton,
-	N8nCallout,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogDescription,
-	N8nDialogFooter,
-	N8nDialogHeader,
-	N8nDialogTitle,
-	N8nIcon,
-	N8nSelect2,
-	N8nText,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogDescription from '@n8n/design-system/components/N8nDialog/DialogDescription.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nDialogHeader from '@n8n/design-system/components/N8nDialog/DialogHeader.vue';
+import N8nDialogTitle from '@n8n/design-system/components/N8nDialog/DialogTitle.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { I18nT } from 'vue-i18n';
 
 import type { AgentSkillModalScopeOption } from '@/features/agents/components/AgentSkillModal.vue';

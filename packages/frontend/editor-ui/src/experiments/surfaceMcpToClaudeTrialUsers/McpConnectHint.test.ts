@@ -1,7 +1,7 @@
 import { createTestingPinia } from '@pinia/testing';
 import { defineComponent, ref, nextTick } from 'vue';
 import { mount } from '@vue/test-utils';
-import { N8nPopover } from '@n8n/design-system';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
 import { waitFor, within } from '@testing-library/vue';
 import userEvent from '@testing-library/user-event';
 import { createComponentRenderer } from '@/__tests__/render';

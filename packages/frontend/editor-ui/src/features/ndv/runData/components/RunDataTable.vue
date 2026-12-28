@@ -19,7 +19,11 @@ import { useExecutionHelpers } from '@/features/execution/executions/composables
 import { I18nT } from 'vue-i18n';
 import { useTelemetryContext } from '@/app/composables/useTelemetryContext';
 
-import { N8nIcon, N8nIconButton, N8nInfoTip, N8nTooltip, N8nTree } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nTree from '@n8n/design-system/components/N8nTree';
 const MAX_COLUMNS_LIMIT = 40;
 
 type DraggableRef = InstanceType<typeof Draggable>;

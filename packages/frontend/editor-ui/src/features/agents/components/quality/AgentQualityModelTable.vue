@@ -13,7 +13,9 @@
  * details and Apply to draft. A selected row takes a light grey tint. A row applied to the draft
  * keeps its second line, with Undo.
  */
-import { N8nButton, N8nIconButton, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 

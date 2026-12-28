@@ -6,7 +6,7 @@
  * New text either types in (one run on its own) or fades in place (a comparison, where many rows run
  * at once and typing in all of them is too busy).
  */
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { usePreferredReducedMotion } from '@vueuse/core';
 import { computed, onBeforeUnmount, ref, watch } from 'vue';

@@ -11,14 +11,12 @@ import {
 import { useLocalStorage, usePreferredReducedMotion, useTimeoutFn } from '@vueuse/core';
 import { useUsersStore } from '@n8n/stores/users.store';
 import { useRootStore } from '@n8n/stores/useRootStore';
-import {
-	N8nSetupPanel,
-	N8nButton,
-	N8nIcon,
-	N8nText,
-	N8nPopover,
-	type SetupPanelItem,
-} from '@n8n/design-system';
+import N8nSetupPanel from '@n8n/design-system/components/N8nSetupPanel/SetupPanel.vue';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
+import { type SetupPanelItem } from '@n8n/design-system/components/N8nSetupPanel/SetupPanel.types';
 import { useI18n } from '@n8n/i18n';
 import { shouldAutoResolveCredential } from '@n8n/api-types';
 import { NodeHelpers } from 'n8n-workflow';

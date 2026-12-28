@@ -7,8 +7,11 @@ import CredentialsDropdown from './CredentialsDropdown.vue';
 import { useI18n } from '@n8n/i18n';
 import { CREDENTIAL_EDIT_MODAL_KEY } from '../../credentials.constants';
 
-import { N8nButton, N8nIconButton, N8nTooltip } from '@n8n/design-system';
-import type { ButtonProps, SelectSize } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import type { ButtonProps } from '@n8n/design-system/types/button';
+import type { SelectSize } from '@n8n/design-system/types/select';
 import { getResourcePermissions } from '@n8n/permissions';
 import { useProjectsStore } from '@/features/collaboration/projects/projects.store';
 import { useToast } from '@n8n/composables/useToast';

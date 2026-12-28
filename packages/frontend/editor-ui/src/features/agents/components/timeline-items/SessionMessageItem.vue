@@ -5,7 +5,11 @@ import { CollapsibleContent, CollapsibleRoot, CollapsibleTrigger } from 'reka-ui
 import { useI18n } from '@n8n/i18n';
 import { formatTimelineTime } from '../../utils/timeline-time';
 import type { AgentJsonConfig } from '@n8n/api-types';
-import { N8nButton, N8nIcon, N8nText, N8nMarkdown, N8nTooltip } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nMarkdown from '@n8n/design-system/components/N8nMarkdown';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import type { TimelineItem } from '../../session-timeline.types';
 import AgentPersonalisationIcon from '../AgentPersonalisationIcon.vue';
 import AgentChatMessageAttachments from '../AgentChatMessageAttachments.vue';

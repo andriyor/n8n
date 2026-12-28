@@ -5,26 +5,24 @@
  * It lists the models of the credentials that the agent can use. The host saves the
  * selection. A credential step in the same dialog creates a credential.
  */
-import {
-	N8nBadge,
-	N8nButton,
-	N8nCallout,
-	N8nCheckbox,
-	N8nDropdownMenu,
-	N8nEmptyState,
-	N8nIcon,
-	N8nInfoTip,
-	N8nInput,
-	N8nLink,
-	N8nListbox,
-	N8nListboxItem,
-	N8nLoading2,
-	N8nScrollArea,
-	N8nText,
-	N8nTooltip,
-	N8nVisuallyHidden,
-	type DropdownMenuItemProps,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nListbox from '@n8n/design-system/components/N8nListbox/Listbox.vue';
+import N8nListboxItem from '@n8n/design-system/components/N8nListbox/ListboxItem.vue';
+import N8nLoading2 from '@n8n/design-system/v2/components/Loading/Loading.vue';
+import N8nScrollArea from '@n8n/design-system/components/N8nScrollArea';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nVisuallyHidden from '@n8n/design-system/components/N8nVisuallyHidden/VisuallyHidden.vue';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { AI_GATEWAY_MANAGED_TAG } from '@n8n/api-types';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import sortBy from 'lodash/sortBy';

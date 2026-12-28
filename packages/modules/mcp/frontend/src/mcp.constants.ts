@@ -1,4 +1,4 @@
-import type { IconName } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 
 export const MCP_ENDPOINT = 'mcp-server/http';
 export const MCP_DOCS_PAGE_URL = 'https://docs.n8n.io/connect/connect-to-n8n-mcp-server';

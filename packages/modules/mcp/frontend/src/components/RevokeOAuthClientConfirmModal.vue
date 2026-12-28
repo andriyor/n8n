@@ -2,7 +2,7 @@
 import { computed } from 'vue';
 import { useI18n } from '@n8n/i18n';
 import type { OAuthClientResponseDto } from '@n8n/api-types';
-import { N8nAlertDialog } from '@n8n/design-system';
+import N8nAlertDialog from '@n8n/design-system/components/N8nAlertDialog/AlertDialog.vue';
 
 const props = defineProps<{
 	client: OAuthClientResponseDto | null;

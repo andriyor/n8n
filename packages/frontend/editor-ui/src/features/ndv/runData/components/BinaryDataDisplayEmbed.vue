@@ -4,7 +4,7 @@ import { useWorkflowsStore } from '@/app/stores/workflows.store';
 import type { IBinaryData } from 'n8n-workflow';
 import { jsonParse, base64DecodeUTF8 } from 'n8n-workflow';
 import VueJsonPretty from 'vue-json-pretty';
-import { N8nHtmlPreview } from '@n8n/design-system';
+import N8nHtmlPreview from '@n8n/design-system/components/N8nHtmlPreview';
 import { useI18n } from '@n8n/i18n';
 
 const props = defineProps<{

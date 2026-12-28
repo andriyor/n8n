@@ -26,7 +26,9 @@ import {
 import type { ConditionResult } from './types';
 import { useDebounce } from '@n8n/composables/useDebounce';
 
-import { N8nIcon, N8nIconButton, N8nTooltip } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { injectWorkflowDocumentStore } from '@/app/stores/workflowDocument.store';
 interface Props {
 	path: string;

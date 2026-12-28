@@ -1,4 +1,4 @@
-import type { IconName } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 
 /** One connected channel, as the triggers list shows it. */
 export interface AgentTriggerChannelItem {

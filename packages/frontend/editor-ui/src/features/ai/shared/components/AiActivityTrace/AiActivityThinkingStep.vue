@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { N8nAiActivityStep } from '@n8n/design-system';
+import N8nAiActivityStep from '@n8n/design-system/components/N8nAiActivityStep/AiActivityStep.vue';
 import ChatMarkdown from '../ChatMarkdown/ChatMarkdown.vue';
 import { computed } from 'vue';
 import type { AiThinkingSegment } from './types';

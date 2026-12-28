@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import { N8nScrollArea } from '@n8n/design-system';
+import N8nScrollArea from '@n8n/design-system/components/N8nScrollArea';
 import type { MetricScale } from '@n8n/api-types';
 import { normalizeMetricScore } from '@n8n/api-types';
 import {

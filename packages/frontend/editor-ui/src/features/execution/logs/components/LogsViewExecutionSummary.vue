@@ -7,7 +7,8 @@ import upperFirst from 'lodash/upperFirst';
 import { type ExecutionStatus } from 'n8n-workflow';
 import { computed } from 'vue';
 
-import { N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 const { status, consumedTokens, startTime, timeTook, respondingModel } = defineProps<{
 	status: ExecutionStatus;
 	consumedTokens: LlmTokenUsageData;

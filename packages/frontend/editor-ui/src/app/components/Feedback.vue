@@ -1,7 +1,9 @@
 <script lang="ts" setup>
 import { useI18n } from '@n8n/i18n';
 
-import { N8nIcon, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 const emit = defineEmits<{
 	'update:modelValue': [feedback: 'positive' | 'negative'];
 }>();

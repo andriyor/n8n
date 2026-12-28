@@ -10,7 +10,9 @@ import { computed, provide, ref, watch } from 'vue';
 import ExperimentalCanvasNodeSettings from './ExperimentalCanvasNodeSettings.vue';
 import { injectNDVStore } from '@/features/ndv/shared/ndv.store';
 
-import { N8nButton, N8nKeyboardShortcut, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nKeyboardShortcut from '@n8n/design-system/components/N8nKeyboardShortcut/N8nKeyboardShortcut.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 const { node, nodeIds, isReadOnly } = defineProps<{
 	node: INodeUi;
 	nodeIds: string[];

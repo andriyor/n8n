@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import type { ProjectIcon as ProjectIconData, SkillListItem } from '@n8n/api-types';
-import { N8nBadge, N8nIcon } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import ProjectIcon from '@/features/collaboration/projects/components/ProjectIcon.vue';
 import { useProjectsStore } from '@/features/collaboration/projects/projects.store';
 

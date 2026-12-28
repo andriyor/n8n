@@ -2,7 +2,8 @@
 import { isArtifactLinkType, type useArtifactLinks } from '@/features/ai/instanceAi/artifactLinks';
 import { computed } from 'vue';
 import { useI18n } from '@n8n/i18n';
-import { N8nIcon, n8nHtml as vN8nHtml } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import { n8nHtml as vN8nHtml } from '@n8n/design-system/directives/n8n-html';
 import {
 	buildAgentTestHref,
 	resolveAgentTestLink,

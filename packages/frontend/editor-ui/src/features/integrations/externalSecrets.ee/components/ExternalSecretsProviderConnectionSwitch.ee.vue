@@ -6,7 +6,9 @@ import { useI18n } from '@n8n/i18n';
 import { computed, onMounted, ref } from 'vue';
 import type { EventBus } from '@n8n/utils/event-bus';
 
-import { N8nIcon, N8nSwitch, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
 const emit = defineEmits<{
 	change: [value: boolean];
 }>();

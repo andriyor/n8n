@@ -7,16 +7,14 @@ import { usePersonalizedTemplatesV3Store } from '../stores/personalizedTemplates
 import { useTemplatesStore } from '@/features/workflows/templates/templates.store';
 import TemplateCard from './TemplateCard.vue';
 import { useI18n } from '@n8n/i18n';
-import {
-	N8nCard,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogHeader,
-	N8nDialogTitle,
-	N8nIcon,
-	N8nSpinner,
-	N8nText,
-} from '@n8n/design-system';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogHeader from '@n8n/design-system/components/N8nDialog/DialogHeader.vue';
+import N8nDialogTitle from '@n8n/design-system/components/N8nDialog/DialogTitle.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 defineOptions({ inheritAttrs: false });
 

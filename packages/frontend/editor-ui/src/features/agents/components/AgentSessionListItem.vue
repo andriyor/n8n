@@ -1,17 +1,17 @@
 <script setup lang="ts">
 import { RouterLink } from 'vue-router';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
-import {
-	N8nDropdownMenu,
-	N8nIconButton,
-	N8nBadge,
-	N8nText,
-	N8nSpinner,
-	N8nIcon,
-	N8nTooltip,
-	N8nVisuallyHidden,
-} from '@n8n/design-system';
-import type { DropdownMenuItemProps, IconColor, IconName } from '@n8n/design-system';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nVisuallyHidden from '@n8n/design-system/components/N8nVisuallyHidden/VisuallyHidden.vue';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import type { IconColor } from '@n8n/design-system/types/icon';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import type { AgentExecutionThread, AgentSessionStatus } from '../composables/useAgentThreadsApi';
 import { n8nChatOriginLabelKey } from '@/features/agents/composables/useAgentsN8nChatVariantC';
 import { AGENT_SESSION_DETAIL_VIEW } from '../constants';

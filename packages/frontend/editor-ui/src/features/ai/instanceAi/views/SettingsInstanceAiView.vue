@@ -1,28 +1,26 @@
 <script lang="ts" setup>
 import { computed, onMounted, reactive, ref, useId } from 'vue';
-import {
-	N8nAlertDialog,
-	N8nBadge,
-	N8nButton,
-	N8nCallout,
-	N8nEmptyState,
-	N8nEnterpriseReadinessBadge,
-	N8nExternalLink,
-	N8nLink,
-	N8nSelect2,
-	N8nSettingsEnableRow,
-	N8nSettingsLayout,
-	N8nSettingsPageHeader,
-	N8nSettingsRow,
-	N8nSettingsRowConfigure,
-	N8nSettingsRowGroup,
-	N8nSettingsSection,
-	N8nSwitch,
-	N8nText,
-	N8nTooltip,
-	type EmptyStateIconCards,
-	type SelectValue,
-} from '@n8n/design-system';
+import N8nAlertDialog from '@n8n/design-system/components/N8nAlertDialog/AlertDialog.vue';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nEnterpriseReadinessBadge from '@n8n/design-system/components/EnterpriseReadinessBadge/EnterpriseReadinessBadge.vue';
+import N8nExternalLink from '@n8n/design-system/components/N8nExternalLink';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nSettingsEnableRow from '@n8n/design-system/components/N8nSettingsEnableRow/SettingsEnableRow.vue';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSettingsRowConfigure from '@n8n/design-system/components/N8nSettingsRowConfigure/SettingsRowConfigure.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSettingsSection from '@n8n/design-system/components/N8nSettingsSection/SettingsSection.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type EmptyStateIconCards } from '@n8n/design-system/components/N8nEmptyState/types';
+import { type SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import {
 	DEFAULT_INSTANCE_AI_PERMISSIONS,

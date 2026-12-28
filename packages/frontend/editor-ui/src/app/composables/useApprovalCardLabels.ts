@@ -1,4 +1,4 @@
-import type { ApprovalCardLabels } from '@n8n/design-system';
+import type { ApprovalCardLabels } from '@n8n/design-system/components/N8nApprovalCard/ApprovalCard.vue';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 

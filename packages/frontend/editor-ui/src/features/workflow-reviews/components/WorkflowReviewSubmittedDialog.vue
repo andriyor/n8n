@@ -1,13 +1,11 @@
 <script setup lang="ts">
-import {
-	N8nButton,
-	N8nCheckbox,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogDescription,
-	N8nDialogFooter,
-	N8nLink,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogDescription from '@n8n/design-system/components/N8nDialog/DialogDescription.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nLink from '@n8n/design-system/components/N8nLink';
 import { useI18n } from '@n8n/i18n';
 import { I18nT } from 'vue-i18n';
 

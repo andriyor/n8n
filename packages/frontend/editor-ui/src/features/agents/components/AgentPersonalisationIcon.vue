@@ -5,7 +5,7 @@ import {
 	resolveAgentPersonalisation,
 	type AgentJsonConfig,
 } from '@n8n/api-types';
-import { N8nIcon } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 
 type AgentPersonalisation = NonNullable<AgentJsonConfig['personalisation']>;
 

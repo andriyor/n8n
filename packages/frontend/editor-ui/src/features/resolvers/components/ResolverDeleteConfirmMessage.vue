@@ -1,6 +1,7 @@
 <script lang="ts" setup>
 import type { CredentialResolverAffectedWorkflow } from '@n8n/api-types';
-import { N8nLink, N8nText } from '@n8n/design-system';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 import { useRouter } from 'vue-router';

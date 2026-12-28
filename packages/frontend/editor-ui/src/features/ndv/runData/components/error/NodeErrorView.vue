@@ -33,13 +33,11 @@ import { useUIStore } from '@/app/stores/ui.store';
 import { useAIAssistantHelpers } from '@/features/ai/assistant/composables/useAIAssistantHelpers';
 import { useAiGatewayTopUp } from '@/app/composables/useAiGatewayTopUp';
 import { isGatewayTrialRequestCostLimitError } from '@/features/ai/gateway/gatewayErrors';
-import {
-	N8nInlineAskAssistantButton,
-	N8nButton,
-	N8nIcon,
-	N8nIconButton,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nInlineAskAssistantButton from '@n8n/design-system/components/InlineAskAssistantButton';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 
 type Props = {
 	// TODO: .node can be undefined

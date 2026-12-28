@@ -1,6 +1,8 @@
 <script lang="ts" setup>
 import { computed, onMounted, ref, useId } from 'vue';
-import { N8nButton, N8nCombobox, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCombobox from '@n8n/design-system/v2/components/Combobox/Combobox.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { useNodeTypesStore } from '@/app/stores/nodeTypes.store';
 import {

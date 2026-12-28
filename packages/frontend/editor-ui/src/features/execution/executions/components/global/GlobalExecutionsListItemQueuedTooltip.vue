@@ -3,7 +3,8 @@ import type { ExecutionStatus } from 'n8n-workflow';
 import { useI18n } from '@n8n/i18n';
 import { I18nT } from 'vue-i18n';
 
-import { N8nLink, N8nTooltip } from '@n8n/design-system';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 const props = defineProps<{
 	status: ExecutionStatus;
 	concurrencyCap: number;

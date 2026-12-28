@@ -9,7 +9,7 @@ import type { ExecutionSummary } from 'n8n-workflow';
 import { computed, ref } from 'vue';
 
 import { ElTag } from 'element-plus';
-import { N8nButton } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
 const props = defineProps<{
 	execution: ExecutionSummary;
 }>();

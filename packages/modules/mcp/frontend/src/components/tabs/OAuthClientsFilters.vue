@@ -2,17 +2,15 @@
 import { computed } from 'vue';
 import { useI18n } from '@n8n/i18n';
 import type { BaseTextKey } from '@n8n/i18n';
-import {
-	N8nBadge,
-	N8nButton,
-	N8nInputLabel,
-	N8nLink,
-	N8nPopover,
-	N8nSelect2,
-	N8nUserSelect,
-	type IUser,
-	type SelectValue,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nUserSelect from '@n8n/design-system/components/N8nUserSelect';
+import { type IUser } from '@n8n/design-system/types/user';
+import { type SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
 
 import type { McpClientConnectedPeriod, McpClientTypeFilter } from '@n8n/api-types';
 import { MCP_CLIENT_CONNECTED_PERIODS, MCP_CLIENT_TYPE_FILTERS } from '@n8n/api-types';

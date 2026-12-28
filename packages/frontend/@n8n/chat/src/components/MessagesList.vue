@@ -1,5 +1,6 @@
 <script lang="ts" setup>
-import { N8nIcon, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { ref, watch } from 'vue';
 
 import Message from '@n8n/chat/components/Message.vue';

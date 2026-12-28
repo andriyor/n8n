@@ -89,7 +89,7 @@ import type { IPersonalizationLatestVersion } from '@n8n/rest-api-client/api/use
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { useUsersStore } from '@n8n/stores/users.store';
 import { useSettingsStore } from '@n8n/stores/settings.store';
-import { createFormEventBus } from '@n8n/design-system';
+import { createFormEventBus } from '@n8n/design-system/utils/form-event-bus';
 import { usePostHog } from '@/app/stores/posthog.store';
 import { useExternalHooks } from '@/app/composables/useExternalHooks';
 import { useI18n } from '@n8n/i18n';
@@ -97,14 +97,12 @@ import { useRoute, useRouter } from 'vue-router';
 import { useUIStore } from '@/app/stores/ui.store';
 import { getResourcePermissions } from '@n8n/permissions';
 
-import {
-	N8nButton,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogDescription,
-	N8nDialogFooter,
-	N8nFormInputs,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogDescription from '@n8n/design-system/components/N8nDialog/DialogDescription.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nFormInputs from '@n8n/design-system/components/N8nFormInputs';
 
 defineOptions({ inheritAttrs: false });
 const SURVEY_VERSION = 'v4';

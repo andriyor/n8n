@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import type { AgentToolGuardrailKind } from '@n8n/api-types';
-import { N8nButton, N8nDropdownMenu, N8nIcon, N8nTooltip } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n } from '@n8n/i18n';
 import { computed, useTemplateRef } from 'vue';
 import { guardrailKindLabelKey, TOOL_GUARDRAIL_KINDS } from '@/features/agents/utils/guardrails';

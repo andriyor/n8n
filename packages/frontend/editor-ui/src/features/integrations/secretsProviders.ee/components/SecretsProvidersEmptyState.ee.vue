@@ -1,8 +1,10 @@
 <script lang="ts" setup>
 import { useI18n } from '@n8n/i18n';
 import { computed, h, markRaw, toRef } from 'vue';
-import { N8nEmptyState, N8nButton, N8nIcon } from '@n8n/design-system';
-import type { EmptyStateIconCards } from '@n8n/design-system';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import type { EmptyStateIconCards } from '@n8n/design-system/components/N8nEmptyState/types';
 import type { SecretProviderTypeResponse } from '@n8n/api-types';
 import SecretsProviderImage from './SecretsProviderImage.ee.vue';
 

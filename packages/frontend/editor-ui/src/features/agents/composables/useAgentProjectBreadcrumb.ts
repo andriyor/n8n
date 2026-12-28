@@ -1,5 +1,5 @@
 import { computed, type ComputedRef } from 'vue';
-import { isIconOrEmoji, type IconOrEmoji } from '@n8n/design-system';
+import { isIconOrEmoji, type IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 import { useI18n } from '@n8n/i18n';
 import { DEFAULT_PROJECT_ICON } from '@/features/collaboration/projects/projects.constants';
 import { useProjectsStore } from '@/features/collaboration/projects/projects.store';

@@ -2,7 +2,9 @@
 import debounce from 'lodash/debounce';
 import { ref, computed, onMounted, watch } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
-import { N8nCheckbox, N8nInfoTip, N8nLink } from '@n8n/design-system';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nLink from '@n8n/design-system/components/N8nLink';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { useUsersStore } from '@n8n/stores/users.store';
@@ -42,7 +44,8 @@ import { useSettingsStore } from '@n8n/stores/settings.store';
 import AgentFolderBrowser from '../components/AgentFolderBrowser.vue';
 import AgentFolderToolbar from '../components/AgentFolderToolbar.vue';
 import AgentFolderDialog, { type AgentFolderAction } from '../components/AgentFolderDialog.vue';
-import { N8nEmptyState, N8nText } from '@n8n/design-system';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { getProjectFolders } from '@/features/core/folders/folders.api';
 import type { ChangeLocationSearchResponseItem } from '@/features/core/folders/folders.types';
 

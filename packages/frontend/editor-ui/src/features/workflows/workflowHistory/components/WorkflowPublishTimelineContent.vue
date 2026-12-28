@@ -5,7 +5,10 @@ import dateformat from 'dateformat';
 import { useClarifyPublishingI18n } from '@/experiments/clarifyPublishing/composables/useClarifyPublishingI18n';
 // EOF Experiment cleanup
 import { useToast } from '@n8n/composables/useToast';
-import { N8nText, N8nIcon, N8nTooltip, N8nButton } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nButton from '@n8n/design-system/components/N8nButton';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import type { PublishTimelineEvent } from '@n8n/rest-api-client/api/workflowHistory';
 import { formatPublicationDuration } from '@/app/utils/publicationHistoryUtils';

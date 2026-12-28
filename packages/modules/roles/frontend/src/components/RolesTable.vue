@@ -2,15 +2,13 @@
 import { useBasePageRedirectionHelper } from '@n8n/stores/composables/useBasePageRedirectionHelper';
 import { CUSTOM_ROLES_DOCS_URL } from '../roles.constants';
 import { useSettingsStore } from '@n8n/stores/settings.store';
-import {
-	N8nActionDropdown,
-	N8nButton,
-	N8nDatatable,
-	N8nIcon,
-	N8nText,
-	type ActionDropdownItem,
-	type DatatableColumn,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDatatable from '@n8n/design-system/components/N8nDatatable';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
+import { type DatatableColumn } from '@n8n/design-system/types/datatable';
 import { useI18n } from '@n8n/i18n';
 import type { Role } from '@n8n/permissions';
 import dateformat from 'dateformat';

@@ -3,7 +3,7 @@ import BaseBanner from './BaseBanner.vue';
 import { usePageRedirectionHelper } from '@/app/composables/usePageRedirectionHelper';
 import { i18n as locale } from '@n8n/i18n';
 
-import { N8nButton } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
 
 const pageRedirectionHelper = usePageRedirectionHelper();
 

@@ -2,16 +2,14 @@
 /** Configure a workflow tool without changing its trigger. */
 import { computed, inject, onBeforeUnmount, onMounted, ref, toRaw, watch } from 'vue';
 import dateformat from 'dateformat';
-import {
-	N8nButton,
-	N8nCombobox,
-	N8nIcon,
-	N8nIconButton,
-	N8nInput,
-	N8nSelect2,
-	N8nSwitch,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCombobox from '@n8n/design-system/v2/components/Combobox/Combobox.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { useI18n } from '@n8n/i18n';
 import { useRoute, useRouter } from 'vue-router';

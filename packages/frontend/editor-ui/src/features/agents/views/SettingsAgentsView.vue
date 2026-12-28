@@ -1,15 +1,13 @@
 <script setup lang="ts">
 import { onMounted, ref } from 'vue';
 import type { AgentsSettingsDto } from '@n8n/api-types';
-import {
-	N8nButton,
-	N8nPreviewBadge,
-	N8nSettingsEnableRow,
-	N8nSettingsLayout,
-	N8nSettingsPageHeader,
-	N8nSettingsRowGroup,
-	N8nSettingsSection,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nPreviewBadge from '@n8n/design-system/components/PreviewBadge/PreviewBadge.vue';
+import N8nSettingsEnableRow from '@n8n/design-system/components/N8nSettingsEnableRow/SettingsEnableRow.vue';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSettingsSection from '@n8n/design-system/components/N8nSettingsSection/SettingsSection.vue';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
 import { useToast } from '@n8n/composables/useToast';

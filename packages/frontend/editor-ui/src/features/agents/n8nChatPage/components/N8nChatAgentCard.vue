@@ -2,7 +2,8 @@
 import { computed } from 'vue';
 import { RouterLink } from 'vue-router';
 import type { AgentChatListItem } from '@n8n/api-types';
-import { N8nButton, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 
 import { AGENT_N8N_CHAT_VIEW } from '../../constants';

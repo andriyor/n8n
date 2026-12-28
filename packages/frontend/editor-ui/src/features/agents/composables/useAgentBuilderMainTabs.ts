@@ -1,4 +1,4 @@
-import type { TabOptions } from '@n8n/design-system';
+import type { TabOptions } from '@n8n/design-system/types/tabs';
 import type { ComputedRef } from 'vue';
 import { computed, ref, watch } from 'vue';
 import { useRoute, useRouter } from 'vue-router';

@@ -3,15 +3,13 @@ import { computed, ref } from 'vue';
 import { I18nT } from 'vue-i18n';
 import { useI18n } from '@n8n/i18n';
 import type { BaseTextKey } from '@n8n/i18n';
-import {
-	N8nButton,
-	N8nIcon,
-	N8nItem,
-	N8nSegmentControl,
-	N8nStepper,
-	N8nText,
-} from '@n8n/design-system';
-import type { SegmentOption } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nItem from '@n8n/design-system/components/N8nItem/Item.vue';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nStepper from '@n8n/design-system/components/N8nStepper/Stepper.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import type { SegmentOption } from '@n8n/design-system/components/N8nSegmentControl/SegmentControl.types';
 import { CHATGPT_PLUGINS_URL } from '../mcp.constants';
 import ConnectionParameter from './ConnectionParameter.vue';
 import McpConfigSnippet from './McpConfigSnippet.vue';

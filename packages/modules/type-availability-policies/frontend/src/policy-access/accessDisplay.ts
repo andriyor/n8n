@@ -1,5 +1,6 @@
 import type { PolicyAction } from '@n8n/api-types';
-import type { IconName, TextColor } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
+import type { TextColor } from '@n8n/design-system/types/text';
 import type { BaseTextKey } from '@n8n/i18n';
 
 /** The label of each access, as the instance policy table and its dialogs show it. */

@@ -1,14 +1,12 @@
 <script setup lang="ts">
 import type { InboxItem, InboxSelfHealingItem, PromotionReviewType } from '@n8n/api-types';
-import {
-	N8nAssistantAvatar,
-	N8nBadge,
-	N8nCard,
-	N8nText,
-	N8nTimeAgo,
-	N8nTooltip,
-	type IconName,
-} from '@n8n/design-system';
+import N8nAssistantAvatar from '@n8n/design-system/components/AskAssistantAvatar';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTimeAgo from '@n8n/design-system/components/N8nTimeAgo';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 

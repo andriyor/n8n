@@ -1,4 +1,5 @@
-import { N8nIcon, N8nInput } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
 import { useUsersStore } from '@n8n/stores/users.store';
 import userEvent from '@testing-library/user-event';
 import { createTestingPinia } from '@pinia/testing';

@@ -12,24 +12,22 @@ import { useUIStore } from '@/app/stores/ui.store';
 import { copyInviteLink } from '../invite-link.utils';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import { useRolesStore } from '@n8n/stores/roles.store';
-import { createFormEventBus } from '@n8n/design-system';
+import { createFormEventBus } from '@n8n/design-system/utils/form-event-bus';
 import { useClipboard } from '@n8n/composables/useClipboard';
 import { useI18n } from '@n8n/i18n';
 import { usePageRedirectionHelper } from '@/app/composables/usePageRedirectionHelper';
 import { I18nT } from 'vue-i18n';
 
-import {
-	N8nButton,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nFormInputs,
-	N8nIconButton,
-	N8nLink,
-	N8nNotice,
-	N8nTooltip,
-	N8nUsersList,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nFormInputs from '@n8n/design-system/components/N8nFormInputs';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nUsersList from '@n8n/design-system/components/N8nUsersList';
 
 defineOptions({ inheritAttrs: false });
 const props = defineProps<{

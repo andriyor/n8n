@@ -7,16 +7,14 @@ import {
 	type McpServerToolInputMode,
 	type McpServerToolInputSettings,
 } from '@n8n/api-types';
-import {
-	N8nBadge,
-	N8nButton,
-	N8nInput,
-	N8nSegmentControl,
-	N8nSpinner,
-	N8nSwitch,
-	N8nText,
-	type SegmentOption,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type SegmentOption } from '@n8n/design-system/components/N8nSegmentControl/SegmentControl.types';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
 import { computed, useId } from 'vue';

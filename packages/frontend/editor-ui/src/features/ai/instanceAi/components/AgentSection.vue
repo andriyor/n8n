@@ -1,10 +1,8 @@
 <script lang="ts" setup>
-import {
-	N8nCallout,
-	N8nAnimatedCollapsibleContent as AnimatedCollapsibleContent,
-	N8nAiActivityStepChevron as TimelineStepChevron,
-	N8nAiActivityStepButton as TimelineStepButton,
-} from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import AnimatedCollapsibleContent from '@n8n/design-system/components/N8nAnimatedCollapsibleContent/AnimatedCollapsibleContent.vue';
+import TimelineStepChevron from '@n8n/design-system/components/N8nAiActivityStepChevron/AiActivityStepChevron.vue';
+import TimelineStepButton from '@n8n/design-system/components/N8nAiActivityStepButton/AiActivityStepButton.vue';
 import type { InstanceAiAgentNode } from '@n8n/api-types';
 import { CollapsibleRoot, CollapsibleTrigger } from 'reka-ui';
 import { computed, ref, watch } from 'vue';

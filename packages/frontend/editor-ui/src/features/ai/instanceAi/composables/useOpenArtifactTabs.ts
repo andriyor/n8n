@@ -5,7 +5,7 @@ import {
 	type AssistantThreadTabRef,
 	type AssistantThreadTabsState,
 } from '@n8n/api-types';
-import type { IconName } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { getDebounceTime } from '@n8n/composables/useDebounce';
 import { DEBOUNCE_TIME } from '@/app/constants';
 import { computed, onScopeDispose, ref, shallowRef } from 'vue';

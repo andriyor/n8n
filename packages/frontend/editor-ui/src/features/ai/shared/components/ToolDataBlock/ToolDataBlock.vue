@@ -1,7 +1,9 @@
 <script lang="ts" setup>
 import { computed, ref, watch } from 'vue';
 import { saveAs } from 'file-saver';
-import { N8nButton, N8nCodeBlock, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCodeBlock from '@n8n/design-system/components/N8nCodeBlock/CodeBlock.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { base64ToFile } from '@/app/utils/fileUtils';
 import { extractToolContent, toolContentFileName } from './toolContent.utils';

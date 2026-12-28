@@ -1,6 +1,7 @@
 <!-- Injects the "Fix with n8n Assistant" button inside a workflow error toast. -->
 <script setup lang="ts">
-import { N8nIcon, N8nButton } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nButton from '@n8n/design-system/components/N8nButton';
 import { useI18n } from '@n8n/i18n';
 import { computed, nextTick, onBeforeUnmount, ref, watch } from 'vue';
 import { useWorkflowId } from '@/app/composables/useWorkflowId';

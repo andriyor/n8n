@@ -3,7 +3,7 @@ import {
 	type AgentBackgroundJobSignal,
 	type AgentPersistedMessageDto,
 } from '@n8n/api-types';
-import type { BadgeVariant } from '@n8n/design-system';
+import type { BadgeVariant } from '@n8n/design-system/components/N8nBadge/Badge.type';
 import type { BaseTextKey, useI18n } from '@n8n/i18n';
 import { isRecord } from '@n8n/utils/is-record';
 import { approvalDecisionOf } from '@/features/ai/shared/agentsChat/approvalDecision';

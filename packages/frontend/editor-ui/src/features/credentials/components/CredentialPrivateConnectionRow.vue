@@ -1,13 +1,11 @@
 <script setup lang="ts">
-import {
-	N8nActionDropdown,
-	N8nAlertDialog,
-	N8nButton,
-	N8nCheckbox,
-	N8nIcon,
-	N8nTooltip,
-} from '@n8n/design-system';
-import type { ActionDropdownItem } from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nAlertDialog from '@n8n/design-system/components/N8nAlertDialog/AlertDialog.vue';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref } from 'vue';
 import { LOCAL_STORAGE_SKIP_DISCONNECT_CONFIRM } from '@/app/constants/localStorage';

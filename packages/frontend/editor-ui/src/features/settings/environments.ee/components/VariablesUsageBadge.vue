@@ -4,7 +4,7 @@ import { useI18n } from '@n8n/i18n';
 import { useToast } from '@n8n/composables/useToast';
 import { useClipboard } from '@n8n/composables/useClipboard';
 
-import { N8nTooltip } from '@n8n/design-system';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 const i18n = useI18n();
 const clipboard = useClipboard();
 const { showMessage } = useToast();

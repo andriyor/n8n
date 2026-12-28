@@ -9,9 +9,11 @@ import SettingsUsersProjectsCell from './SettingsUsersProjectsCell.vue';
 import SettingsUsersActionsCell from './SettingsUsersActionsCell.vue';
 import SettingsUsersLastActiveCell from './SettingsUsersLastActiveCell.vue';
 import { hasPermission } from '@/app/utils/rbac/permissions';
-import type { UsersInfoProps } from '@n8n/design-system';
+import type { UsersInfoProps } from '@n8n/design-system/components/N8nUserInfo/UserInfo.vue';
 
-import { N8nText, N8nUserInfo, type UserAction } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nUserInfo from '@n8n/design-system/components/N8nUserInfo';
+import { type UserAction } from '@n8n/design-system/types/user';
 import { N8nDataTableServer } from '@n8n/design-system/legacy';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import { useRolesStore } from '@n8n/stores/roles.store';

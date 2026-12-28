@@ -1,7 +1,8 @@
 <script lang="ts" setup>
 import { useI18n } from '@n8n/i18n';
 import { computed, ref } from 'vue';
-import { N8nAlertDialog, N8nCheckbox } from '@n8n/design-system';
+import N8nAlertDialog from '@n8n/design-system/components/N8nAlertDialog/AlertDialog.vue';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
 import { useUIStore } from '@/app/stores/ui.store';
 
 defineOptions({ inheritAttrs: false });

@@ -3,17 +3,15 @@ import type { McpServersSettingsDto } from '@n8n/api-types';
 import { useDocumentTitle } from '@n8n/composables/useDocumentTitle';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nButton,
-	N8nEnterpriseReadinessBadge,
-	N8nLoading2,
-	N8nPreviewBadge,
-	N8nSettingsEnableRow,
-	N8nSettingsLayout,
-	N8nSettingsPageHeader,
-	N8nSettingsRowGroup,
-	N8nSettingsSection,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nEnterpriseReadinessBadge from '@n8n/design-system/components/EnterpriseReadinessBadge/EnterpriseReadinessBadge.vue';
+import N8nLoading2 from '@n8n/design-system/v2/components/Loading/Loading.vue';
+import N8nPreviewBadge from '@n8n/design-system/components/PreviewBadge/PreviewBadge.vue';
+import N8nSettingsEnableRow from '@n8n/design-system/components/N8nSettingsEnableRow/SettingsEnableRow.vue';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSettingsSection from '@n8n/design-system/components/N8nSettingsSection/SettingsSection.vue';
 import { useI18n } from '@n8n/i18n';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import { useRootStore } from '@n8n/stores/useRootStore';

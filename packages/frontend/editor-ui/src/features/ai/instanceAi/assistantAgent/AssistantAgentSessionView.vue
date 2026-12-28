@@ -2,8 +2,12 @@
 import { UNLIMITED_CREDITS, type SystemAgentThreadSummary } from '@n8n/api-types';
 import { useClipboard } from '@n8n/composables/useClipboard';
 import { useToast } from '@n8n/composables/useToast';
-import type { DropdownMenuItemProps, IconOrEmoji, PathItem } from '@n8n/design-system';
-import { N8nButton, N8nSpinner, N8nText } from '@n8n/design-system';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import type { IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
+import type { PathItem } from '@n8n/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { truncate } from '@n8n/utils/string/truncate';

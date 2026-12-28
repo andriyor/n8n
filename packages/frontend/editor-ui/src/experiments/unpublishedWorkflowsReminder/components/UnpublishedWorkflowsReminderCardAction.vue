@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // Experiment cleanup (P-GROX-1813 unpublished workflows reminder)
-import { N8nButton } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
 import { useI18n } from '@n8n/i18n';
 import { ref } from 'vue';
 

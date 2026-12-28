@@ -5,7 +5,7 @@ import { useUIStore } from '@/app/stores/ui.store';
 import { useI18n } from '@n8n/i18n';
 import type { ExecutionSummary } from 'n8n-workflow';
 import { computed } from 'vue';
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { hasCancellableExecutions } from '../executions.utils';
 
 const props = defineProps<{

@@ -18,21 +18,19 @@ import {
 	type ChatModelDto,
 	type ChatHubAgentKnowledgeItem,
 } from '@n8n/api-types';
-import {
-	N8nButton,
-	N8nCallout,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nDialogHeader,
-	N8nDialogTitle,
-	N8nIconPicker,
-	N8nInput,
-	N8nInputLabel,
-	N8nSpinner,
-	N8nText,
-} from '@n8n/design-system';
-import type { IconOrEmoji } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nDialogHeader from '@n8n/design-system/components/N8nDialog/DialogHeader.vue';
+import N8nDialogTitle from '@n8n/design-system/components/N8nDialog/DialogTitle.vue';
+import N8nIconPicker from '@n8n/design-system/components/N8nIconPicker';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
+import type { IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 import { useI18n } from '@n8n/i18n';
 import { assert } from '@n8n/utils/assert';
 import { computed, onMounted, ref, useTemplateRef, watch } from 'vue';

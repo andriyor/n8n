@@ -1,5 +1,7 @@
 <script lang="ts" setup>
-import { N8nIcon, N8nTooltip, TOOLTIP_DELAY_MS } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { TOOLTIP_DELAY_MS } from '@n8n/design-system/constants';
 import { computed, useTemplateRef } from 'vue';
 import AssistantMentionBreadcrumbs from '@/features/ai/assistant-at-mentions/AssistantMentionBreadcrumbs.vue';
 

@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { N8nButton, N8nIcon, type IconColor, type IconSize } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import { type IconColor, type IconSize } from '@n8n/design-system/types/icon';
 import { useI18n } from '@n8n/i18n';
 
 defineProps<{

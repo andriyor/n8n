@@ -36,7 +36,9 @@ import type {
 	ITab,
 	IUpdateInformation,
 } from '@/Interface';
-import { N8nSpinner, N8nTabs, N8nText } from '@n8n/design-system';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import {
 	NodeHelpers,

@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import { N8nIconButton, N8nTooltip } from '@n8n/design-system';
-import type { IconName } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { computed, useAttrs } from 'vue';
 
 import AgentChipButton from './AgentChipButton.vue';

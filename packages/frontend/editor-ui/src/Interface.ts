@@ -15,7 +15,10 @@ import type {
 	IUsedCredential,
 } from '@/features/credentials/credentials.types';
 import type { Scope, WorkflowSharingRole } from '@n8n/permissions';
-import type { NodeCreatorTag, IconName, IconColor, BinaryMetadata } from '@n8n/design-system';
+import type { NodeCreatorTag } from '@n8n/design-system/types/node-creator-node';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
+import type { IconColor } from '@n8n/design-system/types/icon';
+import type { BinaryMetadata } from '@n8n/design-system/types/binary';
 import type { DisplayMode, ModalState, SlotResourcesListFilters } from '@n8n/frontend-module-sdk';
 import type {
 	GenericValue,

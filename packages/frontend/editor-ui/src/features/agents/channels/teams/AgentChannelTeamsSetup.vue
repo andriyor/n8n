@@ -1,15 +1,13 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, ref, watch } from 'vue';
 import { saveAs } from 'file-saver';
-import {
-	N8nActionDropdown,
-	N8nButton,
-	N8nCopyInput,
-	N8nIcon,
-	N8nLink,
-	N8nStepper,
-	N8nText,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCopyInput from '@n8n/design-system/components/N8nCopyInput/CopyInput.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nStepper from '@n8n/design-system/components/N8nStepper/Stepper.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import {
 	type AgentTeamsIntegrationSettings,
 	type ChatIntegrationDescriptor,

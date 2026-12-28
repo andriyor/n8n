@@ -7,7 +7,9 @@ import { useI18n } from '@n8n/i18n';
 import { type INodeProperties } from 'n8n-workflow';
 import { computed } from 'vue';
 
-import { N8nIconButton, N8nInlineTextEdit, N8nText } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInlineTextEdit from '@n8n/design-system/components/N8nInlineTextEdit';
+import N8nText from '@n8n/design-system/components/N8nText';
 const { node, parameter, isExecutable } = defineProps<{
 	node: INodeUi;
 	parameter?: INodeProperties;

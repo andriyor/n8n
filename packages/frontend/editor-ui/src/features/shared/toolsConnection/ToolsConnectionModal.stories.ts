@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/vue3-vite';
 import { provide, ref } from 'vue';
-import { N8nButton } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
 import SuggestionFooter from '@/app/components/SuggestionFooter.vue';
 
 import ToolsConnectionModal from './ToolsConnectionModal.vue';

@@ -30,7 +30,8 @@ import { type SearchShortcut } from '@/features/workflows/canvas/canvas.types';
 import { useRouter } from 'vue-router';
 import { useRunWorkflow } from '@/app/composables/useRunWorkflow';
 
-import { N8nSegmentControl, N8nText } from '@n8n/design-system';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nText from '@n8n/design-system/components/N8nText';
 type MappingMode = 'debugging' | 'mapping';
 
 export type Props = {

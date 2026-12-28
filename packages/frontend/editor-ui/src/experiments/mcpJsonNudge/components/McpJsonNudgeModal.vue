@@ -4,14 +4,12 @@ import type { McpJsonNudgeAction } from '@/experiments/mcpJsonNudge/composables/
 import { McpClientLogoCards, MCP_SETTINGS_VIEW } from '@n8n/frontend-module-mcp';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useUIStore } from '@/app/stores/ui.store';
-import {
-	N8nButton,
-	N8nCheckbox,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { type BaseTextKey, useI18n } from '@n8n/i18n';
 import { TELEMETRY_EVENT } from '@n8n/telemetry';
 import { createEventBus } from '@n8n/utils/event-bus';

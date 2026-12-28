@@ -1,9 +1,7 @@
-import {
-	N8nAiActivityStepButton,
-	N8nAnimatedCollapsibleContent,
-	N8nIcon,
-	N8nSpinner,
-} from '@n8n/design-system';
+import N8nAiActivityStepButton from '@n8n/design-system/components/N8nAiActivityStepButton/AiActivityStepButton.vue';
+import N8nAnimatedCollapsibleContent from '@n8n/design-system/components/N8nAnimatedCollapsibleContent/AnimatedCollapsibleContent.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
 import { enableAutoUnmount, mount } from '@vue/test-utils';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import SessionCapabilityItem from '../components/timeline-items/SessionCapabilityItem.vue';

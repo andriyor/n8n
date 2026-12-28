@@ -1,7 +1,7 @@
 import { computed, ref, watch, type ComputedRef, type Ref } from 'vue';
 import type { ChatMessage } from '../chat.types';
 import { collectChatArtifacts } from '@n8n/chat-hub';
-import { useResizablePanel } from '@n8n/design-system';
+import { useResizablePanel } from '@n8n/design-system/composables/useResizablePanel';
 
 export function useChatArtifacts(
 	container: Ref<HTMLElement>,

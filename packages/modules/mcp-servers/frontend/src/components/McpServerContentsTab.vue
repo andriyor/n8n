@@ -12,7 +12,7 @@ import type {
 } from '@n8n/api-types';
 import { useLatestFetch } from '@n8n/composables/useLatestFetch';
 import { useToast } from '@n8n/composables/useToast';
-import { N8nButton } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import { capabilities, capabilityRegistry } from '@n8n/frontend-module-sdk';
 import { AGENT_BUILDER_VIEW } from '@n8n/frontend-constants/agents';

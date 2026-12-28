@@ -9,15 +9,13 @@ import {
 	MCP_SETTINGS_VIEW,
 	useMCPStore,
 } from '@n8n/frontend-module-mcp';
-import {
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nDialogTitle,
-	N8nIcon,
-	N8nLink,
-	N8nText,
-} from '@n8n/design-system';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nDialogTitle from '@n8n/design-system/components/N8nDialog/DialogTitle.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import type { BaseTextKey } from '@n8n/i18n';
 import { createEventBus } from '@n8n/utils/event-bus';

@@ -7,7 +7,10 @@ import { useRecommendedTemplatesStore } from '../recommendedTemplates.store';
 import { useRouter } from 'vue-router';
 import NodeIcon from '@/app/components/NodeIcon.vue';
 import { useI18n } from '@n8n/i18n';
-import { N8nCard, N8nIcon, N8nTag, N8nText } from '@n8n/design-system';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTag from '@n8n/design-system/components/N8nTag';
+import N8nText from '@n8n/design-system/components/N8nText';
 import {
 	keyFromCredentialTypeAndName,
 	normalizeTemplateNodeCredentials,

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref, computed, reactive, watch } from 'vue';
-import type { UserAction } from '@n8n/design-system';
+import type { UserAction } from '@n8n/design-system/types/user';
 import { useI18n } from '@n8n/i18n';
 import type {
 	WorkflowHistory,
@@ -11,7 +11,8 @@ import WorkflowHistoryListItem from './WorkflowHistoryListItem.vue';
 import WorkflowHistoryUpgradeFooter from './WorkflowHistoryUpgradeFooter.vue';
 import type { IUser } from 'n8n-workflow';
 import { useIntersectionObserver } from '@/app/composables/useIntersectionObserver';
-import { N8nIcon, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import type { WorkflowHistoryAction } from '@/features/workflows/workflowHistory/types';
 import {

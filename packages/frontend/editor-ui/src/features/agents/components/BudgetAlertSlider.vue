@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { N8nSlider, type SliderValue } from '@n8n/design-system';
+import N8nSlider from '@n8n/design-system/components/N8nSlider';
+import { type SliderValue } from '@n8n/design-system/components/N8nSlider/Slider.types';
 
 defineProps<{
 	modelValue: number;

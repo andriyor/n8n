@@ -1,11 +1,12 @@
 <script setup lang="ts">
 import { toRef } from 'vue';
-import { N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 // Experiment cleanup (169_clarify_publishing): restore `useI18n` from '@n8n/i18n' and `const i18n = useI18n();`
 import { useClarifyPublishingI18n } from '@/experiments/clarifyPublishing/composables/useClarifyPublishingI18n';
 // EOF Experiment cleanup
 import WorkflowVersionStatusIndicator from './WorkflowVersionStatusIndicator.vue';
-import type { N8nTooltipProps } from '@n8n/design-system';
+import type { N8nTooltipProps } from '@n8n/design-system/components/N8nTooltip/Tooltip.types';
 import type { WorkflowHistoryVersionStatus } from '../types';
 import { usePublishedByDetails } from './usePublishedByDetails';
 

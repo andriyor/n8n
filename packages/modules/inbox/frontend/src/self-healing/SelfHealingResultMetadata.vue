@@ -1,6 +1,10 @@
 <script setup lang="ts">
 import type { SelfHealingResultDetail } from '@n8n/api-types';
-import { N8nAssistantAvatar, N8nCard, N8nIcon, N8nLink, N8nText } from '@n8n/design-system';
+import N8nAssistantAvatar from '@n8n/design-system/components/AskAssistantAvatar';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';

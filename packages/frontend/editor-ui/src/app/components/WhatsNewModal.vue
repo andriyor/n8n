@@ -9,19 +9,17 @@ import { usePageRedirectionHelper } from '@/app/composables/usePageRedirectionHe
 import { useUIStore } from '@/app/stores/ui.store';
 import { useUsersStore } from '@n8n/stores/users.store';
 
-import {
-	N8nButton,
-	N8nCallout,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogHeader,
-	N8nDialogTitle,
-	N8nIcon,
-	N8nLink,
-	N8nMarkdown,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogHeader from '@n8n/design-system/components/N8nDialog/DialogHeader.vue';
+import N8nDialogTitle from '@n8n/design-system/components/N8nDialog/DialogTitle.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nMarkdown from '@n8n/design-system/components/N8nMarkdown';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 
 defineOptions({ inheritAttrs: false });
 const props = defineProps<{

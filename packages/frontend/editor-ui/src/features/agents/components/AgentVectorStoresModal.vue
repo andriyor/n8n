@@ -6,15 +6,13 @@ import {
 	VECTOR_STORE_NAME_REGEX,
 	VECTOR_STORE_USE_WHEN_MAX_LENGTH,
 } from '@n8n/api-types';
-import {
-	N8nButton,
-	N8nDialogDescription,
-	N8nFormInput,
-	N8nIcon,
-	N8nInputLabel,
-	N8nText,
-} from '@n8n/design-system';
-import type { Rule, RuleGroup } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDialogDescription from '@n8n/design-system/components/N8nDialog/DialogDescription.vue';
+import N8nFormInput from '@n8n/design-system/components/N8nFormInput';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nText from '@n8n/design-system/components/N8nText';
+import type { Rule, RuleGroup } from '@n8n/design-system/types/form';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { getResourcePermissions } from '@n8n/permissions';
 import { useRootStore } from '@n8n/stores/useRootStore';

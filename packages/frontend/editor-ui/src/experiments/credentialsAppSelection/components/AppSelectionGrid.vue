@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue';
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { sublimeSearch } from '@n8n/utils/search/sublime-search';
 import { useCredentialsStore } from '@/features/credentials/credentials.store';

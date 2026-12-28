@@ -17,16 +17,14 @@ import {
 } from 'vue';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { useTimeoutFn } from '@vueuse/core';
-import {
-	N8nAnimatedCollapsibleContent,
-	N8nCallout,
-	N8nIcon,
-	N8nIconButton,
-	N8nLink,
-	N8nSpinner,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nAnimatedCollapsibleContent from '@n8n/design-system/components/N8nAnimatedCollapsibleContent/AnimatedCollapsibleContent.vue';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { CollapsibleRoot, CollapsibleTrigger } from 'reka-ui';
 import { diffText } from '@n8n/utils/diff-text';
 import SkillDiffCount from '@/features/agents/components/skillVersions/SkillDiffCount.vue';

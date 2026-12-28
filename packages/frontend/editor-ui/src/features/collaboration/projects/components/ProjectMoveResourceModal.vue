@@ -37,19 +37,17 @@ import {
 import PolicyViolationTypeIcon from '@/app/components/PolicyViolationTypeIcon.vue';
 import { usePolicyViolationLabels } from '@/app/composables/usePolicyViolationLabels';
 
-import {
-	N8nButton,
-	N8nCallout,
-	N8nCheckbox,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nDialogHeader,
-	N8nDialogDescription,
-	N8nDialogTitle,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nDialogHeader from '@n8n/design-system/components/N8nDialog/DialogHeader.vue';
+import N8nDialogDescription from '@n8n/design-system/components/N8nDialog/DialogDescription.vue';
+import N8nDialogTitle from '@n8n/design-system/components/N8nDialog/DialogTitle.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 
 defineOptions({ inheritAttrs: false });
 const props = defineProps<{

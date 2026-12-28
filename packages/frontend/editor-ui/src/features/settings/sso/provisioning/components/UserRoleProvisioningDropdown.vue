@@ -1,7 +1,9 @@
 <script lang="ts" setup>
 import { computed, h, useCssModule, type FunctionalComponent } from 'vue';
 import { ROLE } from '@n8n/api-types';
-import { N8nCallout, N8nSelect2, type SelectValue } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import { type SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { type SupportedProtocolType } from '../../sso.store';
 import { useRBACStore } from '@n8n/stores/rbac.store';

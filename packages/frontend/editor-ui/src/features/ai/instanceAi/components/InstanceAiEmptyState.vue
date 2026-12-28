@@ -1,5 +1,6 @@
 <script lang="ts" setup>
-import { N8nText, N8nIcon } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 
 const i18n = useI18n();

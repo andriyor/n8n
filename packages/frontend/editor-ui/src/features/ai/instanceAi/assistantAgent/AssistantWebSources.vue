@@ -1,5 +1,6 @@
 <script lang="ts" setup>
-import { N8nAiActivityStepGroup, N8nLink } from '@n8n/design-system';
+import N8nAiActivityStepGroup from '@n8n/design-system/components/N8nAiActivityStepGroup/AiActivityStepGroup.vue';
+import N8nLink from '@n8n/design-system/components/N8nLink';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 

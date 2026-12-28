@@ -12,7 +12,7 @@
  * because every row runs at once. At the end the verdicts land, the better side eases to the success
  * background, and lanes that ended the same fold to one slim line each.
  */
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { useNow } from '@vueuse/core';
 import { computed, ref, watch } from 'vue';

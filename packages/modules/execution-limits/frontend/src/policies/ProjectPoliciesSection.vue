@@ -1,12 +1,10 @@
 <script setup lang="ts">
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nButton,
-	N8nEmptyState,
-	N8nSettingsRowGroup,
-	N8nSettingsSection,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSettingsSection from '@n8n/design-system/components/N8nSettingsSection/SettingsSection.vue';
 import { useI18n } from '@n8n/i18n';
 import { TELEMETRY_EVENT } from '@n8n/telemetry';
 import { onMounted, ref } from 'vue';

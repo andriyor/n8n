@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import type { ChatArtifact } from '@n8n/api-types';
-import { N8nIconButton, N8nSelect2, N8nTooltip } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import type { SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';

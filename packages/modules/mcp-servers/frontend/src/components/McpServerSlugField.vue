@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { MCP_SERVER_SLUG_MAX_LENGTH } from '@n8n/api-types';
-import { N8nInput, N8nInputLabel, N8nText } from '@n8n/design-system';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { useId, useTemplateRef } from 'vue';
 

@@ -14,14 +14,12 @@ import type { AnnotationVote, ExecutionSummary } from 'n8n-workflow';
 import type { PermissionsRecord } from '@n8n/permissions';
 import { useI18n } from '@n8n/i18n';
 import { useStyles } from '@n8n/composables/useStyles';
-import {
-	N8nDialog,
-	N8nDialogClose,
-	N8nDialogHeader,
-	N8nDialogOverlay,
-	N8nSpinner,
-	N8nText,
-} from '@n8n/design-system';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogClose from '@n8n/design-system/components/N8nDialog/DialogClose.vue';
+import N8nDialogHeader from '@n8n/design-system/components/N8nDialog/DialogHeader.vue';
+import N8nDialogOverlay from '@n8n/design-system/components/N8nDialog/DialogOverlay.vue';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
 import {
 	CanvasLayerDepthKey,
 	CanvasNodesAddedToChatKey,

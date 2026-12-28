@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import type { ExecutionLimitPeriodUnit } from '@n8n/api-types';
-import { N8nIcon, N8nSettingsRow, N8nText, type IconName } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { computed, useId } from 'vue';
 
 import LimitPolicyIcon from './LimitPolicyIcon.vue';

@@ -1,5 +1,9 @@
 <script setup lang="ts">
-import { N8nButton, N8nFormInput, N8nText, N8nInput, N8nTooltip } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nFormInput from '@n8n/design-system/components/N8nFormInput';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 
 /**
  * Presentation shared by the project and instance role editors:

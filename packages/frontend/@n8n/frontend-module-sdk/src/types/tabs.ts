@@ -1,4 +1,4 @@
-import type { TabOptions } from '@n8n/design-system';
+import type { TabOptions } from '@n8n/design-system/types/tabs';
 
 /**
  * A project/overview tab a module contributes. `dynamicRoute` is resolved with

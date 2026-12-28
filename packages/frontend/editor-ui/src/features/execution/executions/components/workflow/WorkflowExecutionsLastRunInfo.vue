@@ -2,7 +2,9 @@
 import { computed, ref, watch } from 'vue';
 import { I18nT } from 'vue-i18n';
 import type { Iso8601DateTimeString } from '@n8n/api-types';
-import { N8nIconButton, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n } from '@n8n/i18n';
 import type { WorkflowSettings } from 'n8n-workflow';
 import { getWorkflowStatisticsTimes } from '@n8n/rest-api-client';

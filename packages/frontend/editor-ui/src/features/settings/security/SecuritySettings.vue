@@ -3,21 +3,19 @@ import { computed, onMounted, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import { useAsyncState } from '@vueuse/core';
 import { I18nT } from 'vue-i18n';
-import {
-	N8nAlertDialog,
-	N8nBadge,
-	N8nNotice,
-	N8nPreviewBadge,
-	N8nSettingsLayout,
-	N8nSettingsPageHeader,
-	N8nSettingsRow,
-	N8nSettingsRowConfigure,
-	N8nSettingsRowGroup,
-	N8nSettingsSection,
-	N8nSwitch,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nAlertDialog from '@n8n/design-system/components/N8nAlertDialog/AlertDialog.vue';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
+import N8nPreviewBadge from '@n8n/design-system/components/PreviewBadge/PreviewBadge.vue';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSettingsRowConfigure from '@n8n/design-system/components/N8nSettingsRowConfigure/SettingsRowConfigure.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSettingsSection from '@n8n/design-system/components/N8nSettingsSection/SettingsSection.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import type { RedactionFloor } from '@n8n/api-types';

@@ -1,5 +1,6 @@
 <script lang="ts" setup>
-import { N8nApprovalCard, type ApprovalOption } from '@n8n/design-system';
+import N8nApprovalCard from '@n8n/design-system/components/N8nApprovalCard/ApprovalCard.vue';
+import { type ApprovalOption } from '@n8n/design-system/components/N8nApprovalCard/ApprovalCard.vue';
 import { useI18n } from '@n8n/i18n';
 import type { InstanceAiApprovalAskReason, InstanceAiConfirmRequest } from '@n8n/api-types';
 import { computed, ref } from 'vue';

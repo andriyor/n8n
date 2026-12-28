@@ -1,4 +1,4 @@
-import { N8nDialog } from '@n8n/design-system';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
 import { flushPromises, mount } from '@vue/test-utils';
 import { describe, expect, it, vi } from 'vitest';
 import { defineComponent, h, inject, Teleport } from 'vue';

@@ -8,7 +8,10 @@
  */
 import { computed, onMounted, ref, watch } from 'vue';
 import type { AgentEvalDraftCase } from '@n8n/api-types';
-import { N8nButton, N8nCallout, N8nIcon, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import { useToast } from '@n8n/composables/useToast';
 import { useI18n } from '@n8n/i18n';

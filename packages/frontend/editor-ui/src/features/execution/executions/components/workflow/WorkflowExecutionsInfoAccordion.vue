@@ -11,11 +11,13 @@ import { useI18n } from '@n8n/i18n';
 import { useInjectWorkflowId } from '@/app/composables/useInjectWorkflowId';
 import { useWorkflowSaving } from '@/app/composables/useWorkflowSaving';
 import { injectWorkflowDocumentStore } from '@/app/stores/workflowDocument.store';
-import type { IconColor } from '@n8n/design-system';
-import { type IAccordionItem } from '@n8n/design-system';
-import { type IconName } from '@n8n/design-system';
+import type { IconColor } from '@n8n/design-system/types/icon';
+import { type IAccordionItem } from '@n8n/design-system/components/N8nInfoAccordion/InfoAccordion.vue';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 
-import { N8nInfoAccordion, N8nLink, N8nTooltip } from '@n8n/design-system';
+import N8nInfoAccordion from '@n8n/design-system/components/N8nInfoAccordion';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 interface IWorkflowSaveSettings {
 	saveFailedExecutions: boolean;
 	saveSuccessfulExecutions: boolean;

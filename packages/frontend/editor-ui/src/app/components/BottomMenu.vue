@@ -1,18 +1,15 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
 import { useRouter } from 'vue-router';
-import {
-	N8nBadge,
-	N8nDropdownMenu,
-	N8nDropdownMenuItem,
-	N8nMenuItem,
-	N8nNewBadge,
-	N8nPreviewBadge,
-	N8nScrollArea,
-	isCustomMenuItem,
-	type DropdownMenuItemProps,
-	type IMenuItem,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nDropdownMenuItem from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenuItem.vue';
+import N8nMenuItem from '@n8n/design-system/components/N8nMenuItem';
+import N8nNewBadge from '@n8n/design-system/components/NewBadge/NewBadge.vue';
+import N8nPreviewBadge from '@n8n/design-system/components/PreviewBadge/PreviewBadge.vue';
+import N8nScrollArea from '@n8n/design-system/components/N8nScrollArea';
+import { isCustomMenuItem, type IMenuItem } from '@n8n/design-system/types/menu';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import type { SettingsSectionGroup } from '@/app/composables/useSettingsItems';
 import { useBalanceBadgeVariant } from '@/experiments/gatewayCreditsTopUpNudges/composables/useBalanceBadgeVariant';
 

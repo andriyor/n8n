@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 
-import { N8nSelect2, N8nText } from '@n8n/design-system';
-import type { SelectOptionBase, SelectValue } from '@n8n/design-system';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import type { SelectOptionBase, SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 
 type BuilderMode = 'build' | 'plan';

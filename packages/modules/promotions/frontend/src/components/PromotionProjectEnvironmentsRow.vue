@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { useToast } from '@n8n/composables/useToast';
-import { N8nSettingsRow, N8nSwitch, N8nText } from '@n8n/design-system';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { ResponseError } from '@n8n/rest-api-client';
 import { useRootStore } from '@n8n/stores/useRootStore';

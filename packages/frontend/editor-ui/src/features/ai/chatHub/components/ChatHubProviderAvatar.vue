@@ -3,7 +3,7 @@ import { type ChatHubProvider, type ChatModelDto } from '@n8n/api-types';
 import { computed } from 'vue';
 import ChatHubAgentAvatar from './ChatHubAgentAvatar.vue';
 import { createFakeAgent } from '../chat.utils';
-import type { IconOrEmoji } from '@n8n/design-system';
+import type { IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 
 const { provider, icon } = defineProps<{
 	provider: ChatHubProvider;

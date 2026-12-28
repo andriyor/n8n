@@ -1,6 +1,10 @@
 <script setup lang="ts">
-import { N8nBreadcrumbs, N8nButton, N8nIcon, N8nIconButton, N8nTooltip } from '@n8n/design-system';
-import type { PathItem } from '@n8n/design-system';
+import N8nBreadcrumbs from '@n8n/design-system/components/N8nBreadcrumbs';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import type { PathItem } from '@n8n/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 

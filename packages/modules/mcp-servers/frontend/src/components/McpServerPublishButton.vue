@@ -1,12 +1,10 @@
 <script setup lang="ts">
 import type { McpServerPublishState } from '@n8n/api-types';
-import {
-	N8nActionDropdown,
-	N8nButton,
-	N8nIconButton,
-	N8nTooltip,
-	type ActionDropdownItem,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 

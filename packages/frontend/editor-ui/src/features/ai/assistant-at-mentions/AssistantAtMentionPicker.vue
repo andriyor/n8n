@@ -1,15 +1,12 @@
 <script setup lang="ts">
-import {
-	N8nDropdownMenu,
-	N8nButton,
-	N8nIcon,
-	N8nIconButton,
-	N8nSpinner,
-	N8nText,
-	N8nTooltip,
-	type DropdownMenuExposed,
-	type DropdownMenuItemProps,
-} from '@n8n/design-system';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type DropdownMenuExposed, type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { useI18n } from '@n8n/i18n';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import { useDebounceFn, useElementSize } from '@vueuse/core';

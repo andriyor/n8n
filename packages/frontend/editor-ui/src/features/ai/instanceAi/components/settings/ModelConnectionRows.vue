@@ -1,14 +1,12 @@
 <script setup lang="ts">
 import type { InstanceAiProviderConnection } from '@n8n/api-types';
-import {
-	N8nButton,
-	N8nDropdownMenu,
-	N8nIcon,
-	N8nSettingsRow,
-	N8nSettingsRowGroup,
-	N8nText,
-	type DropdownMenuItemProps,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { useI18n } from '@n8n/i18n';
 import { useModelConnectionLabels } from '@/features/ai/instanceAi/composables/useModelConnectionLabels';
 import CredentialIcon from '@/features/credentials/components/CredentialIcon.vue';

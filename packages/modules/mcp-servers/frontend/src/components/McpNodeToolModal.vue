@@ -10,7 +10,10 @@ import {
 import { useLatestFetch } from '@n8n/composables/useLatestFetch';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useToast } from '@n8n/composables/useToast';
-import { N8nButton, N8nCallout, N8nIcon, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import {
 	capabilities,
 	capabilityRegistry,

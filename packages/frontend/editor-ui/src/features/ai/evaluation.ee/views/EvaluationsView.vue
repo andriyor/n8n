@@ -13,7 +13,9 @@ import orderBy from 'lodash/orderBy';
 import { useToast } from '@n8n/composables/useToast';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 
-import { N8nButton, N8nIconButton, N8nPopover } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
 
 const props = defineProps<{
 	workflowId: string;

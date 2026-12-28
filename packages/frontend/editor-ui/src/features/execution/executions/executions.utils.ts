@@ -45,7 +45,7 @@ import type { SelfHealingResultOutcome } from '@n8n/api-types';
 import { h, type FunctionalComponent } from 'vue';
 import NodeExecutionErrorMessage from '@/app/components/NodeExecutionErrorMessage.vue';
 import { isGatewayTrialRequestCostLimitError } from '@/features/ai/gateway/gatewayErrors';
-import { N8nLink } from '@n8n/design-system';
+import N8nLink from '@n8n/design-system/components/N8nLink';
 import { parse } from 'flatted';
 import { useNodeTypesStore } from '@/app/stores/nodeTypes.store';
 

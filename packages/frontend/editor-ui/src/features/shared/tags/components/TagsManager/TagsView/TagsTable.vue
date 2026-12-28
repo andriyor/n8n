@@ -6,7 +6,9 @@ import type { BaseTextKey } from '@n8n/i18n';
 import { useI18n } from '@n8n/i18n';
 
 import { ElTable, ElTableColumn } from 'element-plus';
-import { N8nButton, N8nIconButton, N8nInput } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
 interface Props {
 	rows: ITagRow[];
 	isLoading: boolean;

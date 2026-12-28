@@ -4,7 +4,11 @@
  * read-only live view that opens the browser tab, and a stop button. A finished task stays, with
  * no browser, until its result reaches the assistant.
  */
-import { N8nText, N8nIcon, N8nIconButton, N8nSpinner, type IconName } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { useI18n } from '@n8n/i18n';
 import { computed, inject } from 'vue';
 

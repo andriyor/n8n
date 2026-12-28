@@ -2,7 +2,10 @@
 import { computed, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import type { AgentThreadMemoryDto } from '@n8n/api-types';
-import { N8nBadge, N8nIconButton, N8nLink, N8nText } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useToast } from '@n8n/composables/useToast';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';

@@ -1,7 +1,9 @@
 <script lang="ts" setup>
 import { computed, watch } from 'vue';
 import { storeToRefs } from 'pinia';
-import { N8nIconButton, N8nStatusDot, N8nText } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nStatusDot from '@n8n/design-system/components/N8nStatusDot';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 
 import { useInstanceAiFreeNudgeStore } from '../stores/instanceAiFreeNudge.store';

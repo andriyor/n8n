@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { N8nBadge } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
 import { useI18n } from '@n8n/i18n';
 import type { Version, VersionNode } from '@n8n/rest-api-client/api/versions';
 

@@ -8,7 +8,7 @@ import { highlighter } from '../../plugins/codemirror/resolvableHighlighter';
 import type { Plaintext, Resolved, Segment } from '@/app/types/expressions';
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { forceParse } from '@/app/utils/forceParse';
-import { N8nHtmlPreview } from '@n8n/design-system';
+import N8nHtmlPreview from '@n8n/design-system/components/N8nHtmlPreview';
 import RunDataMarkdown from '@/features/ndv/runData/components/RunDataMarkdown.vue';
 
 interface ExpressionOutputProps {

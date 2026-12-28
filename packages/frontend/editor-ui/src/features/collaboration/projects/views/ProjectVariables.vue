@@ -18,17 +18,15 @@ import { usePageRedirectionHelper } from '@/app/composables/usePageRedirectionHe
 import { EnterpriseEditionFeature, MODAL_CONFIRM } from '@/app/constants';
 import { VARIABLE_MODAL_KEY } from '@/features/settings/environments.ee/environments.constants';
 import { getResourcePermissions } from '@n8n/permissions';
-import {
-	N8nEmptyState,
-	N8nBadge,
-	N8nButton,
-	N8nCheckbox,
-	N8nIcon,
-	N8nInputLabel,
-	N8nLink,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { N8nOption, N8nSelect } from '@n8n/design-system/legacy';
 import { useAsyncState } from '@vueuse/core';
 import pickBy from 'lodash/pickBy';
@@ -43,7 +41,7 @@ import { useProjectPages } from '@/features/collaboration/projects/composables/u
 import { useProjectsStore } from '@/features/collaboration/projects/projects.store';
 import ProjectHeader from '@/features/collaboration/projects/components/ProjectHeader.vue';
 import { isVariableResource } from '@/app/utils/typeGuards';
-import type { IconOrEmoji } from '@n8n/design-system';
+import type { IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 
 const settingsStore = useSettingsStore();
 const environmentsStore = useEnvironmentsStore();

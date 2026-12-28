@@ -1,7 +1,7 @@
 import { createTestingPinia } from '@pinia/testing';
 import userEvent from '@testing-library/user-event';
 import { within } from '@testing-library/vue';
-import type { IMenuItem } from '@n8n/design-system';
+import type { IMenuItem } from '@n8n/design-system/types/menu';
 import { createComponentRenderer } from '@/__tests__/render';
 import BottomMenu from './BottomMenu.vue';
 

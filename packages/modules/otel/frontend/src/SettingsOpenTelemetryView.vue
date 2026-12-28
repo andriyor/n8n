@@ -2,25 +2,23 @@
 import { useDocumentTitle } from '@n8n/composables/useDocumentTitle';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nSpinner,
-	N8nButton,
-	N8nCheckbox,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogClose,
-	N8nDialogDescription,
-	N8nDialogFooter,
-	N8nInput,
-	N8nInputLabel,
-	N8nSelect2,
-	N8nSettingsEnableRow,
-	N8nSettingsLayout,
-	N8nSettingsPageHeader,
-	N8nSettingsRowGroup,
-	N8nSettingsSaveBar,
-	N8nSettingsSection,
-} from '@n8n/design-system';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogClose from '@n8n/design-system/components/N8nDialog/DialogClose.vue';
+import N8nDialogDescription from '@n8n/design-system/components/N8nDialog/DialogDescription.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nSettingsEnableRow from '@n8n/design-system/components/N8nSettingsEnableRow/SettingsEnableRow.vue';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSettingsSaveBar from '@n8n/design-system/components/N8nSettingsSaveBar/SettingsSaveBar.vue';
+import N8nSettingsSection from '@n8n/design-system/components/N8nSettingsSection/SettingsSection.vue';
 import { useI18n } from '@n8n/i18n';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import { computed, ref, watch, onMounted } from 'vue';

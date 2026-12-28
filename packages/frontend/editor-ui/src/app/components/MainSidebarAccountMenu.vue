@@ -1,15 +1,13 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue';
 import { useRouter } from 'vue-router';
-import {
-	N8nAvatar,
-	N8nDropdownMenu,
-	N8nDropdownMenuItem,
-	N8nIcon,
-	N8nText,
-	N8nTooltip,
-	type DropdownMenuItemProps,
-} from '@n8n/design-system';
+import N8nAvatar from '@n8n/design-system/components/N8nAvatar';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nDropdownMenuItem from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenuItem.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { useI18n } from '@n8n/i18n';
 import { useElementOverflow } from '@n8n/composables/useElementOverflow';
 import { useTelemetry } from '@n8n/composables/useTelemetry';

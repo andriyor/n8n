@@ -4,7 +4,9 @@ import CharacterCount from '@/app/components/CharacterCount.vue';
 import { useI18n } from '@n8n/i18n';
 import type { ICredentialsDecryptedResponse, ICredentialsResponse } from '../../credentials.types';
 import { ElCol, ElRow } from 'element-plus';
-import { N8nInput, N8nInputLabel, N8nText } from '@n8n/design-system';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { CREDENTIAL_DESCRIPTION_MAX_LENGTH } from '@n8n/api-types';
 import { useId } from 'vue';
 type Props = {

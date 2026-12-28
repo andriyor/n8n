@@ -7,7 +7,10 @@
  */
 import type { ModelComparisonStatus } from '@n8n/api-types';
 import { useToast } from '@n8n/composables/useToast';
-import { N8nBadge, N8nButton, N8nIconButton, N8nText } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { computed, onMounted, ref, toRef } from 'vue';
 

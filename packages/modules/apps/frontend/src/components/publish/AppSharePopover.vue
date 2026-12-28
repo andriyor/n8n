@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import type { AppResponse } from '@n8n/api-types';
-import { N8nText, N8nIconButton, N8nPopover } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
 import { useI18n } from '@n8n/i18n';
 
 import AppLinkField from './AppLinkField.vue';

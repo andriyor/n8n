@@ -1,13 +1,15 @@
 <script setup lang="ts">
 import { computed, ref, watch, onBeforeUnmount } from 'vue';
-import { N8nDialog, N8nDialogBody } from '@n8n/design-system';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
 import VueJsonPretty from 'vue-json-pretty';
 import RunDataMarkdown from './RunDataMarkdown.vue';
 import { BINARY_DATA_VIEW_MODAL_KEY } from '@/app/constants';
 import { useI18n } from '@n8n/i18n';
 import { useUIStore } from '@/app/stores/ui.store';
 import { useWorkflowsStore } from '@/app/stores/workflows.store';
-import { N8nHtmlPreview, type BinaryMetadata } from '@n8n/design-system';
+import N8nHtmlPreview from '@n8n/design-system/components/N8nHtmlPreview';
+import { type BinaryMetadata } from '@n8n/design-system/types/binary';
 
 defineOptions({ inheritAttrs: false });
 

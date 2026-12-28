@@ -1,13 +1,10 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue';
-import {
-	N8nSelect2,
-	N8nSettingsRow,
-	N8nSettingsRowGroup,
-	N8nSettingsSection,
-	type SelectOptionBase,
-	type SelectValue,
-} from '@n8n/design-system';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSettingsSection from '@n8n/design-system/components/N8nSettingsSection/SettingsSection.vue';
+import { type SelectOptionBase, type SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
 import { useI18n } from '@n8n/i18n';
 import { useToast } from '@n8n/composables/useToast';
 

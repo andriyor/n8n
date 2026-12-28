@@ -1,13 +1,11 @@
 <script lang="ts" setup>
 import { computed, ref } from 'vue';
-import {
-	N8nButton,
-	N8nCheckbox,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { i18n as locale } from '@n8n/i18n';
 
 defineOptions({ inheritAttrs: false });

@@ -92,18 +92,16 @@ import { useTrimmedRunDataFill } from '@/features/ndv/runData/composables/useTri
 import NDVEmptyState from '@/features/ndv/panel/components/NDVEmptyState.vue';
 import { type SearchShortcut } from '@/features/workflows/canvas/canvas.types';
 
-import {
-	N8nBlockUi,
-	N8nButton,
-	N8nCallout,
-	N8nIconButton,
-	N8nInfoTip,
-	N8nLink,
-	N8nSpinner,
-	N8nTabs,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nBlockUi from '@n8n/design-system/components/N8nBlockUi';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { N8nOption, N8nSelect } from '@n8n/design-system/legacy';
 import { injectWorkflowDocumentStore } from '@/app/stores/workflowDocument.store';
 import { resolveContributedComponent } from '@/app/utils/resolveContributedComponent';

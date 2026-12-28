@@ -1,8 +1,10 @@
 <script lang="ts" setup>
-import { N8nText, N8nUserInfo, type UserAction } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nUserInfo from '@n8n/design-system/components/N8nUserInfo';
+import { type UserAction } from '@n8n/design-system/types/user';
 import { N8nDataTableServer } from '@n8n/design-system/legacy';
 import type { TableHeader, TableOptions } from '@n8n/design-system/legacy';
-import type { UsersInfoProps } from '@n8n/design-system';
+import type { UsersInfoProps } from '@n8n/design-system/components/N8nUserInfo/UserInfo.vue';
 import { useI18n } from '@n8n/i18n';
 import type { AllRolesMap, Role } from '@n8n/permissions';
 import { computed, ref } from 'vue';

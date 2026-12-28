@@ -1,7 +1,8 @@
 <script lang="ts" setup>
 import { computed, onMounted, ref, type Component } from 'vue';
 import { ROLE } from '@n8n/api-types';
-import { N8nAlertDialog, N8nText } from '@n8n/design-system';
+import N8nAlertDialog from '@n8n/design-system/components/N8nAlertDialog/AlertDialog.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { useUsersStore } from '@n8n/stores/users.store';
 import { AI_GATEWAY_TOP_UP_MODAL_KEY } from '@/app/constants';

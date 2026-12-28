@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import { useAgentApprovalDestinationsEnabled } from '@/features/agents/composables/useAgentApprovalDestinationsEnabled';
-import { N8nCallout, N8nInput, N8nSpinner, N8nText } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import type { AgentApprovalRoute, McpToolPermissions } from '@n8n/api-types';
 import { computed, ref, watch } from 'vue';

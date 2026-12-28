@@ -2,7 +2,8 @@
 import { useUsersStore } from '@n8n/stores/users.store';
 import { computed } from 'vue';
 
-import { N8nIcon, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 export interface Props {
 	hint: string;
 }

@@ -1,6 +1,6 @@
 import { useElementSize } from '@vueuse/core';
 import { computed, type ComputedRef, type Ref } from 'vue';
-import type { SettingsRowLayout } from '@n8n/design-system';
+import type { SettingsRowLayout } from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
 
 export type WorkflowSettingsRowLayout = Extract<SettingsRowLayout, 'horizontal' | 'vertical'>;
 

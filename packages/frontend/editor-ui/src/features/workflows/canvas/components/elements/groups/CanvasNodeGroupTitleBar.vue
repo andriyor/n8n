@@ -1,5 +1,8 @@
 <script setup lang="ts">
-import { N8nIcon, N8nIconButton, N8nInlineTextEdit, N8nTooltip } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInlineTextEdit from '@n8n/design-system/components/N8nInlineTextEdit';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n } from '@n8n/i18n';
 import { Handle, Position, useVueFlow } from '@xyflow/vue';
 import {

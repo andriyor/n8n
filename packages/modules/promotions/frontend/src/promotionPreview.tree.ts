@@ -4,7 +4,7 @@ import type {
 	PromotionResource,
 	PromotionResourceType,
 } from '@n8n/api-types';
-import type { IconName } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 
 import type { ResourceKey } from './promotionPreview.selection';
 

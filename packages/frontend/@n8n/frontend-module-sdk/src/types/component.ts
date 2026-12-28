@@ -1,5 +1,6 @@
 import type { AgentPersonalisation, WorkflowReviewVersionSnapshot } from '@n8n/api-types';
-import type { DatatableColumn, DialogSize } from '@n8n/design-system';
+import type { DatatableColumn } from '@n8n/design-system/types/datatable';
+import type { DialogSize } from '@n8n/design-system/components/N8nDialog/Dialog.types';
 import type {
 	INode,
 	INodeParameters,

@@ -1,7 +1,10 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import type { WhatsAppMetaStatus } from '@n8n/api-types';
-import { N8nButton, N8nCallout, N8nLink, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 
 import { metaTitleKey, presentWhatsAppMetaState } from './metaStatus';

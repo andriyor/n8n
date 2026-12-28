@@ -5,7 +5,7 @@ import Card from '@/app/components/CollectionWorkflowCard.vue';
 import TemplatesInfoCard from './TemplatesInfoCard.vue';
 import { VueAgile } from 'vue-agile';
 
-import { N8nIcon } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 type SliderRef = InstanceType<typeof VueAgile>;
 
 const props = withDefaults(

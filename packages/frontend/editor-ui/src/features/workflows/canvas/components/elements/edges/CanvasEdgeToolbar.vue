@@ -4,7 +4,7 @@ import { computed, useCssModule } from 'vue';
 import type { NodeConnectionType } from 'n8n-workflow';
 import { isHitlToolType, NodeConnectionTypes } from 'n8n-workflow';
 
-import { N8nIconButton } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
 import { AGENT_NODE_TYPE, AGENT_TOOL_NODE_TYPE } from '@/app/constants';
 import CanvasEdgeTooltip from './CanvasEdgeTooltip.vue';
 import {

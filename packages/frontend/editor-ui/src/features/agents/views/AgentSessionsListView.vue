@@ -37,8 +37,11 @@ import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { computed, inject, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 
-import { N8nButton, N8nEmptyState, N8nSegmentControl, N8nSwitch } from '@n8n/design-system';
-import type { DropdownMenuItemProps } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 
 const sessionFilterFields: Array<[keyof AgentSessionFilters, AgentSessionFilterName]> = [
 	['status', 'status'],

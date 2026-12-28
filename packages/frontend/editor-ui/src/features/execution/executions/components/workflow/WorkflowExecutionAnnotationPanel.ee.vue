@@ -6,13 +6,11 @@ import { getResourcePermissions } from '@n8n/permissions';
 import { useWorkflowsListStore } from '@/app/stores/workflowsList.store';
 import { useInjectWorkflowId } from '@/app/composables/useInjectWorkflowId';
 
-import {
-	N8nBadge,
-	N8nButton,
-	N8nDropdownMenu,
-	N8nText,
-	type DropdownMenuExposed,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type DropdownMenuExposed } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 const props = defineProps<{
 	execution: ExecutionSummary & {
 		customData?: Record<string, string>;

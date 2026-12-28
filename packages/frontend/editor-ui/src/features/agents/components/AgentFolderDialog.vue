@@ -2,14 +2,12 @@
 import { TELEMETRY_EVENT } from '@n8n/telemetry';
 import { useAgentTelemetry } from '../composables/useAgentTelemetry';
 import { computed, ref, watch } from 'vue';
-import {
-	N8nButton,
-	N8nInput,
-	N8nInputLabel,
-	N8nRadioGroup,
-	N8nRadioGroupItem,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nRadioGroup from '@n8n/design-system/components/N8nRadioGroup/RadioGroup.vue';
+import N8nRadioGroupItem from '@n8n/design-system/components/N8nRadioGroup/RadioGroupItem.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { useToast } from '@n8n/composables/useToast';

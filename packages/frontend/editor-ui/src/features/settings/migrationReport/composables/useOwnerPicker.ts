@@ -1,5 +1,5 @@
 import type { BreakingChangeRuleDetailWorkflow, BreakingChangeWorkflowOwner } from '@n8n/api-types';
-import type { IUser } from '@n8n/design-system';
+import type { IUser } from '@n8n/design-system/types/user';
 import { useToast } from '@n8n/composables/useToast';
 import { useI18n } from '@n8n/i18n';
 import * as breakingChangesApi from '@n8n/rest-api-client/api/breaking-changes';

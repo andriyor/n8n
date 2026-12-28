@@ -1,11 +1,9 @@
 <script setup lang="ts">
-import {
-	N8nButton,
-	N8nCard,
-	N8nIcon,
-	N8nText,
-	N8nAnimatedCollapsibleContent as AnimatedCollapsibleContent,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import AnimatedCollapsibleContent from '@n8n/design-system/components/N8nAnimatedCollapsibleContent/AnimatedCollapsibleContent.vue';
 import { computed, ref } from 'vue';
 import { useI18n } from '@n8n/i18n';
 import { CollapsibleRoot, CollapsibleTrigger } from 'reka-ui';

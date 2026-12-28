@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { WorkflowReviewEligibleReviewer } from '@n8n/api-types';
-import { N8nAvatar, N8nIcon } from '@n8n/design-system';
+import N8nAvatar from '@n8n/design-system/components/N8nAvatar';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 
 /**
  * The avatar column of a feed entry that names a person: the actor's avatar, or a person

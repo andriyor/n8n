@@ -2,7 +2,11 @@
 import { computed } from 'vue';
 import dateformat from 'dateformat';
 import type { ServiceAccountResponse } from '@n8n/api-types';
-import { N8nActionDropdown, N8nBadge, N8nIcon, N8nLink, N8nText } from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nDataTableServer } from '@n8n/design-system/legacy';
 import type { TableHeader, TableOptions } from '@n8n/design-system/legacy';
 import { VIEWS } from '@n8n/frontend-constants/views';

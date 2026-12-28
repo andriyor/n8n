@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { N8nIcon, N8nSpinner } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
 import { useI18n } from '@n8n/i18n';
 import type { ITemplatesWorkflowFull } from '@n8n/rest-api-client';
 import uniqBy from 'lodash/uniqBy';

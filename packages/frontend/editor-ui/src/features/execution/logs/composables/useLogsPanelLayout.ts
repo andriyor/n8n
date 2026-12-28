@@ -10,7 +10,7 @@ import {
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useLogsStore } from '@/app/stores/logs.store';
 import { LogsPanelHostKey } from '@/app/constants/injectionKeys';
-import { useResizablePanel } from '@n8n/design-system';
+import { useResizablePanel } from '@n8n/design-system/composables/useResizablePanel';
 import { usePopOutWindow } from '@/features/execution/logs/composables/usePopOutWindow';
 import {
 	LOGS_PANEL_STATE,

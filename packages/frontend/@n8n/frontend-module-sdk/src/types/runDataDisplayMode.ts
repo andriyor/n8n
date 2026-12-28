@@ -1,4 +1,4 @@
-import type { IconName } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import type { INode, INodeExecutionData } from 'n8n-workflow';
 import type { Component } from 'vue';
 

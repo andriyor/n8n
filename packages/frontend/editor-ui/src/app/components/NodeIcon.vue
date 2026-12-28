@@ -5,7 +5,7 @@ import type { VersionNode } from '@n8n/rest-api-client/api/versions';
 import type { INode } from 'n8n-workflow';
 import { computed } from 'vue';
 
-import { N8nNodeIcon } from '@n8n/design-system';
+import N8nNodeIcon from '@n8n/design-system/components/N8nNodeIcon';
 import { useNodeIconSource } from '../composables/useNodeIconSource';
 type Props = {
 	size?: number;

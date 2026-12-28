@@ -11,7 +11,8 @@ import {
 
 import { useDataTableStore } from '@/features/core/dataTable/dataTable.store';
 import type { DataTable } from '@/features/core/dataTable/dataTable.types';
-import { type ActionDropdownItem, N8nActionDropdown } from '@n8n/design-system';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 import { escapeHtml } from '@/app/utils/htmlUtils';

@@ -37,7 +37,7 @@ import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { inject } from 'vue';
 import { ChatHubToolContextKey, ExpressionLocalResolveContextSymbol } from '@/app/constants';
 
-import { N8nInputLabel } from '@n8n/design-system';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
 import { useCollectionOverhaul } from '@/app/composables/useCollectionOverhaul';
 import { useParameterInputContribution } from '@/features/ndv/parameters/composables/useParameterInputContribution';
 import type { ParameterOptionsOverrides } from '@/features/ndv/shared/ndv.utils';

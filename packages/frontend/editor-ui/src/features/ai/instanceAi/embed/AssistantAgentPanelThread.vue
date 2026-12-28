@@ -15,7 +15,7 @@ import {
 	type InstanceAiHandoffContext,
 	type InstanceAiPrefillPayload,
 } from '@n8n/api-types';
-import { N8nChatRating } from '@n8n/design-system';
+import N8nChatRating from '@n8n/design-system/components/N8nChatRating/ChatRating.vue';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { computed, provide, ref, useTemplateRef, watch, type Ref } from 'vue';

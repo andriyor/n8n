@@ -2,7 +2,8 @@
 import { computed } from 'vue';
 import { useI18n } from '@n8n/i18n';
 import { truncateBeforeLast } from '@n8n/utils/string/truncate';
-import { N8nAiModelSelectorDropdown, type AiModelSelectorMenuItem } from '@n8n/design-system';
+import N8nAiModelSelectorDropdown from '@n8n/design-system/components/N8nAiModelSelectorDropdown/AiModelSelectorDropdown.vue';
+import { type AiModelSelectorMenuItem } from '@n8n/design-system/components/N8nAiModelSelectorDropdown/AiModelSelectorDropdown.types';
 
 import ModelSelectorTriggerIcon from './model-selector/ModelSelectorTriggerIcon.vue';
 import ModelSelectorItemLeadingIcon from './model-selector/ModelSelectorItemLeadingIcon.vue';

@@ -17,14 +17,12 @@ import { useUIStore } from '@/app/stores/ui.store';
 import { useWorkflowsListStore } from '@/app/stores/workflowsList.store';
 import type { WorkflowResource } from '@/Interface';
 
-import {
-	N8nButton,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nNotice,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
+import N8nText from '@n8n/design-system/components/N8nText';
 import NodesInWorkflowTable from './NodesInWorkflowTable.vue';
 
 defineOptions({ inheritAttrs: false });

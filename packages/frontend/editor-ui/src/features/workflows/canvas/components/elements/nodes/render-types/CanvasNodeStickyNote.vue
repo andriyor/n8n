@@ -6,7 +6,7 @@ import { ref, computed, useCssModule, onMounted, onBeforeUnmount } from 'vue';
 import { NodeResizer } from '@xyflow/vue';
 import type { OnResize, XYPosition } from '@xyflow/vue';
 
-import { N8nSticky } from '@n8n/design-system';
+import N8nSticky from '@n8n/design-system/components/N8nSticky';
 defineOptions({
 	inheritAttrs: false,
 });

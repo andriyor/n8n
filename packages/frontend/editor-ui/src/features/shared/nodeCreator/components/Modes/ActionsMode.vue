@@ -40,7 +40,8 @@ import QuickConnectBanner from '@/features/credentials/quickConnect/components/Q
 import { useGatewayCreditsPromotion } from '@/features/credentials/gatewayCreditsPromotion/useGatewayCreditsPromotion';
 import GatewayCreditsPromotion from '@/features/credentials/gatewayCreditsPromotion/GatewayCreditsPromotion.vue';
 
-import { N8nCallout, N8nInfoTip } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
 const emit = defineEmits<{
 	nodeTypeSelected: [value: NodeTypeSelectedPayload[]];
 }>();

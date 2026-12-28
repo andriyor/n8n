@@ -20,7 +20,10 @@ import { computed, ref, useCssModule } from 'vue';
 import { telemetry } from '@/app/plugins/telemetry';
 import { useRootStore } from '@n8n/stores/useRootStore';
 
-import { N8nButton, N8nDropdownMenu, N8nSegmentControl, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 const props = withDefaults(
 	defineProps<{

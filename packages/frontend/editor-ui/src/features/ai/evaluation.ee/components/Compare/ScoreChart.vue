@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { N8nSegmentControl, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref } from 'vue';
 

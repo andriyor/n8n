@@ -7,7 +7,7 @@ import { getThemedValue } from '@/app/utils/nodeTypesUtils';
 import { getNodeIconSource, type NodeIconSource } from '@/app/utils/nodeIcon';
 import type { ICredentialType } from 'n8n-workflow';
 import { computed } from 'vue';
-import { N8nNodeIcon } from '@n8n/design-system';
+import N8nNodeIcon from '@n8n/design-system/components/N8nNodeIcon';
 import type { AppliedThemeOption } from '@/Interface';
 
 const props = defineProps<{

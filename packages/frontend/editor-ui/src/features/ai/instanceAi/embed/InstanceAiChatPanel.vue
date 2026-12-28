@@ -32,7 +32,9 @@ import type {
 	InstanceAiThreadSummary,
 	SystemAgentThreadSummary,
 } from '@n8n/api-types';
-import { N8nIconButton, N8nTooltip, TOOLTIP_DELAY_MS } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { TOOLTIP_DELAY_MS } from '@n8n/design-system/constants';
 import { useI18n } from '@n8n/i18n';
 import { useToast } from '@n8n/composables/useToast';
 import { useDeviceSupport } from '@n8n/composables/useDeviceSupport';

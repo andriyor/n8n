@@ -6,24 +6,24 @@ import { useI18n } from '@n8n/i18n';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import type { PermissionsRecord } from '@n8n/permissions';
 import { checkExhaustive } from '@/app/utils/typeGuards';
-import type { DropdownMenuItemProps, IconColor } from '@n8n/design-system';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import type { IconColor } from '@n8n/design-system/types/icon';
 import type { ExecutionStatus, ExecutionSummary } from 'n8n-workflow';
 import type { ExecutionRunBy as RunBy } from '@n8n/api-types';
 import ExecutionRunBy from '@/features/execution/executions/components/ExecutionRunBy.vue';
 import { executionStarter } from '@/features/execution/executions/executionStarter';
 import { isIndefiniteWait } from 'n8n-workflow';
 import { computed, ref, useCssModule } from 'vue';
-import { N8nSpinner, type IconName } from '@n8n/design-system';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 
-import {
-	N8nBadge,
-	N8nButton,
-	N8nCheckbox,
-	N8nDropdownMenu,
-	N8nIcon,
-	N8nIconButton,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import PrivateCredentialIcon from '@/features/resolvers/components/PrivateCredentialIcon.vue';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import EngineBadge from '@/app/components/EngineBadge.vue';

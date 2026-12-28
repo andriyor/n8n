@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { LinkItemProps } from '@/Interface';
 
-import { N8nNodeIcon } from '@n8n/design-system';
+import N8nNodeIcon from '@n8n/design-system/components/N8nNodeIcon';
 import { N8nNodeCreatorNode } from '@n8n/design-system/legacy';
 export interface Props {
 	link: LinkItemProps;

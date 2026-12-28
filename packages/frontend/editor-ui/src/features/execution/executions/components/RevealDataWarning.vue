@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { N8nLink } from '@n8n/design-system';
+import N8nLink from '@n8n/design-system/components/N8nLink';
 import { useI18n } from '@n8n/i18n';
 import { EXECUTION_DATA_REDACTION_DOCS_URL } from '@/app/constants';
 

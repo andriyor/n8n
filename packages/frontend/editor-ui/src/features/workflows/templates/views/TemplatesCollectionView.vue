@@ -15,7 +15,8 @@ import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useDocumentTitle } from '@/app/composables/useDocumentTitle';
 import { useI18n } from '@n8n/i18n';
 
-import { N8nMarkdown, N8nText } from '@n8n/design-system';
+import N8nMarkdown from '@n8n/design-system/components/N8nMarkdown';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nLoading } from '@n8n/design-system/legacy';
 const externalHooks = useExternalHooks();
 const templatesStore = useTemplatesStore();

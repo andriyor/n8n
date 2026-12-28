@@ -1,13 +1,11 @@
 <script setup lang="ts">
 import { n8nChatOriginLabelKey } from '../composables/useAgentsN8nChatVariantC';
-import {
-	N8nButton,
-	N8nCheckbox,
-	N8nPopover,
-	N8nSelect2 as N8nSelect,
-	N8nTagsInput2 as N8nTagsInput,
-	type TagsInputValue,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
+import N8nSelect from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nTagsInput from '@n8n/design-system/v2/components/TagsInput/TagsInput.vue';
+import { type TagsInputValue } from '@n8n/design-system/v2/components/TagsInput/TagsInput.types';
 import { useI18n } from '@n8n/i18n';
 import { ElDatePicker } from 'element-plus';
 import { computed } from 'vue';

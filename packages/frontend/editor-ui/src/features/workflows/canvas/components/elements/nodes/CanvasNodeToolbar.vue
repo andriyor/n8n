@@ -14,13 +14,11 @@ import { useIsNodeContextEnabled } from '@/features/ai/instanceAi/composables/us
 import { useUnusableWorkflowCredentials } from '@/features/credentials/composables/useUnusableWorkflowCredentials';
 import CanvasNodeStatusIcons from './render-types/parts/CanvasNodeStatusIcons.vue';
 
-import {
-	N8nDropdownMenu,
-	N8nIconButton,
-	N8nKeyboardShortcut,
-	N8nTooltip,
-	type DropdownMenuItemProps,
-} from '@n8n/design-system';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nKeyboardShortcut from '@n8n/design-system/components/N8nKeyboardShortcut/N8nKeyboardShortcut.vue';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import {
 	isFocusHandoffAction,
 	useCanvasMenuItems,

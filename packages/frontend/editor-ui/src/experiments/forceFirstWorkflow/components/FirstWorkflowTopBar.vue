@@ -1,5 +1,6 @@
 <script lang="ts" setup>
-import { N8nButton, N8nLogo } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nLogo from '@n8n/design-system/components/N8nLogo';
 import { useI18n } from '@n8n/i18n';
 
 defineProps<{ showSkip: boolean }>();

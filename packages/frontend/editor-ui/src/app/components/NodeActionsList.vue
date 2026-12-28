@@ -9,7 +9,8 @@ import { type INodeParameters } from 'n8n-workflow';
 import { computed, ref, watch } from 'vue';
 import NodeIcon from '@/app/components/NodeIcon.vue';
 
-import { N8nIcon, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 const { node } = defineProps<{
 	node: INodeUi;
 }>();

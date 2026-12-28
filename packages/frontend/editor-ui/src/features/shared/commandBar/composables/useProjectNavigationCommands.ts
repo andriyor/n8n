@@ -1,6 +1,7 @@
 import { computed } from 'vue';
 import { useRouter } from 'vue-router';
-import { N8nIcon, isIconOrEmoji } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import { isIconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { VIEWS } from '@n8n/frontend-constants/views';

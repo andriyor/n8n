@@ -4,15 +4,13 @@ import { computed, onUnmounted, ref } from 'vue';
 import { useToast } from '@n8n/composables/useToast';
 import { useUIStore } from '@/app/stores/ui.store';
 
-import {
-	N8nButton,
-	N8nCallout,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nFormInput,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nFormInput from '@n8n/design-system/components/N8nFormInput';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useExecutionsStore } from '@/features/execution/executions/executions.store';
 import { ElRow } from 'element-plus';
 import { useTelemetry } from '@n8n/composables/useTelemetry';

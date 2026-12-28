@@ -1,14 +1,12 @@
 <script setup lang="ts">
 import { appNameSchema, type AppBlueprint, type InstanceAiConfirmRequest } from '@n8n/api-types';
-import {
-	N8nBadge,
-	N8nButton,
-	N8nIcon,
-	N8nInput,
-	N8nTag,
-	N8nText,
-	type IconName,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nTag from '@n8n/design-system/components/N8nTag';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref } from 'vue';
 

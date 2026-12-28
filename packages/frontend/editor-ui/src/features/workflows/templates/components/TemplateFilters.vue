@@ -3,7 +3,8 @@ import { computed, ref, watch } from 'vue';
 import type { ITemplatesCategory } from '@n8n/rest-api-client/api/templates';
 import { useI18n } from '@n8n/i18n';
 
-import { N8nCheckbox, N8nText } from '@n8n/design-system';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nLoading } from '@n8n/design-system/legacy';
 interface Props {
 	categories?: ITemplatesCategory[];

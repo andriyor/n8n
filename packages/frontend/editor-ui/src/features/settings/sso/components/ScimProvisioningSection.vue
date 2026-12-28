@@ -2,15 +2,13 @@
 import type { ScimConfigResponse } from '@n8n/api-types';
 import { useClipboard } from '@n8n/composables/useClipboard';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nAlertDialog,
-	N8nButton,
-	N8nInput,
-	N8nSettingsSection,
-	N8nSelect2,
-	N8nTooltip,
-	type SelectValue,
-} from '@n8n/design-system';
+import N8nAlertDialog from '@n8n/design-system/components/N8nAlertDialog/AlertDialog.vue';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nSettingsSection from '@n8n/design-system/components/N8nSettingsSection/SettingsSection.vue';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
 import { useI18n } from '@n8n/i18n';
 import * as scimApi from '@n8n/rest-api-client/api/scim';
 import { useRootStore } from '@n8n/stores/useRootStore';

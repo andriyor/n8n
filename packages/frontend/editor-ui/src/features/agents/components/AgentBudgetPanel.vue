@@ -2,14 +2,12 @@
 import { computed, onMounted, ref, watch, type ComponentPublicInstance } from 'vue';
 import type { AgentHitlConfiguration } from '@n8n/api-types';
 import { I18nT } from 'vue-i18n';
-import {
-	N8nCallout,
-	N8nIcon,
-	N8nIconButton,
-	N8nItem,
-	N8nItemGroup,
-	N8nText,
-} from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nItem from '@n8n/design-system/components/N8nItem/Item.vue';
+import N8nItemGroup from '@n8n/design-system/components/N8nItem/ItemGroup.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 

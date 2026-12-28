@@ -27,15 +27,13 @@ import { useInjectWorkflowId } from '@/app/composables/useInjectWorkflowId';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { injectWorkflowDocumentStore } from '@/app/stores/workflowDocument.store';
 
-import {
-	N8nButton,
-	N8nInfoAccordion,
-	N8nLink,
-	N8nPulse,
-	N8nSpinner,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nInfoAccordion from '@n8n/design-system/components/N8nInfoAccordion';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nPulse from '@n8n/design-system/components/N8nPulse';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 const props = withDefaults(
 	defineProps<{
 		nodeName: string;

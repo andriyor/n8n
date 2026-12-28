@@ -1,7 +1,10 @@
 <script setup lang="ts">
 import { computed, ref, watch, onBeforeUnmount } from 'vue';
 import { useI18n } from '@n8n/i18n';
-import { N8nSpinner, N8nCallout, N8nIcon, N8nText } from '@n8n/design-system';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 import type { INodeUi } from '@/Interface';
 import { CHAT_TRIGGER_NODE_TYPE } from '@/app/constants/nodeTypes';

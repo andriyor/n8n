@@ -21,16 +21,14 @@ import {
 } from '@/app/utils/nodeTypesUtils';
 import ParameterNewTag from '../ParameterNewTag.vue';
 import { useNodeSpecificationValues } from '../../composables/useNodeSpecificationValues';
-import {
-	N8nButton,
-	N8nDropdownMenu,
-	N8nIcon,
-	N8nIconButton,
-	N8nInputLabel,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
-import type { DropdownMenuItemProps } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 interface Props {
 	parameter: INodeProperties;
 	path: string;

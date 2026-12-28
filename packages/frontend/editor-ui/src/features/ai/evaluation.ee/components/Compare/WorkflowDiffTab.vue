@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { N8nSelect2, N8nText } from '@n8n/design-system';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import omit from 'lodash/omit';
 import { deepCopy } from 'n8n-workflow';

@@ -7,23 +7,21 @@ import {
 } from '@n8n/api-types';
 import { useDocumentTitle } from '@n8n/composables/useDocumentTitle';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nActionDropdown,
-	N8nBadge,
-	N8nButton,
-	N8nEmptyState,
-	N8nIcon,
-	N8nInput,
-	N8nInputLabel,
-	N8nLink,
-	N8nPopover,
-	N8nSelect2,
-	N8nSettingsLayout,
-	N8nSettingsPageHeader,
-	N8nText,
-	N8nTooltip,
-	type SelectValue,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
 import { useI18n } from '@n8n/i18n';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import { searchProjects } from '@n8n/rest-api-client';

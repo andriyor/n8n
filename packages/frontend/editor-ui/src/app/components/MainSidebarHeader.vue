@@ -6,16 +6,14 @@ import ClaudeLogo from '@/experiments/surfaceMcpToClaudeTrialUsers/ClaudeLogo.vu
 // EOF Experiment cleanup
 import { I18nT } from 'vue-i18n';
 import { RouterLink, useRouter, type RouteLocationRaw } from 'vue-router';
-import {
-	N8nButton,
-	N8nLogo,
-	N8nTooltip,
-	N8nLink,
-	N8nIcon,
-	N8nIconButton,
-	N8nDropdownMenu,
-	type DropdownMenuItemProps,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nLogo from '@n8n/design-system/components/N8nLogo';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { useI18n } from '@n8n/i18n';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { useSourceControlStore } from '@/features/integrations/sourceControl.ee/sourceControl.store';

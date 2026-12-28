@@ -9,7 +9,7 @@ import { useI18n } from '@n8n/i18n';
 import { ResourceType } from '@/features/collaboration/projects/projects.utils';
 import { useProjectsStore } from '@/features/collaboration/projects/projects.store';
 
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nDataTableServer } from '@n8n/design-system/legacy';
 type WorkflowData = WorkflowResource[];
 

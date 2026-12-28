@@ -1,6 +1,10 @@
 <script setup lang="ts">
 import type { McpServerToolKind, McpServerToolResponse } from '@n8n/api-types';
-import { N8nIcon, N8nSpinner, N8nText, N8nTooltip, type IconName } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { capabilities, capabilityRegistry, componentRegistry } from '@n8n/frontend-module-sdk';
 import { useI18n } from '@n8n/i18n';
 import { computed, onMounted } from 'vue';

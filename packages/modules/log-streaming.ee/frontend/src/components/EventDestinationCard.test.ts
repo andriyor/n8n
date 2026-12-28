@@ -1,7 +1,7 @@
 import { shallowMount, flushPromises } from '@vue/test-utils';
 import { createTestingPinia } from '@pinia/testing';
 import { createEventBus } from '@n8n/utils/event-bus';
-import { N8nSwitch } from '@n8n/design-system';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
 import { useLogStreamingStore } from '../logStreaming.store';
 import EventDestinationCard from './EventDestinationCard.vue';
 

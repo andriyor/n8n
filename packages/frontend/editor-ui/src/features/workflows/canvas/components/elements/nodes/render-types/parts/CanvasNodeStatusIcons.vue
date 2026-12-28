@@ -11,7 +11,8 @@ import { EditorEnabledFeaturesKey } from '@/app/constants';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { injectWorkflowDocumentStore } from '@/app/stores/workflowDocument.store';
 
-import { N8nIcon, N8nTooltip } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import {
 	describeSubWorkflowRestriction,
 	describeTypeRestriction,

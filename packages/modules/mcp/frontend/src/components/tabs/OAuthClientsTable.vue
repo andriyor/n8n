@@ -2,17 +2,16 @@
 import { useI18n } from '@n8n/i18n';
 import type { BaseTextKey } from '@n8n/i18n';
 import type { OAuthClientResponseDto } from '@n8n/api-types';
-import {
-	N8nButton,
-	N8nCount,
-	N8nIcon,
-	N8nInput,
-	N8nTabs,
-	N8nText,
-	N8nTimeAgo,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCount from '@n8n/design-system/components/N8nCount';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTimeAgo from '@n8n/design-system/components/N8nTimeAgo';
 import { N8nDataTableServer, N8nLoading } from '@n8n/design-system/legacy';
-import type { IUser, TabOptions } from '@n8n/design-system';
+import type { IUser } from '@n8n/design-system/types/user';
+import type { TabOptions } from '@n8n/design-system/types/tabs';
 import type { TableHeader } from '@n8n/design-system/legacy';
 import { computed, ref } from 'vue';
 import debounce from 'lodash/debounce';

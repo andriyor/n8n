@@ -1,23 +1,21 @@
 <script setup lang="ts">
 import type { InboxPromotionReviewItem, PromotionReviewState } from '@n8n/api-types';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nAvatar,
-	N8nBadge,
-	N8nButton,
-	N8nCallout,
-	N8nCount,
-	N8nDialog,
-	N8nDialogDescription,
-	N8nDialogFooter,
-	N8nDialogHeader,
-	N8nDialogTitle,
-	N8nEmptyState,
-	N8nExternalLink,
-	N8nTabs,
-	N8nText,
-	type BadgeVariant,
-} from '@n8n/design-system';
+import N8nAvatar from '@n8n/design-system/components/N8nAvatar';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nCount from '@n8n/design-system/components/N8nCount';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogDescription from '@n8n/design-system/components/N8nDialog/DialogDescription.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nDialogHeader from '@n8n/design-system/components/N8nDialog/DialogHeader.vue';
+import N8nDialogTitle from '@n8n/design-system/components/N8nDialog/DialogTitle.vue';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nExternalLink from '@n8n/design-system/components/N8nExternalLink';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type BadgeVariant } from '@n8n/design-system/components/N8nBadge/Badge.type';
 import { componentRegistry, type PromotionChangesState } from '@n8n/frontend-module-sdk';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';

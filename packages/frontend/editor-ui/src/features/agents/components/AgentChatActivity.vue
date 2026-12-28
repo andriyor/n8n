@@ -21,7 +21,9 @@
  * - Settled work: once the run is over, its steps collapse into one closed
  *   "Worked for" step. The fix callout stays outside it.
  */
-import { N8nButton, N8nCallout, N8nIcon } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { N8N_CHAT_ACTION_TOOL_NAME } from '@n8n/api-types';
 import { useI18n } from '@n8n/i18n';
 import { computed, type FunctionalComponent } from 'vue';

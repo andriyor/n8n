@@ -2,7 +2,7 @@
 import LogsViewExecutionSummary from '@/features/execution/logs/components/LogsViewExecutionSummary.vue';
 import LogsPanelHeader from '@/features/execution/logs/components/LogsPanelHeader.vue';
 import LogsViewRunData from '@/features/execution/logs/components/LogsViewRunData.vue';
-import { useResizablePanel } from '@n8n/design-system';
+import { useResizablePanel } from '@n8n/design-system/composables/useResizablePanel';
 import {
 	type LatestNodeInfo,
 	type LogEntry,
@@ -32,7 +32,10 @@ import { useExecutionRedaction } from '@/features/execution/executions/composabl
 import { useUIStore } from '@/app/stores/ui.store';
 import { WORKFLOW_SETTINGS_MODAL_KEY } from '@/app/constants/modals';
 import RedactedDataState from '@/features/ndv/panel/components/RedactedDataState.vue';
-import { N8nButton, N8nIcon, N8nResizeWrapper, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nResizeWrapper from '@n8n/design-system/components/N8nResizeWrapper';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nOption, N8nSelect } from '@n8n/design-system/legacy';
 import { useMessageAgentSessionLink } from '@/features/agents/composables/useMessageAgentSessionLink';
 

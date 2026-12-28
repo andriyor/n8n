@@ -3,7 +3,9 @@ import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useNow } from '@vueuse/core';
 import { truncate } from '@n8n/utils/string/truncate';
 import { useI18n } from '@n8n/i18n';
-import { N8nBadge, N8nHoverCard, N8nIconButton } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nHoverCard from '@n8n/design-system/components/N8nHoverCard';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
 import { convertToDisplayDate } from '@/app/utils/formatters/dateFormatter';
 import type { CSSProperties } from 'vue';
 import type { TimelineItem } from '../session-timeline.types';

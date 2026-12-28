@@ -23,14 +23,12 @@ import type {
 	InstanceAiThreadSubject,
 } from '@n8n/api-types';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
-import {
-	N8nButton,
-	N8nCallout,
-	N8nIconButton,
-	N8nSpinner,
-	N8nText,
-	useChatInputAutoFocus,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { useChatInputAutoFocus } from '@n8n/design-system/components/N8nChatInput/useChatInputAutoFocus';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { useToast } from '@n8n/composables/useToast';
 import { useTelemetry } from '@n8n/composables/useTelemetry';

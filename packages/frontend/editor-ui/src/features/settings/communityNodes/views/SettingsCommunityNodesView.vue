@@ -22,7 +22,10 @@ import { useSettingsStore } from '@n8n/stores/settings.store';
 import { useProjectsStore } from '@/features/collaboration/projects/projects.store';
 import { useTypeAvailability } from '@n8n/frontend-module-type-availability-policies';
 
-import { N8nEmptyState, N8nButton, N8nText, N8nNotice } from '@n8n/design-system';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
 const PACKAGE_COUNT_THRESHOLD = 31;
 
 const loading = ref(false);

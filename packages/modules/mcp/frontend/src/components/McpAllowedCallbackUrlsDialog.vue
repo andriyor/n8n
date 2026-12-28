@@ -2,18 +2,16 @@
 import { computed, ref, watch } from 'vue';
 import { CollapsibleRoot } from 'reka-ui';
 import { useI18n } from '@n8n/i18n';
-import {
-	N8nAnimatedCollapsibleContent,
-	N8nButton,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogDescription,
-	N8nDialogFooter,
-	N8nInput,
-	N8nRadioGroup,
-	N8nRadioGroupItem,
-	N8nText,
-} from '@n8n/design-system';
+import N8nAnimatedCollapsibleContent from '@n8n/design-system/components/N8nAnimatedCollapsibleContent/AnimatedCollapsibleContent.vue';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogDescription from '@n8n/design-system/components/N8nDialog/DialogDescription.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nRadioGroup from '@n8n/design-system/components/N8nRadioGroup/RadioGroup.vue';
+import N8nRadioGroupItem from '@n8n/design-system/components/N8nRadioGroup/RadioGroupItem.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { validateRedirectUri } from '../redirect-uris.utils';
 
 type UrlMode = 'all' | 'trusted';

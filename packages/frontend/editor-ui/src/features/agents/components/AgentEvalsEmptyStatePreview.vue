@@ -5,7 +5,8 @@
  */
 import { ref } from 'vue';
 import type { AgentEvalDraftCase } from '@n8n/api-types';
-import { N8nButton, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import AgentAvatar from '@/features/agents/components/AgentAvatar.vue';
 import AgentEvalExamplesSlider from '@/features/agents/components/AgentEvalExamplesSlider.vue';

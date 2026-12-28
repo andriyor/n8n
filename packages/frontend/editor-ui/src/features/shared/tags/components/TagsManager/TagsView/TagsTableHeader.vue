@@ -3,7 +3,9 @@ import { ref } from 'vue';
 import { MAX_TAG_NAME_LENGTH } from '../../../tags.constants';
 import { useI18n } from '@n8n/i18n';
 
-import { N8nButton, N8nIcon, N8nInput } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
 withDefaults(
 	defineProps<{
 		disabled: boolean;

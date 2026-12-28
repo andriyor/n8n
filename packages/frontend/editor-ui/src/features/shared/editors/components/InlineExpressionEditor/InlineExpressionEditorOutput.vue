@@ -13,7 +13,8 @@ import InlineExpressionTip from './InlineExpressionTip.vue';
 import { outputTheme } from './theme';
 import { useStyles } from '@n8n/composables/useStyles';
 
-import { N8nPopover, N8nText } from '@n8n/design-system';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
+import N8nText from '@n8n/design-system/components/N8nText';
 interface InlineExpressionEditorOutputProps {
 	segments: Segment[];
 	unresolvedExpression?: string;

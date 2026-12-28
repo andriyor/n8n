@@ -3,15 +3,13 @@ import { computed, ref, watch, type Ref } from 'vue';
 import dateformat from 'dateformat';
 import type { ServiceAccountResponse } from '@n8n/api-types';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nCopyInput,
-	N8nInput,
-	N8nSelect2,
-	N8nSettingsRow,
-	N8nSettingsRowGroup,
-	N8nSettingsSection,
-	N8nText,
-} from '@n8n/design-system';
+import N8nCopyInput from '@n8n/design-system/components/N8nCopyInput/CopyInput.vue';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSettingsSection from '@n8n/design-system/components/N8nSettingsSection/SettingsSection.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { type UpdateServiceAccountPayload, updateServiceAccount } from '@n8n/rest-api-client';
 import { useRootStore } from '@n8n/stores/useRootStore';

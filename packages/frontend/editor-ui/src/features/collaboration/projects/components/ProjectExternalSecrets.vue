@@ -11,14 +11,12 @@ import { VIEWS } from '@n8n/frontend-constants/views';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import { useRouter } from 'vue-router';
 
-import {
-	N8nButton,
-	N8nIconButton,
-	N8nIcon,
-	N8nInput,
-	N8nEmptyState,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nDataTableServer } from '@n8n/design-system/legacy';
 import type { TableHeader } from '@n8n/design-system/legacy';
 import { useSecretsProviderConnection } from '@/features/integrations/secretsProviders.ee/composables/useSecretsProviderConnection.ee';

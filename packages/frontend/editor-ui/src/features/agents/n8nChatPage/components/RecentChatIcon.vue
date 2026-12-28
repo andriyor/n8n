@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { N8nIcon } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 
 import AgentPersonalisationIcon from '../../components/AgentPersonalisationIcon.vue';
 import type { RecentChatItem } from '../mergeRecentChats';

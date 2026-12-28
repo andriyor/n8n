@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { N8nCallout } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
 
 defineProps<{ text: string }>();
 </script>

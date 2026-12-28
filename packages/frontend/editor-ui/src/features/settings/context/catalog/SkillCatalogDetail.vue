@@ -7,19 +7,17 @@ import type MarkdownIt from 'markdown-it';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { useSettingsStore } from '@n8n/stores/settings.store';
-import {
-	N8nButton,
-	N8nCodeBlock,
-	N8nDropdownMenu,
-	N8nExternalLink,
-	N8nIcon,
-	N8nLoading2,
-	N8nMarkdown,
-	N8nScrollArea,
-	N8nText,
-	N8nTree2,
-	N8nVisuallyHidden,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCodeBlock from '@n8n/design-system/components/N8nCodeBlock/CodeBlock.vue';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nExternalLink from '@n8n/design-system/components/N8nExternalLink';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLoading2 from '@n8n/design-system/v2/components/Loading/Loading.vue';
+import N8nMarkdown from '@n8n/design-system/components/N8nMarkdown';
+import N8nScrollArea from '@n8n/design-system/components/N8nScrollArea';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTree2 from '@n8n/design-system/v2/components/Tree/Tree.vue';
+import N8nVisuallyHidden from '@n8n/design-system/components/N8nVisuallyHidden/VisuallyHidden.vue';
 
 import { ResponseError } from '@n8n/rest-api-client';
 import SkillAddedLabel from '@/features/shared/skills/SkillAddedLabel.vue';

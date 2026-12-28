@@ -3,7 +3,7 @@ import { createTestingPinia } from '@pinia/testing';
 import { screen, within } from '@testing-library/vue';
 import { vi } from 'vitest';
 import { ROLE, type UsersList } from '@n8n/api-types';
-import { type UserAction } from '@n8n/design-system';
+import { type UserAction } from '@n8n/design-system/types/user';
 import SettingsUsersTable from './SettingsUsersTable.vue';
 import { createComponentRenderer } from '@/__tests__/render';
 import { useEmitters, mockedStore, type MockedStore } from '@/__tests__/utils';

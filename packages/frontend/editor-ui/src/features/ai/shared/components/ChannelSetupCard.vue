@@ -8,7 +8,10 @@
  * `resolve` event that the consumer translates into its own confirm/resolve
  * transport call.
  */
-import { N8nButton, N8nIcon, N8nText, updatedIconSet, type IconName } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { updatedIconSet, type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import { useToast } from '@n8n/composables/useToast';
 import { useI18n } from '@n8n/i18n';

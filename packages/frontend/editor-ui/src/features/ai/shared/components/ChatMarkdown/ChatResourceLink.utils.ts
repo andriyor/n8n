@@ -1,4 +1,4 @@
-import type { N8nIcon as ResourceIcon } from '@n8n/design-system';
+import type ResourceIcon from '@n8n/design-system/components/N8nIcon';
 
 export const resourceIcons: Record<string, InstanceType<typeof ResourceIcon>['$props']['icon']> = {
 	workflow: 'workflow',

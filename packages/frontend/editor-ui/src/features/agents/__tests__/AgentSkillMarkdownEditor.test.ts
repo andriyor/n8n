@@ -1,5 +1,6 @@
 import { parseSkillWorkflowMentions } from '@n8n/api-types';
-import { N8nMarkdownEditor, type N8nMarkdownEditorEmits } from '@n8n/design-system';
+import N8nMarkdownEditor from '@n8n/design-system/components/N8nMarkdownEditor/MarkdownEditor.vue';
+import { type N8nMarkdownEditorEmits } from '@n8n/design-system/components/N8nMarkdownEditor/MarkdownEditor.types';
 import { enableAutoUnmount, flushPromises, mount } from '@vue/test-utils';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { defineComponent } from 'vue';

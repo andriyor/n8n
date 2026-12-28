@@ -7,7 +7,10 @@ import AgentPanel from './AgentPanel.vue';
  */
 import { computed, reactive, ref, useId, watch } from 'vue';
 import { useDebounceFn } from '@vueuse/core';
-import { N8nCallout, N8nIconButton, N8nMarkdownEditor, N8nText } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nMarkdownEditor from '@n8n/design-system/components/N8nMarkdownEditor/MarkdownEditor.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 
 import { getDebounceTime } from '@n8n/composables/useDebounce';

@@ -15,15 +15,13 @@ import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useToast } from '@n8n/composables/useToast';
 import { useAssistantAwayTelemetry } from '../composables/useAssistantAwayTelemetry';
 import { getCurrentTurn } from '../assistantTurn';
-import {
-	N8nActionDropdown,
-	N8nChatRating,
-	N8nIconButton,
-	N8nResizeWrapper,
-	N8nTabsRoot,
-	N8nTooltip,
-	TOOLTIP_DELAY_MS,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nChatRating from '@n8n/design-system/components/N8nChatRating/ChatRating.vue';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nResizeWrapper from '@n8n/design-system/components/N8nResizeWrapper';
+import { TabsRoot as N8nTabsRoot } from '@n8n/design-system/components/N8nTabs/reka-ui';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { TOOLTIP_DELAY_MS } from '@n8n/design-system/constants';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { TELEMETRY_EVENT } from '@n8n/telemetry';

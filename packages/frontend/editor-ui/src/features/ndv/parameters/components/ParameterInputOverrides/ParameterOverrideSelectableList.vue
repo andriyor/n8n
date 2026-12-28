@@ -4,7 +4,7 @@ import type { IUpdateInformation } from '@/Interface';
 import { type INodeProperties } from 'n8n-workflow';
 import { buildValueFromOverride, type FromAIOverride } from '../../utils/fromAIOverride.utils';
 import { computed } from 'vue';
-import { N8nSelectableList } from '@n8n/design-system';
+import N8nSelectableList from '@n8n/design-system/components/N8nSelectableList';
 import ParameterInputFull from '../ParameterInputFull.vue';
 
 type Props = {

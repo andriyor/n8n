@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { truncate } from '@n8n/utils/string/truncate';
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
 import { type ChatModelDto } from '@n8n/api-types';

@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import type { AgentBackgroundJobSignal } from '@n8n/api-types';
-import { N8nAiActivityStep, N8nIcon, N8nText } from '@n8n/design-system';
+import N8nAiActivityStep from '@n8n/design-system/components/N8nAiActivityStep/AiActivityStep.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { BACKGROUND_JOB_STATUS_LABEL_KEYS } from '../utils/background-job-labels';
 import AgentChatMessageAttachments from './AgentChatMessageAttachments.vue';

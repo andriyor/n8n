@@ -2,8 +2,9 @@
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 import type { FocusSidebarTabs } from '@/features/setupPanel/types';
-import type { TabOptions } from '@n8n/design-system';
-import { N8nIcon, N8nTabs } from '@n8n/design-system';
+import type { TabOptions } from '@n8n/design-system/types/tabs';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
 import { useFocusPanelStore } from '@/app/stores/focusPanel.store';
 import { useSetupPanelStore } from '@/features/setupPanel/setupPanel.store';
 import { useEvaluationsWizardSidepanelExperiment } from '@/experiments/evaluationsWizardSidepanel/useEvaluationsWizardSidepanelExperiment';

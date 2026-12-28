@@ -1,5 +1,8 @@
 <script setup lang="ts">
-import { N8nDialogHeader, N8nDialogTitle, N8nIcon, N8nText } from '@n8n/design-system';
+import N8nDialogHeader from '@n8n/design-system/components/N8nDialog/DialogHeader.vue';
+import N8nDialogTitle from '@n8n/design-system/components/N8nDialog/DialogTitle.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 /** The header of each skill source dialog: the title, then the repository and branch. */
 defineProps<{

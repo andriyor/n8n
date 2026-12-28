@@ -15,7 +15,7 @@ import { nodeViewEventBus } from '@/app/event-bus';
 import type { IWorkflowDb } from '@/Interface';
 import type { FolderShortInfo } from '@/features/core/folders/folders.types';
 import { useFoldersStore } from '@/features/core/folders/folders.store';
-import type { PathItem } from '@n8n/design-system';
+import type { PathItem } from '@n8n/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
 import ActionsDropdownMenu from '@/app/components/MainHeader/ActionsDropdownMenu.vue';
 import WorkflowHeaderDraftPublishActions from '@/app/components/MainHeader/WorkflowHeaderDraftPublishActions.vue';
 import WorkflowExecutionsMenu from '@/features/execution/executions/components/workflow/WorkflowExecutionsMenu.vue';
@@ -32,7 +32,9 @@ import {
 } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 
-import { N8nBadge, N8nBreadcrumbsCurrentItem, N8nInlineTextEdit } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nBreadcrumbsCurrentItem from '@n8n/design-system/components/N8nBreadcrumbs/BreadcrumbsCurrentItem.vue';
+import N8nInlineTextEdit from '@n8n/design-system/components/N8nInlineTextEdit';
 import { useUIStore } from '@/app/stores/ui.store';
 import { useWorkflowsStore } from '@/app/stores/workflows.store';
 import { useWorkflowsListStore } from '@/app/stores/workflowsList.store';

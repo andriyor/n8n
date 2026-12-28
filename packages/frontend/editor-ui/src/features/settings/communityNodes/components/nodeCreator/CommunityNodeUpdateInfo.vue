@@ -2,7 +2,8 @@
 import { useUIStore } from '@/app/stores/ui.store';
 import { i18n } from '@n8n/i18n';
 
-import { N8nButton, N8nCallout } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
 interface Props {
 	packageName?: string;
 	source?: string;

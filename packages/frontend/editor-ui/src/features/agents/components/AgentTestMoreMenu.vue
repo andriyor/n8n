@@ -2,15 +2,13 @@
 import { n8nChatOriginLabelKey } from '../composables/useAgentsN8nChatVariantC';
 import { useClipboard } from '@n8n/composables/useClipboard';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nDropdownMenu,
-	N8nIcon,
-	N8nIconButton,
-	N8nSwitch,
-	N8nTooltip,
-	type DropdownMenuItemProps,
-	type IconName,
-} from '@n8n/design-system';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { computed, ref, watch } from 'vue';
 import { useRouter } from 'vue-router';

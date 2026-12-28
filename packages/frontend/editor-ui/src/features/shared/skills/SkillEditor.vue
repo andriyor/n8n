@@ -6,7 +6,8 @@ import {
 	formatSkillWorkflowMention,
 	type SkillWorkflowMention,
 } from '@n8n/api-types';
-import { N8nFormInput, N8nText } from '@n8n/design-system';
+import N8nFormInput from '@n8n/design-system/components/N8nFormInput';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 
 import AgentSkillFileNav from '@/features/agents/components/AgentSkillFileNav.vue';

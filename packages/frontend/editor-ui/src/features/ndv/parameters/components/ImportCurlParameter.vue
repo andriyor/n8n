@@ -3,7 +3,7 @@ import { useI18n } from '@n8n/i18n';
 import { IMPORT_CURL_MODAL_KEY } from '@/app/constants';
 import { useUIStore } from '@/app/stores/ui.store';
 
-import { N8nButton } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
 defineProps<{
 	isReadOnly?: boolean;
 }>();

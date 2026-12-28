@@ -2,18 +2,15 @@
 import { computed, onMounted, ref, shallowRef, watch } from 'vue';
 import { parseDate, type CalendarDate } from '@internationalized/date';
 import { useI18n } from '@n8n/i18n';
-import {
-	N8nAlertDialog,
-	N8nButton,
-	N8nDateRangePicker,
-	N8nIcon,
-	N8nIconButton,
-	N8nLink,
-	N8nSelect2,
-	N8nText,
-	type DateRange,
-	type DateValue,
-} from '@n8n/design-system';
+import N8nAlertDialog from '@n8n/design-system/components/N8nAlertDialog/AlertDialog.vue';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDateRangePicker from '@n8n/design-system/components/DateRangePicker/DateRangePicker.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type DateRange, type DateValue } from '@n8n/design-system/components/DateRangePicker';
 import { N8nDataTableServer } from '@n8n/design-system/legacy';
 import type { TableHeader, TableOptions } from '@n8n/design-system/legacy';
 

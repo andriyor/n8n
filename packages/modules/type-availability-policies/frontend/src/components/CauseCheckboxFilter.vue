@@ -1,5 +1,5 @@
 <script setup lang="ts" generic="Cause extends string">
-import { N8nCheckbox } from '@n8n/design-system';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
 import { computed } from 'vue';
 
 /** A parent checkbox that selects every cause, with one checkbox for each cause under it. */

@@ -1,5 +1,5 @@
 import type { KnowledgeCollectionDto } from '@n8n/api-types';
-import type { IconOrEmoji } from '@n8n/design-system';
+import type { IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 
 /** A collection, as the project badge reads it. The API sends no project icon, so the page adds it. */
 export type KnowledgeCollectionResource = KnowledgeCollectionDto & {

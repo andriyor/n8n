@@ -10,17 +10,15 @@ import {
 import { useUIStore } from '@/app/stores/ui.store';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref } from 'vue';
-import {
-	N8nButton,
-	N8nCheckbox,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nInput,
-	N8nInputLabel,
-	N8nLink,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useQuickConnect } from '@/features/credentials/quickConnect/composables/useQuickConnect';
 
 defineOptions({ inheritAttrs: false });

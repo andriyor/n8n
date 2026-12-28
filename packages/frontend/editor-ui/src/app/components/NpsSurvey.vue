@@ -10,7 +10,9 @@ import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useNpsSurveyStore } from '@/app/stores/npsSurvey.store';
 import { useStyles } from '@n8n/composables/useStyles';
 
-import { N8nButton, N8nInput, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 const props = defineProps<{
 	isActive?: boolean;
 }>();

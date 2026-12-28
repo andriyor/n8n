@@ -8,16 +8,14 @@ import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useLatestFetch } from '@n8n/composables/useLatestFetch';
 import { DATA_TABLE_SYSTEM_COLUMNS } from 'n8n-workflow';
 
-import {
-	N8nButton,
-	N8nCallout,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogDescription,
-	N8nDialogFooter,
-	N8nIcon,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogDescription from '@n8n/design-system/components/N8nDialog/DialogDescription.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { ElUpload } from 'element-plus';
 import type { UploadFile } from 'element-plus';
 import type { DataTable } from '@/features/core/dataTable/dataTable.types';

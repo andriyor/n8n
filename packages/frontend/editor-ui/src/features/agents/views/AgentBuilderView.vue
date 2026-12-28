@@ -22,16 +22,14 @@ import {
 	useLocalStorage,
 } from '@vueuse/core';
 import { onBeforeRouteLeave, onBeforeRouteUpdate, useRoute, useRouter } from 'vue-router';
-import {
-	N8nCanvasPill,
-	N8nIcon,
-	N8nIconButton,
-	N8nResizeWrapper,
-	N8nButton,
-	N8nSpinner,
-	type ActionDropdownItem,
-	type ResizeData,
-} from '@n8n/design-system';
+import N8nCanvasPill from '@n8n/design-system/components/CanvasPill';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nResizeWrapper from '@n8n/design-system/components/N8nResizeWrapper';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
+import { type ResizeData } from '@n8n/design-system/types/resize';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import {
 	N8N_CHAT_INTEGRATION_TYPE,

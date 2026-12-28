@@ -1,12 +1,10 @@
 <script setup lang="ts">
 import { ref, watch } from 'vue';
-import {
-	N8nButton,
-	N8nTagsInput2,
-	N8nText,
-	TagsInputInput,
-	type TagsInputValue,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nTagsInput2 from '@n8n/design-system/v2/components/TagsInput/TagsInput.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { TagsInputInput } from '@n8n/design-system/v2/components/TagsInput/reka-ui';
+import { type TagsInputValue } from '@n8n/design-system/v2/components/TagsInput/TagsInput.types';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import {
 	EPISODIC_MEMORY_GUIDANCE_MAX_TOPICS,

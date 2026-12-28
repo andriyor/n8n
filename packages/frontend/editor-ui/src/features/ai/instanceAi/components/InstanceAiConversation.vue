@@ -13,15 +13,13 @@ import {
 	type Ref,
 } from 'vue';
 import { storeToRefs } from 'pinia';
-import {
-	N8nButton,
-	N8nChatMessage,
-	N8nChatScrollArea,
-	N8nPopover,
-	N8nSpinner,
-	N8nText,
-	type ChatScrollAreaExposed,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nChatMessage from '@n8n/design-system/components/N8nChatMessage/ChatMessage.vue';
+import N8nChatScrollArea from '@n8n/design-system/components/N8nChatScrollArea';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type ChatScrollAreaExposed } from '@n8n/design-system/components/N8nChatScrollArea/ChatScrollArea.types';
 import { useI18n } from '@n8n/i18n';
 import type {
 	InstanceAiAgentAttachment,

@@ -1,5 +1,6 @@
 <script lang="ts" setup>
-import { N8nButton, type ButtonProps } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import { type ButtonProps } from '@n8n/design-system/types/button';
 
 export type Props = Pick<ButtonProps, 'label' | 'variant'>;
 

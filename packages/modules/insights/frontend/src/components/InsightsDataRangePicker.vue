@@ -1,13 +1,10 @@
 <script lang="ts" setup>
 import { getLocalTimeZone, isToday } from '@internationalized/date';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
-import type {
-	DateRange,
-	DateValue,
-	N8nDateRangePickerProps,
-	N8nDateRangePickerRootEmits,
-} from '@n8n/design-system';
-import { N8nButton, N8nDateRangePicker, N8nIcon } from '@n8n/design-system';
+import type { DateRange, DateValue, N8nDateRangePickerProps, N8nDateRangePickerRootEmits } from '@n8n/design-system/components/DateRangePicker';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDateRangePicker from '@n8n/design-system/components/DateRangePicker/DateRangePicker.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { computed, ref, shallowRef, watch } from 'vue';
 
 import { formatDateRange, getAdjustedDateRange } from '../insights.utils';

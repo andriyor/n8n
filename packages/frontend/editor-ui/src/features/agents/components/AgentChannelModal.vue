@@ -7,7 +7,9 @@ import type {
 } from '@n8n/api-types';
 import { AGENT_TASK_NAME_MAX_LENGTH, N8N_CHAT_INTEGRATION_TYPE } from '@n8n/api-types';
 import { useToast } from '@n8n/composables/useToast';
-import { N8nButton, N8nIcon, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { computed, onUnmounted, ref, watch } from 'vue';
 

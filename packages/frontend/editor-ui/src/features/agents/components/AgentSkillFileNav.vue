@@ -2,15 +2,13 @@
 import { computed, ref, useId, watch } from 'vue';
 import { useRouter } from 'vue-router';
 import { parseAgentSkillWorkflowMentions, type SkillWorkflowMention } from '@n8n/api-types';
-import {
-	N8nButton,
-	N8nIcon,
-	N8nListbox,
-	N8nListboxItem,
-	N8nSidebar,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nListbox from '@n8n/design-system/components/N8nListbox/Listbox.vue';
+import N8nListboxItem from '@n8n/design-system/components/N8nListbox/ListboxItem.vue';
+import N8nSidebar from '@n8n/design-system/components/N8nSidebar/Sidebar.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 
 import { VIEWS } from '@n8n/frontend-constants/views';

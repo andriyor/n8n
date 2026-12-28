@@ -10,7 +10,10 @@ import CollectionParameter from './Collection/CollectionParameter.vue';
 import ParameterInputFull from './ParameterInputFull.vue';
 import { injectNDVStore } from '@/features/ndv/shared/ndv.store';
 
-import { N8nButton, N8nIcon, N8nInputLabel, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nText from '@n8n/design-system/components/N8nText';
 import ParameterNewTag from './ParameterNewTag.vue';
 defineOptions({ name: 'MultipleParameter' });
 

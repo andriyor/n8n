@@ -1,4 +1,4 @@
-import type { IconName } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { i18n } from '@n8n/i18n';
 import { isRecord } from '@n8n/utils/is-record';
 

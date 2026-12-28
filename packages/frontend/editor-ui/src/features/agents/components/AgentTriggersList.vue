@@ -5,17 +5,15 @@ import {
 	type AgentConfigValidationIssue,
 	type AgentJsonTaskConfig,
 } from '@n8n/api-types';
-import {
-	N8nBadge,
-	N8nButton,
-	N8nHoverCard,
-	N8nIcon,
-	N8nListbox,
-	N8nListboxItem,
-	N8nScrollArea,
-	N8nSwitch,
-	N8nText,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nHoverCard from '@n8n/design-system/components/N8nHoverCard';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nListbox from '@n8n/design-system/components/N8nListbox/Listbox.vue';
+import N8nListboxItem from '@n8n/design-system/components/N8nListbox/ListboxItem.vue';
+import N8nScrollArea from '@n8n/design-system/components/N8nScrollArea';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { computed, nextTick, ref, useTemplateRef, watch } from 'vue';
 import { useRootStore } from '@n8n/stores/useRootStore';

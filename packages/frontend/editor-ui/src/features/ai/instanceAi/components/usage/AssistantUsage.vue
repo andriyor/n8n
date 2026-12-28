@@ -5,17 +5,14 @@ import type {
 	AssistantUsageSummary,
 	InsightsDateRange,
 } from '@n8n/api-types';
-import {
-	N8nCard,
-	N8nEmptyState,
-	N8nIcon,
-	N8nLoading2,
-	N8nSelect2,
-	N8nText,
-	N8nTooltip,
-	type SelectOptionBase,
-	type SelectValue,
-} from '@n8n/design-system';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLoading2 from '@n8n/design-system/v2/components/Loading/Loading.vue';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type SelectOptionBase, type SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
 import type { SlotProjectSelection } from '@n8n/frontend-module-sdk';
 import { type BaseTextKey, useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';

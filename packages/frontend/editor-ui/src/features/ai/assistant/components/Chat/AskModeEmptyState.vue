@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { useI18n } from '@n8n/i18n';
-import { N8nIcon, N8nInlineAskAssistantButton } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInlineAskAssistantButton from '@n8n/design-system/components/InlineAskAssistantButton';
 
 const i18n = useI18n();
 </script>

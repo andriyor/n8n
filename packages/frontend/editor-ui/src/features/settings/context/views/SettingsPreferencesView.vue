@@ -7,18 +7,16 @@ import { getDebounceTime } from '@n8n/composables/useDebounce';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useToast } from '@n8n/composables/useToast';
 import { TELEMETRY_EVENT } from '@n8n/telemetry';
-import {
-	N8nButton,
-	N8nEmptyState,
-	N8nEnterpriseReadinessBadge,
-	N8nIcon,
-	N8nInput,
-	N8nSettingsLayout,
-	N8nSettingsPageHeader,
-	N8nSwitch,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nEnterpriseReadinessBadge from '@n8n/design-system/components/EnterpriseReadinessBadge/EnterpriseReadinessBadge.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import type { TableOptions } from '@n8n/design-system/legacy';
 

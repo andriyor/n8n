@@ -95,7 +95,11 @@ import { useGatewayCreditsPromotion } from '@/features/credentials/gatewayCredit
 import GatewayCreditsPromotion from '@/features/credentials/gatewayCreditsPromotion/GatewayCreditsPromotion.vue';
 import { useQuickConnect } from '@/features/credentials/quickConnect/composables/useQuickConnect';
 
-import { N8nBlockUi, N8nCallout, N8nIcon, N8nNotice, N8nText } from '@n8n/design-system';
+import N8nBlockUi from '@n8n/design-system/components/N8nBlockUi';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useRoute, useRouter } from 'vue-router';
 import { useUIStore } from '@/app/stores/ui.store';
 import { useWorkflowSaving } from '@/app/composables/useWorkflowSaving';

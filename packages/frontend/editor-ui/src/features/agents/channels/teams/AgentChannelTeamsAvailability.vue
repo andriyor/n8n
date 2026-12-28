@@ -6,15 +6,13 @@
  * manifest fields: changing one produces a new app package either way.
  */
 import { computed, ref, watch } from 'vue';
-import {
-	N8nActionDropdown,
-	N8nButton,
-	N8nCallout,
-	N8nIcon,
-	N8nSettingsRow,
-	N8nSettingsRowGroup,
-	N8nSwitch,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import {
 	ENTRA_APP_REGISTRATIONS_URL,

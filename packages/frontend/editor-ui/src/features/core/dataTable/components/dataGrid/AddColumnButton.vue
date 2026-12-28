@@ -12,17 +12,15 @@ import { COLUMN_NAME_REGEX, MAX_COLUMN_NAME_LENGTH } from '@/features/core/dataT
 import { isDataTableColumnType } from '@/features/core/dataTable/typeGuards';
 import { useDebounce } from '@n8n/composables/useDebounce';
 
-import {
-	N8nButton,
-	N8nIcon,
-	N8nIconButton,
-	N8nInput,
-	N8nInputLabel,
-	N8nPopover,
-	N8nSelect2,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 type FormError = {
 	message?: string;
 	description?: string;

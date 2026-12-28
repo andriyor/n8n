@@ -2,7 +2,7 @@
 import { onMounted, reactive, toRefs, onBeforeUnmount } from 'vue';
 import { useExternalHooks } from '@/app/composables/useExternalHooks';
 
-import { N8nIcon } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 export interface Props {
 	placeholder?: string;
 	modelValue?: string;

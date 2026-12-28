@@ -5,7 +5,9 @@ import { SupportedProtocols, useSSOStore } from '../sso.store';
 import { useI18n } from '@n8n/i18n';
 import { I18nT } from 'vue-i18n';
 
-import { N8nInput, N8nSelect2, type SelectOptionBase, type SelectValue } from '@n8n/design-system';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import { type SelectOptionBase, type SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
 import { computed, onMounted, ref } from 'vue';
 import { useToast } from '@n8n/composables/useToast';
 import { useMessage } from '@/app/composables/useMessage';

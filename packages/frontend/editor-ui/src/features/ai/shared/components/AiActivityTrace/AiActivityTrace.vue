@@ -1,10 +1,8 @@
 <script setup lang="ts" generic="TTool">
-import {
-	N8nAiActivityStep,
-	N8nAiActivityStepGroup,
-	N8nAiActivityStepResultSection,
-	N8nText,
-} from '@n8n/design-system';
+import N8nAiActivityStep from '@n8n/design-system/components/N8nAiActivityStep/AiActivityStep.vue';
+import N8nAiActivityStepGroup from '@n8n/design-system/components/N8nAiActivityStepGroup/AiActivityStepGroup.vue';
+import N8nAiActivityStepResultSection from '@n8n/design-system/components/N8nAiActivityStepResultSection/AiActivityStepResultSection.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { isRecord } from '@n8n/utils/is-record';
 import { computed, type FunctionalComponent } from 'vue';

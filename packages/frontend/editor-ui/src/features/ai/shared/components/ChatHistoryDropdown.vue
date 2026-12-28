@@ -1,7 +1,11 @@
 <script setup lang="ts">
 import { getRelativeDate } from '@/features/ai/chatHub/chat.utils';
-import { N8nActionDropdown, N8nDropdownMenu, N8nIconButton, N8nText } from '@n8n/design-system';
-import type { ActionDropdownItem, DropdownMenuItemProps } from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nText from '@n8n/design-system/components/N8nText';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { useI18n } from '@n8n/i18n';
 import { useEventListener } from '@vueuse/core';
 import { computed, onBeforeUnmount, ref, useId } from 'vue';

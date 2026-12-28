@@ -3,9 +3,10 @@ import { computed } from 'vue';
 import { useI18n } from '@n8n/i18n';
 import { DateTime } from 'luxon';
 import type { ApiKey } from '@n8n/api-types';
-import type { ActionDropdownItem } from '@n8n/design-system';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import type { TableHeader, TableOptions } from '@n8n/design-system/legacy';
-import { N8nActionDropdown, N8nText } from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nDataTableServer } from '@n8n/design-system/legacy';
 
 import ApiKeyLabelCell from './ApiKeyLabelCell.vue';

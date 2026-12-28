@@ -1,6 +1,10 @@
 <script setup lang="ts">
 import { useI18n } from '@n8n/i18n';
-import { N8nIcon, N8nLink, N8nPreviewBadge, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nPreviewBadge from '@n8n/design-system/components/PreviewBadge/PreviewBadge.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { N8nOption, N8nSelect } from '@n8n/design-system/legacy';
 import { computed } from 'vue';
 import { END_USER_CREDENTIALS_DOCS_URL } from '@/app/constants';

@@ -22,15 +22,13 @@ import { createExecutionDataId, useExecutionDataStore } from '@/app/stores/execu
 import { useWorkflowHistoryStore } from '@/features/workflows/workflowHistory/workflowHistory.store';
 import type { AnnotationVote, ExecutionSummary } from 'n8n-workflow';
 import { computed, ref, watch } from 'vue';
-import {
-	N8nButton,
-	N8nDropdownMenu,
-	N8nIconButton,
-	N8nSpinner,
-	N8nText,
-	N8nTooltip,
-	type DropdownMenuExposed,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type DropdownMenuExposed } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 
 const props = defineProps<{
 	execution: ExecutionSummary;

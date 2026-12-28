@@ -2,18 +2,16 @@
 import { computed, onMounted, onScopeDispose, ref, watch } from 'vue';
 import isEqual from 'lodash/isEqual';
 import { TEMPLATED_CUSTOM_AUTH_CREDENTIAL_TYPE } from '@n8n/api-types';
-import {
-	N8nButton,
-	N8nCallout,
-	N8nCopyInput,
-	N8nDropdownMenu,
-	N8nIcon,
-	N8nSegmentControl,
-	N8nSetupConnection,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
-import type { DropdownMenuItemProps } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nCopyInput from '@n8n/design-system/components/N8nCopyInput/CopyInput.vue';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nSetupConnection from '@n8n/design-system/components/N8nSetupConnection/SetupConnection.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { addCredentialTranslation, useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { useToast } from '@n8n/composables/useToast';

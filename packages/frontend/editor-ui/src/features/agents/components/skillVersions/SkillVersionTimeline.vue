@@ -1,12 +1,11 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import type { SkillVersionSummary } from '@n8n/api-types';
-import { N8nSwitch, N8nText, N8nVersionHistory } from '@n8n/design-system';
-import type {
-	ActionDropdownItem,
-	VersionHistoryActionPayload,
-	VersionHistoryItem,
-} from '@n8n/design-system';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nVersionHistory from '@n8n/design-system/components/VersionHistory/VersionHistory.vue';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
+import type { VersionHistoryActionPayload, VersionHistoryItem } from '@n8n/design-system/components/VersionHistory/VersionHistory.types';
 import { useI18n } from '@n8n/i18n';
 
 import { convertToDisplayDate } from '@/app/utils/formatters/dateFormatter';

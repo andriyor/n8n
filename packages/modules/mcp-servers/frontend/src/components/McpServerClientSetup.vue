@@ -1,15 +1,13 @@
 <script setup lang="ts">
 import { useTelemetry } from '@n8n/composables/useTelemetry';
-import {
-	N8nButton,
-	N8nCodeBlock,
-	N8nDropdownMenu,
-	N8nIcon,
-	N8nItem,
-	N8nItemGroup,
-	N8nText,
-	type DropdownMenuItemProps,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCodeBlock from '@n8n/design-system/components/N8nCodeBlock/CodeBlock.vue';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nItem from '@n8n/design-system/components/N8nItem/Item.vue';
+import N8nItemGroup from '@n8n/design-system/components/N8nItem/ItemGroup.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import {
 	claudeAddConnectorUrl,
 	getMcpClientCatalog,

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { INBOX_VIEW } from '@n8n/frontend-constants/inbox';
-import { N8nEmptyState } from '@n8n/design-system';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
 import { useI18n } from '@n8n/i18n';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import { computed } from 'vue';

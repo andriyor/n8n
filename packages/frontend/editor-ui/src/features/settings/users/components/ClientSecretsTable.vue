@@ -2,7 +2,9 @@
 import { computed } from 'vue';
 import dateformat from 'dateformat';
 import type { ServiceAccountCredentialResponse } from '@n8n/api-types';
-import { N8nBadge, N8nButton, N8nText } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nDataTableServer } from '@n8n/design-system/legacy';
 import type { TableHeader } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';

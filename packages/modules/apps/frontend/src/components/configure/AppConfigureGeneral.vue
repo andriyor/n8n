@@ -6,7 +6,9 @@ import {
 	type UpdateAppDto,
 } from '@n8n/api-types';
 import { useToast } from '@n8n/composables/useToast';
-import { N8nCard, N8nInput, N8nText } from '@n8n/design-system';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useMessage } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
 import { useSettingsStore } from '@n8n/stores/settings.store';

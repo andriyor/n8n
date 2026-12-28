@@ -9,14 +9,12 @@ import { useAvailableProjectSearch } from '@/features/collaboration/projects/pro
 import type { BaseFilters } from '@/Interface';
 import { useI18n } from '@n8n/i18n';
 
-import {
-	N8nBadge,
-	N8nButton,
-	N8nInputLabel,
-	N8nLink,
-	N8nPopover,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 type IResourceFiltersType = Record<string, boolean | string | string[]>;
 
 const props = withDefaults(

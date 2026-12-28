@@ -8,16 +8,14 @@ import type { BaseTextKey } from '@n8n/i18n';
 import { onMounted, onUnmounted, computed, ref, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import type { ConsentDetailsPicker } from '@n8n/rest-api-client/api/consent';
-import {
-	N8nButton,
-	N8nCallout,
-	N8nCheckbox,
-	N8nIcon,
-	N8nLogo,
-	N8nNotice,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLogo from '@n8n/design-system/components/N8nLogo';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { MCP_SCOPE_GROUPS } from '@n8n/frontend-module-mcp';
 import { useToast } from '@n8n/composables/useToast';
 import { useTelemetry } from '@n8n/composables/useTelemetry';

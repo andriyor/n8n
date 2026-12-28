@@ -2,12 +2,10 @@
 import type { AppResponse, AppVersionResponse } from '@n8n/api-types';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nActionDropdown,
-	N8nButton,
-	N8nIconButton,
-	type ActionDropdownItem,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import { useMessage } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';

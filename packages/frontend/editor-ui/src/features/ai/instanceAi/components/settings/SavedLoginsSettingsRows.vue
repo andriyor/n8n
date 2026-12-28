@@ -2,16 +2,14 @@
 import { computed, ref, watch } from 'vue';
 import { onBeforeRouteLeave } from 'vue-router';
 import { instanceAiSavedLoginsModeSchema, type InstanceAiSavedLoginsMode } from '@n8n/api-types';
-import {
-	N8nButton,
-	N8nExternalLink,
-	N8nInput,
-	N8nPreviewBadge,
-	N8nSelect2,
-	N8nSettingsRow,
-	N8nText,
-	type SelectValue,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nExternalLink from '@n8n/design-system/components/N8nExternalLink';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nPreviewBadge from '@n8n/design-system/components/PreviewBadge/PreviewBadge.vue';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
 import { type BaseTextKey, useI18n } from '@n8n/i18n';
 import { ResponseError } from '@n8n/rest-api-client';
 import { MODAL_CANCEL, MODAL_CONFIRM } from '@/app/constants';

@@ -1,5 +1,6 @@
 <script setup lang="ts" generic="T extends PolicyViolationListItem">
-import { N8nIcon, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 import PolicyViolationList from './PolicyViolationList.vue';
 import type { PolicyViolationListItem } from './policyViolations';

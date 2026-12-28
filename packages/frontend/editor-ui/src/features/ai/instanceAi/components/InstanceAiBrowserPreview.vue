@@ -8,16 +8,14 @@
  * control back. After a takeover the agent did not ask for, it first asks what the user changed.
  */
 import type { InstanceAiCloudBrowserLoginToSaveResponse } from '@n8n/api-types';
-import {
-	FocusScope,
-	N8nButton,
-	N8nCallout,
-	N8nIconButton,
-	N8nInput,
-	N8nLink,
-	N8nSpinner,
-	N8nText,
-} from '@n8n/design-system';
+import { FocusScope } from '@n8n/design-system/components/FocusScope';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useToast } from '@n8n/composables/useToast';
 import { useI18n } from '@n8n/i18n';
 import { useSettingsStore } from '@n8n/stores/settings.store';

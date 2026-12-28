@@ -13,21 +13,19 @@ import {
 import { computed, onBeforeUnmount, ref, useId, watch } from 'vue';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nButton,
-	N8nCallout,
-	N8nCheckbox,
-	N8nCombobox,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nIcon,
-	N8nInputLabel,
-	N8nSelect2,
-	N8nText,
-	type ComboboxItem,
-	type SelectItem,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nCombobox from '@n8n/design-system/v2/components/Combobox/Combobox.vue';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type ComboboxItem } from '@n8n/design-system/v2/components/Combobox/Combobox.types';
+import { type SelectItem } from '@n8n/design-system/v2/components/Select/Select.types';
 import { getResourcePermissions } from '@n8n/permissions';
 import { ResponseError } from '@n8n/rest-api-client';
 

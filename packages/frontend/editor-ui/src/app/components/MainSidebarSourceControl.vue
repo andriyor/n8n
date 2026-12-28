@@ -8,7 +8,11 @@ import { useProjectsStore } from '@/features/collaboration/projects/projects.sto
 import { usePromotionsEnabled } from '@/features/shared/promotions/usePromotionsEnabled';
 import { useRoute, useRouter } from 'vue-router';
 
-import { N8nButton, N8nIcon, N8nText, N8nTooltip, N8nVisuallyHidden } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nVisuallyHidden from '@n8n/design-system/components/N8nVisuallyHidden/VisuallyHidden.vue';
 defineProps<{
 	isCollapsed: boolean;
 }>();

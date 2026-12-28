@@ -3,18 +3,16 @@ import NodeIcon from '@/app/components/NodeIcon.vue';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { useNodeTypesStore } from '@/app/stores/nodeTypes.store';
 import { formatTimelineTime } from '../../utils/timeline-time';
-import {
-	N8nAiActivityStepButton,
-	N8nAiActivityStepChevron,
-	N8nAiActivityStepResultSection,
-	N8nAnimatedCollapsibleContent,
-	N8nButton,
-	N8nCallout,
-	N8nIcon,
-	N8nSpinner,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nAiActivityStepButton from '@n8n/design-system/components/N8nAiActivityStepButton/AiActivityStepButton.vue';
+import N8nAiActivityStepChevron from '@n8n/design-system/components/N8nAiActivityStepChevron/AiActivityStepChevron.vue';
+import N8nAiActivityStepResultSection from '@n8n/design-system/components/N8nAiActivityStepResultSection/AiActivityStepResultSection.vue';
+import N8nAnimatedCollapsibleContent from '@n8n/design-system/components/N8nAnimatedCollapsibleContent/AnimatedCollapsibleContent.vue';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n } from '@n8n/i18n';
 import { truncate } from '@n8n/utils/string/truncate';
 import { useNow } from '@vueuse/core';

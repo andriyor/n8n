@@ -31,7 +31,7 @@ import NoResults from '../Panel/NoResults.vue';
 import SuggestionFooter from '@/app/components/SuggestionFooter.vue';
 import McpRegistrySuggestionFooter from '@/app/components/McpRegistrySuggestionFooter.vue';
 import { useI18n } from '@n8n/i18n';
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 import { getNodeIconSource } from '@/app/utils/nodeIcon';
 

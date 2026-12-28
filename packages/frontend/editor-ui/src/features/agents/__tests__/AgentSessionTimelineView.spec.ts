@@ -4,7 +4,7 @@ import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { mount, shallowMount, flushPromises, enableAutoUnmount } from '@vue/test-utils';
 import { computed, defineComponent, nextTick, reactive, ref } from 'vue';
 import { createPinia, setActivePinia } from 'pinia';
-import { N8nIconButton } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
 import AgentSessionTimelineView from '../views/AgentSessionTimelineView.vue';
 import AgentSessionTimelinePanel from '../components/AgentSessionTimelinePanel.vue';
 import AgentSessionTimelineHeader from '../components/AgentSessionTimelineHeader.vue';

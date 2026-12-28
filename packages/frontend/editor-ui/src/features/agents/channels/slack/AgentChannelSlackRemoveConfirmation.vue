@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { N8nCheckbox, N8nText } from '@n8n/design-system';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { ref, watch } from 'vue';
 

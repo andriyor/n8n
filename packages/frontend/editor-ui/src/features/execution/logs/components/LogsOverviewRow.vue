@@ -24,14 +24,12 @@ import {
 	isNodeLog,
 } from '@/features/execution/logs/logs.types';
 
-import {
-	N8nBadge,
-	N8nButton,
-	N8nIcon,
-	N8nIconButton,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import AnimatedSpinner from '@/app/components/AnimatedSpinner.vue';
 const props = defineProps<{
 	data: LogEntry;

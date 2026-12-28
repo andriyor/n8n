@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { N8nIcon } from '@n8n/design-system';
-import type { IconName } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import NodeIcon from '@/app/components/NodeIcon.vue';
 import type { SimplifiedNodeType } from '@/Interface';
 

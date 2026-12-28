@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { N8nSpinner, N8nLink } from '@n8n/design-system';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nLink from '@n8n/design-system/components/N8nLink';
 import { useI18n } from '@n8n/i18n';
 import type { RouteLocationRaw } from 'vue-router';
 import AgentMarkdownChunk from './AgentMarkdownChunk.vue';

@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { N8nIcon } from '@n8n/design-system';
-import type { IconSize } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import type { IconSize } from '@n8n/design-system/types/icon';
 
 const STATUS_ICONS = {
 	success: 'node-success',

@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import { SESSION_TIMELINE_FIX_ERRORS_KEY } from '@/features/agents/components/agentChatInjectionKeys';
-import { N8nButton } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
 import { useI18n } from '@n8n/i18n';
 import { inject } from 'vue';
 

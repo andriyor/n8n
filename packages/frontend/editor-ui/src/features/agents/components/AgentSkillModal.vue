@@ -23,22 +23,18 @@ import {
 	type SkillVersionDetail,
 } from '@n8n/api-types';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nButton,
-	N8nDropdownMenu,
-	N8nIcon,
-	N8nIconButton,
-	N8nSwitch,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { N8nOption, N8nSelect } from '@n8n/design-system/legacy';
-import type {
-	CalloutTheme,
-	DropdownMenuItemProps,
-	IconName,
-	IconOrEmoji,
-} from '@n8n/design-system';
+import type { CalloutTheme } from '@n8n/design-system/types/callout';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
+import type { IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 

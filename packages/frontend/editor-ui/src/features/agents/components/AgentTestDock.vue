@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import type { AgentChatMode, AgentConfigValidationIssue } from '@n8n/api-types';
-import { N8nIconButton, N8nTooltip, TOOLTIP_DELAY_MS } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { TOOLTIP_DELAY_MS } from '@n8n/design-system/constants';
 import { useI18n } from '@n8n/i18n';
 import { computed, nextTick, ref, useTemplateRef, watch } from 'vue';
 import { useStorage } from '@vueuse/core';

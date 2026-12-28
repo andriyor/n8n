@@ -10,7 +10,10 @@ import { TRIAL_INTRO_MODAL_KEY } from '@/app/constants/modals';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { useUIStore } from '@/app/stores/ui.store';
 import { useTrialIntroModalStore } from '@/experiments/trialIntroModal/stores/trialIntroModal.store';
-import { N8nButton, N8nText, type IconName, type ButtonVariant } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
+import { type ButtonVariant } from '@n8n/design-system/types/button';
 
 const LEGACY_STYLE_TO_VARIANT: Record<string, ButtonVariant> = {
 	success: 'solid',

@@ -1,13 +1,11 @@
 <script lang="ts" setup>
 import type { TaskList } from '@n8n/api-types';
-import {
-	N8nSpinner,
-	N8nCard,
-	N8nIcon,
-	N8nText,
-	type IconName,
-	type TextColor,
-} from '@n8n/design-system';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
+import { type TextColor } from '@n8n/design-system/types/text';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 import ButtonLike from './ButtonLike.vue';

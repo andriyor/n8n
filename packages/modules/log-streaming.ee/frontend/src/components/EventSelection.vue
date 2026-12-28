@@ -4,7 +4,9 @@ import { useLogStreamingStore } from '../logStreaming.store';
 import { computed } from 'vue';
 import { useI18n } from '@n8n/i18n';
 
-import { N8nCheckbox, N8nIcon, N8nTooltip } from '@n8n/design-system';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 
 interface Props {
 	destinationId?: string;

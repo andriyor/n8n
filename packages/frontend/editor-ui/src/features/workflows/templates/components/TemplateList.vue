@@ -4,7 +4,7 @@ import TemplateCard from './TemplateCard.vue';
 import type { ITemplatesWorkflow } from '@n8n/rest-api-client/api/templates';
 import { useI18n } from '@n8n/i18n';
 
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 interface Props {
 	workflows?: ITemplatesWorkflow[];
 	infiniteScrollEnabled?: boolean;

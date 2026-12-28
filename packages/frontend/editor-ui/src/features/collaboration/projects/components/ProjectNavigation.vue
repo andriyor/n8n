@@ -6,8 +6,10 @@ import { sourceControlEventBus } from '@/features/integrations/sourceControl.ee/
 import { promotionEventBus } from '@n8n/frontend-module-promotions';
 import { useUsersStore } from '@n8n/stores/users.store';
 import { useSettingsStore } from '@n8n/stores/settings.store';
-import { N8nIcon, N8nMenuItem, N8nText } from '@n8n/design-system';
-import type { IMenuItem } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nMenuItem from '@n8n/design-system/components/N8nMenuItem';
+import N8nText from '@n8n/design-system/components/N8nText';
+import type { IMenuItem } from '@n8n/design-system/types/menu';
 import { useI18n } from '@n8n/i18n';
 import { computed, onBeforeMount, onBeforeUnmount, ref, watch } from 'vue';
 import { useRoute } from 'vue-router';

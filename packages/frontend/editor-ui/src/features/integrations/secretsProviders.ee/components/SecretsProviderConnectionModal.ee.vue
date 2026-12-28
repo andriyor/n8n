@@ -14,26 +14,24 @@ import SaveButton from '@/app/components/SaveButton.vue';
 import SecretsProviderImage from './SecretsProviderImage.ee.vue';
 import ParameterInputExpanded from '@/features/ndv/parameters/components/ParameterInputExpanded.vue';
 import { useConnectionModal } from '@/features/integrations/secretsProviders.ee/composables/useConnectionModal.ee';
-import {
-	N8nCallout,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogHeader,
-	N8nDialogTitle,
-	N8nIcon,
-	N8nIconButton,
-	N8nInput,
-	N8nInputLabel,
-	N8nMenuItem,
-	N8nNotice,
-	N8nText,
-	N8nInfoTip,
-	N8nTooltip,
-	type IMenuItem,
-} from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogHeader from '@n8n/design-system/components/N8nDialog/DialogHeader.vue';
+import N8nDialogTitle from '@n8n/design-system/components/N8nDialog/DialogTitle.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nMenuItem from '@n8n/design-system/components/N8nMenuItem';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type IMenuItem } from '@n8n/design-system/types/menu';
 import { N8nLoading, N8nOption, N8nSelect } from '@n8n/design-system/legacy';
 import { useProjectsStore } from '@/features/collaboration/projects/projects.store';
-import type { IconOrEmoji } from '@n8n/design-system';
+import type { IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 import { useUIStore } from '@/app/stores/ui.store';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import Banner from '@/app/components/Banner.vue';

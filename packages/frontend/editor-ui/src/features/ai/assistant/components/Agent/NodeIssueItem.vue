@@ -8,7 +8,7 @@ interface WorkflowNodeIssue {
 }
 import { injectNDVStore } from '@/features/ndv/shared/ndv.store';
 import NodeIcon from '@/app/components/NodeIcon.vue';
-import { N8nIcon } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 
 interface Props {
 	/** The node issue to display */

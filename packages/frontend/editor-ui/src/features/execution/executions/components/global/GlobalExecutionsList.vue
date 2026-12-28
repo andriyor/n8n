@@ -29,14 +29,12 @@ import ExecutionStopAllText from '../ExecutionStopAllText.vue';
 import ExecutionsSelfHealingButton from './ExecutionsSelfHealingButton.vue';
 import GlobalExecutionsListItem from './GlobalExecutionsListItem.vue';
 
-import {
-	N8nButton,
-	N8nCallout,
-	N8nCheckbox,
-	N8nSelectedItemsInfo,
-	N8nSwitch,
-	N8nTableBase,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nSelectedItemsInfo from '@n8n/design-system/components/N8nSelectedItemsInfo';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nTableBase from '@n8n/design-system/components/TableBase';
 import { ElSkeletonItem } from 'element-plus';
 
 const props = withDefaults(

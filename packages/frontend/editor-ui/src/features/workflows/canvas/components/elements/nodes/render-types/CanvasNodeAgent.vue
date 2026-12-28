@@ -2,7 +2,9 @@
 import { computed, useCssModule, watch, watchEffect } from 'vue';
 import { useVueFlow } from '@xyflow/vue';
 import type { INodeParameterResourceLocator, INodeProperties } from 'n8n-workflow';
-import { N8nIcon, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n } from '@n8n/i18n';
 import { useCanvasNode } from '../../../../composables/useCanvasNode';
 import type { CanvasNodeAgentRender } from '../../../../canvas.types';

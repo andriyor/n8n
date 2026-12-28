@@ -20,17 +20,15 @@ import type { ApiKey, ApiKeyWithRawValue, CreateApiKeyRequestDto } from '@n8n/ap
 import type { ApiKeyScope } from '@n8n/permissions';
 
 import { ElDatePicker } from 'element-plus';
-import {
-	N8nButton,
-	N8nSelect2,
-	N8nCopyInput,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nInput,
-	N8nInputLabel,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nCopyInput from '@n8n/design-system/components/N8nCopyInput/CopyInput.vue';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 defineOptions({ inheritAttrs: false });
 const EXPIRATION_OPTIONS = {

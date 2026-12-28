@@ -3,17 +3,15 @@ import { VARIABLE_MODAL_KEY } from '../environments.constants';
 import { computed, nextTick, reactive, ref, onMounted } from 'vue';
 import { useUIStore } from '@/app/stores/ui.store';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nFormInput,
-	N8nInputLabel,
-	N8nButton,
-	N8nCallout,
-	N8nText,
-	N8nIcon,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-} from '@n8n/design-system';
+import N8nFormInput from '@n8n/design-system/components/N8nFormInput';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
 import { N8nSelect, N8nOption } from '@n8n/design-system/legacy';
 import type { Rule, RuleGroup } from '@/Interface';
 import type { EnvironmentVariable, VariableModalOptions } from '../environments.types';
@@ -23,7 +21,7 @@ import { useUsersStore } from '@n8n/stores/users.store';
 import { useSourceControlStore } from '@/features/integrations/sourceControl.ee/sourceControl.store';
 import { getResourcePermissions } from '@n8n/permissions';
 import { useI18n } from '@n8n/i18n';
-import type { IconOrEmoji } from '@n8n/design-system';
+import type { IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 
 defineOptions({ inheritAttrs: false });
 

@@ -3,7 +3,7 @@ import type {
 	AgentN8nChatThreadSummary,
 	SystemAgentThreadSummary,
 } from '@n8n/api-types';
-import type { ActionDropdownItem } from '@n8n/design-system';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import type { useI18n } from '@n8n/i18n';
 import { INSTANCE_AI_THREAD_VIEW } from '@/features/ai/instanceAi/constants';
 import { AGENT_N8N_CHAT_VIEW } from '../constants';

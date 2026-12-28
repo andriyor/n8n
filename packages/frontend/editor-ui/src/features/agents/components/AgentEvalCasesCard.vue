@@ -6,7 +6,12 @@
  * subtitle says nothing is graded automatically, because the checks are notes for
  * the person reviewing the run, not assertions the runner enforces.
  */
-import { N8nBadge, N8nButton, N8nCallout, N8nCard, N8nIcon, N8nText } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import { useToast } from '@n8n/composables/useToast';
 import { useI18n } from '@n8n/i18n';

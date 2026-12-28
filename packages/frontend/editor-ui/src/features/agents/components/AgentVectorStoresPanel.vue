@@ -1,14 +1,12 @@
 <script setup lang="ts">
 import type { AgentJsonVectorStoreConfig } from '@n8n/api-types';
-import {
-	N8nEmptyState,
-	N8nActionDropdown,
-	N8nIconButton,
-	N8nTableBase,
-	N8nTooltip,
-	N8nText,
-} from '@n8n/design-system';
-import type { ActionDropdownItem } from '@n8n/design-system';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTableBase from '@n8n/design-system/components/TableBase';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nText from '@n8n/design-system/components/N8nText';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import { useI18n } from '@n8n/i18n';
 
 import CredentialIcon from '@/features/credentials/components/CredentialIcon.vue';

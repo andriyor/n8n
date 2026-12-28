@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { N8nButton } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
 import { INBOX_VIEW } from '@n8n/frontend-constants/inbox';
 import { useI18n } from '@n8n/i18n';
 import { useSettingsStore } from '@n8n/stores/settings.store';

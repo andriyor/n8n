@@ -30,14 +30,12 @@ import {
 } from '@/app/stores/workflowDocument.store';
 import { I18nT } from 'vue-i18n';
 
-import {
-	N8nButton,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nInfoTip,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 defineOptions({ inheritAttrs: false });
 const props = defineProps<{

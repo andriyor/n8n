@@ -25,7 +25,8 @@ import ParameterNewTag from '../ParameterNewTag.vue';
 import { resolveParameter } from '@/app/composables/useWorkflowHelpers';
 import Draggable from 'vuedraggable';
 
-import { N8nButton, N8nInputLabel } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
 import { injectWorkflowDocumentStore } from '@/app/stores/workflowDocument.store';
 interface Props {
 	parameter: INodeProperties;

@@ -1,13 +1,11 @@
 <script setup lang="ts">
-import {
-	N8nBadge,
-	N8nIcon,
-	N8nListbox,
-	N8nListboxItem,
-	N8nText,
-	N8nTooltip,
-	N8nVisuallyHidden,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nListbox from '@n8n/design-system/components/N8nListbox/Listbox.vue';
+import N8nListboxItem from '@n8n/design-system/components/N8nListbox/ListboxItem.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nVisuallyHidden from '@n8n/design-system/components/N8nVisuallyHidden/VisuallyHidden.vue';
 import { useI18n } from '@n8n/i18n';
 import { useIntersectionObserver } from '@vueuse/core';
 import { computed, nextTick, ref, useTemplateRef, watch } from 'vue';

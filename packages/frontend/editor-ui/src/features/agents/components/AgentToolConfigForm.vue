@@ -1,7 +1,10 @@
 <script setup lang="ts">
 import type { AgentApprovalRoute, AgentConfigValidationIssue } from '@n8n/api-types';
 import { createReusableTemplate } from '@vueuse/core';
-import { N8nCallout, N8nItemGroup, N8nTabs, N8nText } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nItemGroup from '@n8n/design-system/components/N8nItem/ItemGroup.vue';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import {
 	RestrictedTypeCallout,
 	useNodeTypeRestriction,

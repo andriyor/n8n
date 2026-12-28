@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { AgentCreationResource } from '@/features/agents/types';
 import { computed, onBeforeUnmount } from 'vue';
-import { N8nEmptyState } from '@n8n/design-system';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
 import { useI18n } from '@n8n/i18n';
 import AgentBuilderView from '@/features/agents/views/AgentBuilderView.vue';
 import { useAgentPermissions } from '@/features/agents/composables/useAgentPermissions';

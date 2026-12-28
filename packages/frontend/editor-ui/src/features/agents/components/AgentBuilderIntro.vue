@@ -5,7 +5,7 @@
  * chatting about it) and offers one-click starter templates. The host owns
  * the apply; this component only emits the chosen template.
  */
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import type { AgentTemplate } from '../agentTemplates';
 import AgentTemplateList from './AgentTemplateList.vue';

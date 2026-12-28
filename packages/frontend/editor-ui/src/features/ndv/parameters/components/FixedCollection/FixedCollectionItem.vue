@@ -4,14 +4,12 @@ import type { IUpdateInformation } from '@/Interface';
 
 import { computed } from 'vue';
 import { useI18n } from '@n8n/i18n';
-import type { ActionDropdownItem } from '@n8n/design-system';
-import {
-	N8nActionDropdown,
-	N8nButton,
-	N8nCollapsiblePanel,
-	N8nHeaderAction,
-	N8nIconButton,
-} from '@n8n/design-system';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCollapsiblePanel from '@n8n/design-system/components/N8nCollapsiblePanel';
+import N8nHeaderAction from '@n8n/design-system/components/N8nHeaderAction';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
 import ParameterInputList from '../ParameterInputList.vue';
 import { useCollectionOverhaul } from '@/app/composables/useCollectionOverhaul';
 import { useResolvedExpression } from '@/app/composables/useResolvedExpression';

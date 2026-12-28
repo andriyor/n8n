@@ -4,7 +4,7 @@ import { mount, type VueWrapper } from '@vue/test-utils';
 import type { ComponentPublicInstance } from 'vue';
 import type { Component } from 'vue';
 import type { AgentConfigValidationIssue } from '@n8n/api-types';
-import { N8nDropdownMenu } from '@n8n/design-system';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
 
 import AgentGuardrailsSection from '../components/AgentGuardrailsSection.vue';
 import type { AgentJsonConfig, AgentJsonToolRef } from '../types';

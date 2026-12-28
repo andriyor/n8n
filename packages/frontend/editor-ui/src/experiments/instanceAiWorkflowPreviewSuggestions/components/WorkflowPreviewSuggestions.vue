@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { N8nIcon } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { onUnmounted, ref } from 'vue';
 import { useTelemetry } from '@n8n/composables/useTelemetry';

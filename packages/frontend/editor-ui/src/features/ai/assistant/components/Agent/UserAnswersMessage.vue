@@ -6,7 +6,7 @@
  * Used as a custom user message type for better visual presentation
  * compared to raw JSON text.
  */
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 
 import type { PlanMode } from '../../assistant.types';

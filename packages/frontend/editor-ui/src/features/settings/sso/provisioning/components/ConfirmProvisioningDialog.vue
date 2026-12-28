@@ -1,16 +1,14 @@
 <script lang="ts" setup>
 import { useI18n } from '@n8n/i18n';
-import {
-	N8nButton,
-	N8nCallout,
-	N8nCard,
-	N8nCheckbox,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nIcon,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { ref, watch, computed } from 'vue';
 import { useAccessSettingsCsvExport } from '@/features/settings/sso/provisioning/composables/useAccessSettingsCsvExport';
 import type { RoleAssignmentTransitionType } from '../composables/useUserRoleProvisioningForm';

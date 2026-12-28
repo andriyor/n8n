@@ -8,7 +8,7 @@ import ResourceFiltersDropdown from '@/app/components/forms/ResourceFiltersDropd
 import ResourcesListEmptyState, {
 	isEmptyStateResourceKey,
 } from '@/app/components/layouts/ResourcesListEmptyState.vue';
-import type { DatatableColumn } from '@n8n/design-system';
+import type { DatatableColumn } from '@n8n/design-system/types/datatable';
 import type { SlotResourcesListLayoutProps } from '@n8n/frontend-module-sdk';
 import { useDebounce } from '@n8n/composables/useDebounce';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
@@ -19,16 +19,14 @@ import { isSharedResource, isResourceSortableByDate } from '@/app/utils/typeGuar
 import { useN8nLocalStorage } from '@/app/composables/useN8nLocalStorage';
 import { useResourcesListI18n } from '@/app/composables/useResourcesListI18n';
 
-import {
-	N8nDatatable,
-	N8nIcon,
-	N8nInfoTip,
-	N8nInput,
-	N8nLink,
-	N8nPagination,
-	N8nRecycleScroller,
-	N8nText,
-} from '@n8n/design-system';
+import N8nDatatable from '@n8n/design-system/components/N8nDatatable';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nPagination from '@n8n/design-system/components/N8nPagination';
+import N8nRecycleScroller from '@n8n/design-system/components/N8nRecycleScroller';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nOption, N8nSelect } from '@n8n/design-system/legacy';
 const route = useRoute();
 const router = useRouter();

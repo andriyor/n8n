@@ -10,14 +10,12 @@ import {
 	watch,
 } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
-import {
-	N8nIconButton,
-	N8nResizeWrapper,
-	N8nTabsRoot,
-	N8nText,
-	N8nTooltip,
-	TOOLTIP_DELAY_MS,
-} from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nResizeWrapper from '@n8n/design-system/components/N8nResizeWrapper';
+import { TabsRoot as N8nTabsRoot } from '@n8n/design-system/components/N8nTabs/reka-ui';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { TOOLTIP_DELAY_MS } from '@n8n/design-system/constants';
 import { useDebounceFn, useElementSize, useWindowSize } from '@vueuse/core';
 import { useI18n } from '@n8n/i18n';
 import type { InstanceAiAgentAttachment, InstanceAiConfirmationInputType } from '@n8n/api-types';

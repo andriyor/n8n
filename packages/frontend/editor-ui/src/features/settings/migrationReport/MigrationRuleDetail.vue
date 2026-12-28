@@ -10,25 +10,23 @@ import type {
 	MigrationFindingTriageStatus,
 } from '@n8n/api-types';
 import { useUIStore } from '@/app/stores/ui.store';
-import {
-	N8nBadge,
-	N8nButton,
-	N8nIcon,
-	N8nInfoTip,
-	N8nInput,
-	N8nLink,
-	N8nSelectedItemsInfo,
-	N8nSettingsLayout,
-	N8nSelect2,
-	N8nSettingsPageHeader,
-	N8nStatusDot,
-	N8nText,
-	N8nTooltip,
-	N8nUserSelect,
-	type SelectValue,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nSelectedItemsInfo from '@n8n/design-system/components/N8nSelectedItemsInfo';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
+import N8nStatusDot from '@n8n/design-system/components/N8nStatusDot';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nUserSelect from '@n8n/design-system/components/N8nUserSelect';
+import { type SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
 import { N8nDataTableServer, N8nLoading } from '@n8n/design-system/legacy';
-import type { TextColor } from '@n8n/design-system';
+import type { TextColor } from '@n8n/design-system/types/text';
 import type { TableHeader } from '@n8n/design-system/legacy';
 import * as breakingChangesApi from '@n8n/rest-api-client/api/breaking-changes';
 import { useI18n } from '@n8n/i18n';

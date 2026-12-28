@@ -1,7 +1,8 @@
 import { describe, it, expect, vi } from 'vitest';
 import { mount } from '@vue/test-utils';
 import { nextTick, ref, type Component } from 'vue';
-import { N8nDropdownMenu, type DropdownMenuItemProps } from '@n8n/design-system';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import type { AgentMemorySourceFacetGroupDto } from '@n8n/api-types';
 
 import AgentMemorySourceFilter from '../components/AgentMemorySourceFilter.vue';

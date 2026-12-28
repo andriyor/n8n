@@ -2,7 +2,7 @@
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 
-import { N8nIconButton } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
 const props = defineProps<{
 	stopping?: boolean;
 	size?: 'small' | 'medium' | 'large' | 'xlarge';

@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { N8nCopyInput, N8nInputLabel } from '@n8n/design-system';
+import N8nCopyInput from '@n8n/design-system/components/N8nCopyInput/CopyInput.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
 import { useI18n } from '@n8n/i18n';
 
 defineProps<{ url: string }>();

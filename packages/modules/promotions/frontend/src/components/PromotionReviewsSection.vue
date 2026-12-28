@@ -1,16 +1,14 @@
 <script setup lang="ts">
 import type { PromotionSettings, UpdatePromotionSettingsDto } from '@n8n/api-types';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nAlertDialog,
-	N8nIcon,
-	N8nSelect2,
-	N8nSettingsRow,
-	N8nSettingsRowGroup,
-	N8nSwitch,
-	N8nText,
-} from '@n8n/design-system';
-import type { SelectOptionBase, SelectValue } from '@n8n/design-system';
+import N8nAlertDialog from '@n8n/design-system/components/N8nAlertDialog/AlertDialog.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
+import type { SelectOptionBase, SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { computed, onMounted, ref } from 'vue';

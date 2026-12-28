@@ -4,7 +4,7 @@ import { fireEvent, waitFor } from '@testing-library/vue';
 import userEvent from '@testing-library/user-event';
 import { createTestingPinia } from '@pinia/testing';
 import { flushPromises } from '@vue/test-utils';
-import { N8nTabsRoot } from '@n8n/design-system';
+import { TabsRoot as N8nTabsRoot } from '@n8n/design-system/components/N8nTabs/reka-ui';
 import { readFileSync } from 'node:fs';
 import { mock } from 'vitest-mock-extended';
 import { createComponentRenderer } from '@/__tests__/render';

@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { onMounted } from 'vue';
 import { useI18n } from '@n8n/i18n';
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useDocumentTitle } from '@n8n/composables/useDocumentTitle';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import LogStreamingPaywall from '../components/LogStreamingPaywall.vue';

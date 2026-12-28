@@ -1,4 +1,4 @@
-import { TOOLTIP_DELAY_MS } from '@n8n/design-system';
+import { TOOLTIP_DELAY_MS } from '@n8n/design-system/constants';
 import { effectScope, nextTick, ref } from 'vue';
 
 import { useMenuTriggerTooltip } from './useMenuTriggerTooltip';

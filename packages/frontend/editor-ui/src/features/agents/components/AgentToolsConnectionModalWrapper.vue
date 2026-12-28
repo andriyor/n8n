@@ -12,7 +12,8 @@ import {
 import { v4 as uuidv4 } from 'uuid';
 import isEqual from 'lodash/isEqual';
 import { useI18n } from '@n8n/i18n';
-import { N8nButton, N8nIcon } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import {
 	INCOMPATIBLE_WORKFLOW_TOOL_BODY_NODE_TYPES,

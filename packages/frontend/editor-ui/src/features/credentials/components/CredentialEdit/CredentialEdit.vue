@@ -65,22 +65,20 @@ import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { useElementSize } from '@vueuse/core';
 import { useRouter } from 'vue-router';
 
-import {
-	N8nCallout,
-	N8nButton,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogClose,
-	N8nDialogHeader,
-	N8nDialogTitle,
-	N8nIconButton,
-	N8nInlineTextEdit,
-	N8nMenuItem,
-	N8nSpinner,
-	N8nText,
-	N8nTooltip,
-	type IMenuItem,
-} from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogClose from '@n8n/design-system/components/N8nDialog/DialogClose.vue';
+import N8nDialogHeader from '@n8n/design-system/components/N8nDialog/DialogHeader.vue';
+import N8nDialogTitle from '@n8n/design-system/components/N8nDialog/DialogTitle.vue';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInlineTextEdit from '@n8n/design-system/components/N8nInlineTextEdit';
+import N8nMenuItem from '@n8n/design-system/components/N8nMenuItem';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type IMenuItem } from '@n8n/design-system/types/menu';
 import { usePrivateCredentials } from '@/features/resolvers/composables/usePrivateCredentials';
 import PrivateCredentialIcon from '@/features/resolvers/components/PrivateCredentialIcon.vue';
 import TypeToConfirmDialog from './TypeToConfirmDialog.vue';

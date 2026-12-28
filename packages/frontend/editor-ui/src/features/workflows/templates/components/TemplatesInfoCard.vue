@@ -4,7 +4,7 @@ import NodeList from '@/app/components/NodeList.vue';
 import { useI18n } from '@n8n/i18n';
 import type { ITemplatesCollection } from '@n8n/rest-api-client/api/templates';
 
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 withDefaults(
 	defineProps<{
 		collection: ITemplatesCollection;

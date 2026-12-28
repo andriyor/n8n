@@ -1,7 +1,8 @@
 <script lang="ts" setup>
 import { computed } from 'vue';
 import type { OAuthClientResponseDto } from '@n8n/api-types';
-import { N8nAvatar, N8nText } from '@n8n/design-system';
+import N8nAvatar from '@n8n/design-system/components/N8nAvatar';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 
 const props = defineProps<{

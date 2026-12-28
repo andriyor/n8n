@@ -26,30 +26,28 @@ import {
 import { useNodeTypesStore } from '@/app/stores/nodeTypes.store';
 
 import { EXECUTION_LOGIC_V2_EXPERIMENT } from '@/app/constants/experiments';
-import {
-	N8nBadge,
-	N8nButton,
-	N8nCombobox,
-	N8nComboboxItem,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nDialogHeader,
-	N8nDialogTitle,
-	N8nIcon,
-	N8nInput,
-	N8nInputNumber,
-	N8nLink,
-	N8nIconButton,
-	N8nSelect2,
-	N8nSettingsRow,
-	N8nSettingsRowGroup,
-	N8nSettingsSection,
-	N8nSwitch,
-	N8nText,
-	N8nTooltip,
-	type ComboboxOptionBase,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCombobox from '@n8n/design-system/v2/components/Combobox/Combobox.vue';
+import N8nComboboxItem from '@n8n/design-system/v2/components/Combobox/ComboboxItem.vue';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nDialogHeader from '@n8n/design-system/components/N8nDialog/DialogHeader.vue';
+import N8nDialogTitle from '@n8n/design-system/components/N8nDialog/DialogTitle.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputNumber from '@n8n/design-system/components/N8nInputNumber';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSettingsSection from '@n8n/design-system/components/N8nSettingsSection/SettingsSection.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type ComboboxOptionBase } from '@n8n/design-system/v2/components/Combobox/Combobox.types';
 import type {
 	ICustomTelemetryTag,
 	WorkflowSettings,

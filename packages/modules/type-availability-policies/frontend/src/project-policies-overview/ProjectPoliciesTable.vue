@@ -1,19 +1,17 @@
 <script setup lang="ts">
 import type { ProjectPoliciesResponse, ProjectPolicySummary } from '@n8n/api-types';
-import {
-	N8nBadge,
-	N8nButton,
-	N8nDropdownMenu,
-	N8nEmptyState,
-	N8nIcon,
-	N8nInput,
-	N8nLoading2,
-	N8nSelect2,
-	N8nText,
-	N8nTimeAgo,
-	N8nTooltip,
-	type DropdownMenuItemProps,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nLoading2 from '@n8n/design-system/v2/components/Loading/Loading.vue';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTimeAgo from '@n8n/design-system/components/N8nTimeAgo';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { N8nDataTableServer, type TableHeader, type TableOptions } from '@n8n/design-system/legacy';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';

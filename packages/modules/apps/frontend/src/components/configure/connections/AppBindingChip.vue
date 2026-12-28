@@ -1,12 +1,10 @@
 <script setup lang="ts">
 import type { AppBindingWarning, AppDescribedBinding } from '@n8n/api-types';
-import {
-	N8nButton,
-	N8nContextMenu,
-	N8nIcon,
-	N8nTooltip,
-	type ContextMenuNode,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nContextMenu from '@n8n/design-system/components/N8nContextMenu/ContextMenu.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type ContextMenuNode } from '@n8n/design-system/components/N8nContextMenu/ContextMenu.types';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 

@@ -1,6 +1,7 @@
 import userEvent from '@testing-library/user-event';
 import { fireEvent } from '@testing-library/vue';
-import type { ActionDropdownItem, DropdownMenuItemProps } from '@n8n/design-system';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { mount } from '@vue/test-utils';
 import { describe, expect, it, vi } from 'vitest';
 

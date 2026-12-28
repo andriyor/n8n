@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { computed } from 'vue';
 import type { McpToolCallResult } from '@n8n/api-types';
-import { N8nAiActivityStepResultSection } from '@n8n/design-system';
+import N8nAiActivityStepResultSection from '@n8n/design-system/components/N8nAiActivityStepResultSection/AiActivityStepResultSection.vue';
 import { isRecord } from '@n8n/utils/is-record';
 
 import ToolResultJson from './ToolResultJson.vue';

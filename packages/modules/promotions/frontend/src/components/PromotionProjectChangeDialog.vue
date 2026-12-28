@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { N8nAlertDialog, N8nCallout } from '@n8n/design-system';
+import N8nAlertDialog from '@n8n/design-system/components/N8nAlertDialog/AlertDialog.vue';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { getErrorMessage } from '@n8n/utils/errors/get-error-message';

@@ -10,8 +10,12 @@ import {
 	AGENT_SKILL_REFERENCES_TOTAL_MAX_LENGTH,
 	replaceSkillWorkflowMentionUrls,
 } from '@n8n/api-types';
-import { N8nFormInput, N8nButton, N8nInputLabel, N8nMarkdown, N8nText } from '@n8n/design-system';
-import type { IValidator, Validatable } from '@n8n/design-system';
+import N8nFormInput from '@n8n/design-system/components/N8nFormInput';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nMarkdown from '@n8n/design-system/components/N8nMarkdown';
+import N8nText from '@n8n/design-system/components/N8nText';
+import type { IValidator, Validatable } from '@n8n/design-system/types/form';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { saveAs } from 'file-saver';
 import { base64ToFile } from '@/app/utils/fileUtils';

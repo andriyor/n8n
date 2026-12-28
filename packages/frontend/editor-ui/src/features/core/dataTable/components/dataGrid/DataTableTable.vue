@@ -29,7 +29,8 @@ import { GRID_FILTER_CONFIG } from '@/features/core/dataTable/utils/filterMappin
 import { useDebounce } from '@n8n/composables/useDebounce';
 import DataTableLoadingIndicator from './DataTableLoadingIndicator.vue';
 
-import { N8nPagination, N8nSelectedItemsInfo } from '@n8n/design-system';
+import N8nPagination from '@n8n/design-system/components/N8nPagination';
+import N8nSelectedItemsInfo from '@n8n/design-system/components/N8nSelectedItemsInfo';
 registerAgGridModulesOnce();
 
 type Props = {

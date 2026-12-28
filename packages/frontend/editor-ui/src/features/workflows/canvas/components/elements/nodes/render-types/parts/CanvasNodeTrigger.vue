@@ -13,7 +13,9 @@ import { useUnusableWorkflowCredentials } from '@/features/credentials/composabl
 import { computed, useCssModule } from 'vue';
 import { useRouter } from 'vue-router';
 
-import { N8nButton, N8nIcon, N8nTooltip } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 const {
 	name,
 	type,

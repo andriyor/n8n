@@ -16,7 +16,9 @@ import {
 	type LumaRange,
 } from '../../../iconLuma.utils';
 
-import { N8nActionDropdown, N8nButton, type ActionDropdownItem } from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 const emit = defineEmits<{
 	mouseenter: [event: MouseEvent];
 	mouseleave: [event: MouseEvent];

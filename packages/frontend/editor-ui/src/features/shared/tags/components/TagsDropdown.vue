@@ -8,7 +8,7 @@ import { type BaseTextKey, useI18n } from '@n8n/i18n';
 import { v4 as uuid } from 'uuid';
 import { useToast } from '@n8n/composables/useToast';
 
-import { N8nIcon } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { N8nOption, N8nSelect } from '@n8n/design-system/legacy';
 
 interface TagsDropdownProps {

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { AppDescribedBinding, AppResponse } from '@n8n/api-types';
-import { N8nIconTextButton } from '@n8n/design-system';
+import N8nIconTextButton from '@n8n/design-system/components/IconTextButton';
 import { capabilities, capabilityRegistry } from '@n8n/frontend-module-sdk';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';

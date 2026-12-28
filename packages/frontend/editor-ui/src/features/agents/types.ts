@@ -1,5 +1,5 @@
 import type { BaseResource } from '@/Interface';
-import type { IconName } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import type {
 	AgentJsonToolConfig,
 	AgentCreationState,

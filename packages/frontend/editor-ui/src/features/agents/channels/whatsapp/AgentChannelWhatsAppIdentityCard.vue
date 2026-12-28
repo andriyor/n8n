@@ -1,7 +1,10 @@
 <script setup lang="ts">
 /** How the number appears to customers in WhatsApp, from its business profile in Meta. */
 import { computed, ref, watch } from 'vue';
-import { N8nButton, N8nIcon, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import type { AgentJsonConfig, WhatsAppBusinessProfile } from '@n8n/api-types';
 import { useI18n } from '@n8n/i18n';
 import AgentPersonalisationIcon from '../../components/AgentPersonalisationIcon.vue';

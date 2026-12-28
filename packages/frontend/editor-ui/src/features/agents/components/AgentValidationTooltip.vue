@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { AgentCapabilityKind, AgentConfigValidationIssue } from '@n8n/api-types';
-import { N8nTooltip } from '@n8n/design-system';
-import type { N8nTooltipProps } from '@n8n/design-system';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import type { N8nTooltipProps } from '@n8n/design-system/components/N8nTooltip/Tooltip.types';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { computed, inject } from 'vue';
 import { AGENT_BUILDER_STANDALONE_KEY } from './agentBuilderInjectionKeys';

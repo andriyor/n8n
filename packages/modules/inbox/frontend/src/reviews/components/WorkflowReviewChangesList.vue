@@ -4,7 +4,8 @@ import type {
 	WorkflowReviewRequestState,
 	WorkflowReviewRequestWorkflowDetail,
 } from '@n8n/api-types';
-import { N8nIcon, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import {
 	AccordionContent,
 	AccordionHeader,

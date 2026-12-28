@@ -1,15 +1,13 @@
 <script setup lang="ts">
 import type { AppResponse, AppVersionResponse } from '@n8n/api-types';
-import {
-	N8nActionDropdown,
-	N8nBadge,
-	N8nButton,
-	N8nIconButton,
-	N8nText,
-	N8nTimeAgo,
-	N8nTooltip,
-	type ActionDropdownItem,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTimeAgo from '@n8n/design-system/components/N8nTimeAgo';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import { useToast } from '@n8n/composables/useToast';
 import { useI18n } from '@n8n/i18n';

@@ -1,6 +1,11 @@
 <script lang="ts" setup>
-import { N8nSpinner, N8nBadge, N8nIcon, N8nSelect2, N8nText, N8nTooltip } from '@n8n/design-system';
-import type { SelectItem, SelectOptionBase, SelectValue, SelectVariants } from '@n8n/design-system';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import type { SelectItem, SelectOptionBase, SelectValue, SelectVariants } from '@n8n/design-system/v2/components/Select/Select.types';
 import type { Role } from '@n8n/permissions';
 import { computed, ref, watch } from 'vue';
 import { useRouter } from 'vue-router';

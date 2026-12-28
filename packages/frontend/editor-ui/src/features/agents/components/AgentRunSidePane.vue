@@ -7,7 +7,8 @@
  * with the radius and the shadow of the floating panels. Its content keeps the inner padding of
  * the test pane.
  */
-import { N8nIconButton, N8nText } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 
 import AgentSessionTimelinePanel from '@/features/agents/components/AgentSessionTimelinePanel.vue';

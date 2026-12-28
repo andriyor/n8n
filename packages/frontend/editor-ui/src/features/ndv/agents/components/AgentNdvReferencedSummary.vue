@@ -9,7 +9,9 @@
  */
 import { computed, inject, ref, watch } from 'vue';
 import type { AgentCapabilitySummary } from '@n8n/api-types';
-import { N8nMarkdown, N8nText, N8nButton } from '@n8n/design-system';
+import N8nMarkdown from '@n8n/design-system/components/N8nMarkdown';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nButton from '@n8n/design-system/components/N8nButton';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import { useScrollEdges } from '@n8n/design-system/composables/useScrollEdges';
 import { useI18n } from '@n8n/i18n';

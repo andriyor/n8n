@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import { ref } from 'vue';
-import { N8nIconButton } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
 import { useClipboard } from '@n8n/composables/useClipboard';
 
 const props = defineProps<{

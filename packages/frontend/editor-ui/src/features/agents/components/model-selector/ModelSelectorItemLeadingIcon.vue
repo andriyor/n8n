@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import { N8nIcon, type AiModelSelectorMenuItem } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import { type AiModelSelectorMenuItem } from '@n8n/design-system/components/N8nAiModelSelectorDropdown/AiModelSelectorDropdown.types';
 import CredentialIcon from '@/features/credentials/components/CredentialIcon.vue';
 import ModelSelectorNodeIcon from './ModelSelectorNodeIcon.vue';
 

@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { N8nIcon, N8nText, type IconName } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 
 import type { AgentJsonConfig } from '../types';
 import AgentPersonalisationIcon from './AgentPersonalisationIcon.vue';

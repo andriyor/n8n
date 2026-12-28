@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import { N8nInputNumber, N8nSwitch, N8nText } from '@n8n/design-system';
+import N8nInputNumber from '@n8n/design-system/components/N8nInputNumber';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 
 const DEFAULT_MINUTES = 60 * 24;

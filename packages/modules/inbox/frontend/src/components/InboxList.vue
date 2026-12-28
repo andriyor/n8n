@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import type { InboxItem, InboxState } from '@n8n/api-types';
-import { N8nButton, N8nCount, N8nTabs, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCount from '@n8n/design-system/components/N8nCount';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
 import { useIntersectionObserver } from '@vueuse/core';

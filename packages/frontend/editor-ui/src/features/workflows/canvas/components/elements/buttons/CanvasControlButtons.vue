@@ -4,7 +4,9 @@ import { useI18n } from '@n8n/i18n';
 import { Controls } from '@xyflow/vue';
 import { computed } from 'vue';
 import { useExperimentalNdvStore } from '../../../experimental/experimentalNdv.store';
-import { N8nButtonList, N8nIconButton, N8nTooltip } from '@n8n/design-system';
+import N8nButtonList from '@n8n/design-system/components/N8nButtonList';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { injectWorkflowDocumentStore } from '@/app/stores/workflowDocument.store';
 
 const props = withDefaults(

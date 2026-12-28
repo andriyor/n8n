@@ -49,7 +49,11 @@ import { type CanvasNodeOrGroup } from '@/features/workflows/canvas/canvas.types
 import { useCanvasOperations } from '@/app/composables/useCanvasOperations';
 import { useSetupPanelStore } from '@/features/setupPanel/setupPanel.store';
 
-import { N8nIcon, N8nInfoTip, N8nInput, N8nSegmentControl, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nText from '@n8n/design-system/components/N8nText';
 defineOptions({ name: 'FocusPanel' });
 
 const props = defineProps<{

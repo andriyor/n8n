@@ -6,7 +6,7 @@ import type { AgentN8nChatThreadSummary } from '@n8n/api-types';
 import type { ChatHistoryItem } from '@/features/ai/shared/components/ChatHistoryDropdown.vue';
 import ChatHistoryDropdown from '@/features/ai/shared/components/ChatHistoryDropdown.vue';
 import ChatHistoryDropdownTrigger from '@/features/ai/shared/components/ChatHistoryDropdownTrigger.vue';
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { getDebounceTime } from '@n8n/composables/useDebounce';
 import { DEBOUNCE_TIME } from '@/app/constants';

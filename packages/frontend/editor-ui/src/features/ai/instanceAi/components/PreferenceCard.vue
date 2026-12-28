@@ -1,13 +1,11 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue';
 import type { InstanceAiToolCallState } from '@n8n/api-types';
-import {
-	N8nAiActivityStepChevron,
-	N8nAnimatedCollapsibleContent,
-	N8nCallout,
-	N8nIcon,
-	N8nText,
-} from '@n8n/design-system';
+import N8nAiActivityStepChevron from '@n8n/design-system/components/N8nAiActivityStepChevron/AiActivityStepChevron.vue';
+import N8nAnimatedCollapsibleContent from '@n8n/design-system/components/N8nAnimatedCollapsibleContent/AnimatedCollapsibleContent.vue';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { TELEMETRY_EVENT } from '@n8n/telemetry';

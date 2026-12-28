@@ -1,4 +1,4 @@
-import type { IconName } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 
 export const DATA_TYPE_ICON_MAP = {
 	['string']: 'text-aa',

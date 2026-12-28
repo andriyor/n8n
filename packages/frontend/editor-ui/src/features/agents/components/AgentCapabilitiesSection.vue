@@ -7,15 +7,13 @@ import { useUIStore } from '@/app/stores/ui.store';
 import { usePostHog } from '@/app/stores/posthog.store';
 import { WORKFLOWS_IN_SKILLS_EXPERIMENT } from '@/app/constants/experiments';
 import type { AgentConfigValidationIssue, AgentJsonTaskConfig } from '@n8n/api-types';
-import {
-	N8nBadge,
-	N8nDropdownMenu,
-	N8nDropdownMenuItem,
-	N8nIcon,
-	N8nTag,
-	N8nTooltip,
-} from '@n8n/design-system';
-import type { IconName } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nDropdownMenuItem from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenuItem.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTag from '@n8n/design-system/components/N8nTag';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { computed, onMounted, ref, watch, type FunctionalComponent } from 'vue';

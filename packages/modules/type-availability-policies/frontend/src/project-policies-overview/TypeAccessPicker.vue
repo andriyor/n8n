@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { N8nCombobox, N8nNodeIcon, type ComboboxItem } from '@n8n/design-system';
+import N8nCombobox from '@n8n/design-system/v2/components/Combobox/Combobox.vue';
+import N8nNodeIcon from '@n8n/design-system/components/N8nNodeIcon';
+import { type ComboboxItem } from '@n8n/design-system/v2/components/Combobox/Combobox.types';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { matchesAllTerms } from '@n8n/utils/search/matches-all-terms';

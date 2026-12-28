@@ -5,7 +5,7 @@ import { Line } from '@n8n/design-system/charts';
 import { useMetricsChart } from '../../composables/useMetricsChart';
 import { useI18n } from '@n8n/i18n';
 
-import { N8nSelect2 } from '@n8n/design-system';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
 
 const emit = defineEmits<{
 	'update:selectedMetric': [value: string];

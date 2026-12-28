@@ -1,10 +1,11 @@
 <script lang="ts" setup>
 import { computed } from 'vue';
 import type { UsersList } from '@n8n/api-types';
-import type { ActionDropdownItem, UserAction } from '@n8n/design-system';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
+import type { UserAction } from '@n8n/design-system/types/user';
 import type { IUser } from '@n8n/rest-api-client/api/users';
 
-import { N8nActionDropdown } from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
 const props = defineProps<{
 	data: UsersList['items'][number];
 	actions: Array<UserAction<IUser>>;

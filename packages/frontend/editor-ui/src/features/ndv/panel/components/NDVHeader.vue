@@ -4,14 +4,12 @@ import { getNodeIconSize, type NodeIconSource } from '@/app/utils/nodeIcon';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 
-import {
-	N8nIcon,
-	N8nIconButton,
-	N8nInlineTextEdit,
-	N8nLink,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInlineTextEdit from '@n8n/design-system/components/N8nInlineTextEdit';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 const props = defineProps<{
 	nodeName: string;
 	nodeTypeName: string;

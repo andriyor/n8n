@@ -1,6 +1,10 @@
 <script setup lang="ts">
 import { AGENT_DESCRIPTION_MAX_LENGTH } from '@n8n/api-types';
-import { N8nCallout, N8nIcon, N8nInput, N8nLink, N8nText } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { AGENT_N8N_CHAT_VIEW } from '@/features/agents/constants';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref } from 'vue';

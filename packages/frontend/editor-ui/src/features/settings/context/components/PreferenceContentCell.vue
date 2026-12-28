@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { ref } from 'vue';
 import { useElementOverflow } from '@n8n/composables/useElementOverflow';
-import { N8nTooltip } from '@n8n/design-system';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 
 /** Two-line clamp. The tooltip renders through a slot, so user text is never parsed as HTML. */
 const props = defineProps<{

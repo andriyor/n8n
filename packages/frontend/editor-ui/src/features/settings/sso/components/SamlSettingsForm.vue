@@ -4,13 +4,11 @@ import { SupportedProtocols, useSSOStore } from '../sso.store';
 import { useI18n } from '@n8n/i18n';
 import { captureMessage } from '@sentry/vue';
 
-import {
-	N8nButton,
-	N8nInput,
-	N8nSegmentControl,
-	N8nSelect2,
-	type SelectOptionBase,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import { type SelectOptionBase } from '@n8n/design-system/v2/components/Select/Select.types';
 import { useClipboard } from '@n8n/composables/useClipboard';
 import { useToast } from '@n8n/composables/useToast';
 import { useMessage } from '@/app/composables/useMessage';

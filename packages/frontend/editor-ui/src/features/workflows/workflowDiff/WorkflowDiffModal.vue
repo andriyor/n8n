@@ -16,7 +16,10 @@ import { useRoute, useRouter } from 'vue-router';
 import { telemetry } from '@/app/plugins/telemetry';
 import { useRootStore } from '@n8n/stores/useRootStore';
 
-import { N8nDialog, N8nDialogBody, N8nIcon, N8nText } from '@n8n/design-system';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 defineOptions({ inheritAttrs: false });
 const props = defineProps<{

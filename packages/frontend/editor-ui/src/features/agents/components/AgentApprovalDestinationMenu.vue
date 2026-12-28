@@ -1,13 +1,10 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, reactive, ref, watch } from 'vue';
-import {
-	N8nButton,
-	N8nDropdownMenu,
-	N8nDropdownMenuItem,
-	N8nIcon,
-	type DropdownMenuItemProps,
-	type DropdownMenuPlacement,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nDropdownMenuItem from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenuItem.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import { type DropdownMenuItemProps, type DropdownMenuPlacement } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { useToast } from '@n8n/composables/useToast';

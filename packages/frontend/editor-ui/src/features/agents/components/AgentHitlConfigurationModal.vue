@@ -1,14 +1,12 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue';
 import { useRouter } from 'vue-router';
-import {
-	N8nButton,
-	N8nIcon,
-	N8nIconButton,
-	N8nSelect2,
-	N8nItemGroup,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nItemGroup from '@n8n/design-system/components/N8nItem/ItemGroup.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { useWorkflowsListStore } from '@/app/stores/workflowsList.store';
 import { useI18n } from '@n8n/i18n';

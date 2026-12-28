@@ -8,7 +8,9 @@ import {
 	useTemplateRef,
 	watch,
 } from 'vue';
-import { N8nDropdownMenu, N8nIconButton, type DropdownMenuItemProps } from '@n8n/design-system';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import WorkflowProductionChecklist from '@/app/components/WorkflowProductionChecklist.vue';
 import HintPopover from '@/app/components/HintPopover.vue';
 import type { WorkflowDataUpdate } from '@n8n/rest-api-client';

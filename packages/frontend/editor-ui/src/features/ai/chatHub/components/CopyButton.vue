@@ -2,7 +2,8 @@
 import { computed, ref } from 'vue';
 import { useClipboard } from '@n8n/composables/useClipboard';
 import { useI18n } from '@n8n/i18n';
-import { N8nIconButton, N8nTooltip } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 
 const { content } = defineProps<{ content: string }>();
 

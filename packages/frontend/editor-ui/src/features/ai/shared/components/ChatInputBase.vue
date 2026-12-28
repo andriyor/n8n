@@ -8,15 +8,12 @@ import {
 	MAX_TOTAL_ATTACHMENT_BASE64_BYTES,
 } from '@n8n/api-types';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nIconButton,
-	N8nChatInput,
-	N8nText,
-	N8nTooltip,
-	N8nVisuallyHidden,
-	type ChatInputTokenQueryEnd,
-	type N8nChatInputTokenOptions,
-} from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nChatInput from '@n8n/design-system/components/N8nChatInput';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nVisuallyHidden from '@n8n/design-system/components/N8nVisuallyHidden/VisuallyHidden.vue';
+import { type ChatInputTokenQueryEnd, type N8nChatInputTokenOptions } from '@n8n/design-system/components/N8nChatInput/chatInputTokens';
 import { useI18n } from '@n8n/i18n';
 import { useSpeechRecognition } from '@vueuse/core';
 import { useFileDrop } from '@/features/ai/shared/composables/useFileDrop';

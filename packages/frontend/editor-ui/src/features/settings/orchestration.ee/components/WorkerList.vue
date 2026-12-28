@@ -11,7 +11,8 @@ import { useRootStore } from '@n8n/stores/useRootStore';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import WorkerCard from './WorkerCard.vue';
 
-import { N8nText, N8nSpinner } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
 import ConnectionTracker from '@/app/components/ConnectionTracker.vue';
 withDefaults(
 	defineProps<{

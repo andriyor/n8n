@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue';
 import { type BaseTextKey, useI18n } from '@n8n/i18n';
-import { N8nHoverCard, N8nIcon, N8nText } from '@n8n/design-system';
+import N8nHoverCard from '@n8n/design-system/components/N8nHoverCard';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 export interface DisplayMemory {
 	id: string;

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { N8nButton } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
 import { useI18n } from '@n8n/i18n';
 
 // Shared italic text-only "Generate" button for AI-drafted MCP server tool fields.

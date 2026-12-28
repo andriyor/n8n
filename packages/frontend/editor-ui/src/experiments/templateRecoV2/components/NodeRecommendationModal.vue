@@ -10,15 +10,13 @@ import TemplateCard from './TemplateCard.vue';
 import YoutubeCard from './YoutubeCard.vue';
 import NodeIcon from '@/app/components/NodeIcon.vue';
 import { useI18n } from '@n8n/i18n';
-import {
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogHeader,
-	N8nLink,
-	N8nSegmentControl,
-	N8nSpinner,
-	N8nText,
-} from '@n8n/design-system';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogHeader from '@n8n/design-system/components/N8nDialog/DialogHeader.vue';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 defineOptions({ inheritAttrs: false });
 

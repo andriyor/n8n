@@ -1,20 +1,18 @@
 <script lang="ts" setup>
-import {
-	N8nAnimatedCollapsibleContent,
-	N8nButton,
-	N8nCount,
-	N8nExternalLink,
-	N8nIcon,
-	N8nLink,
-	N8nSettingsLayout,
-	N8nSettingsPageHeader,
-	N8nSettingsRow,
-	N8nSettingsRowGroup,
-	N8nSettingsSection,
-	N8nTabs,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nAnimatedCollapsibleContent from '@n8n/design-system/components/N8nAnimatedCollapsibleContent/AnimatedCollapsibleContent.vue';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCount from '@n8n/design-system/components/N8nCount';
+import N8nExternalLink from '@n8n/design-system/components/N8nExternalLink';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSettingsSection from '@n8n/design-system/components/N8nSettingsSection/SettingsSection.vue';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import { CollapsibleRoot, CollapsibleTrigger } from 'reka-ui';
 import { VIEWS } from '@n8n/frontend-constants/views';

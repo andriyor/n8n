@@ -1,14 +1,12 @@
 <script lang="ts" setup>
 import { computed, useCssModule } from 'vue';
 import { useI18n } from '@n8n/i18n';
-import {
-	N8nActionDropdown,
-	N8nIconButton,
-	N8nText,
-	N8nTooltip,
-	N8nUserInfo,
-	type ActionDropdownItem,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nUserInfo from '@n8n/design-system/components/N8nUserInfo';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import { N8nDataTableServer } from '@n8n/design-system/legacy';
 import type { TableHeader, TableOptions } from '@n8n/design-system/legacy';
 

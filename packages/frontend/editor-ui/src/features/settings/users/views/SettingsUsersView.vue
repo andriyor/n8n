@@ -8,7 +8,7 @@ import {
 	type User,
 	USERS_LIST_SORT_OPTIONS,
 } from '@n8n/api-types';
-import type { UserAction } from '@n8n/design-system';
+import type { UserAction } from '@n8n/design-system/types/user';
 import type { TableOptions } from '@n8n/design-system/legacy';
 import { getDebounceTime } from '@n8n/composables/useDebounce';
 import { DEBOUNCE_TIME, EnterpriseEditionFeature, MODAL_CONFIRM } from '@/app/constants';
@@ -32,19 +32,17 @@ import SettingsUsersTable from '../components/SettingsUsersTable.vue';
 import ServiceAccountsTab from '@/features/settings/users/components/ServiceAccountsTab.vue';
 import { I18nT } from 'vue-i18n';
 import { useUserRoleProvisioningStore } from '@/features/settings/sso/provisioning/composables/userRoleProvisioning.store';
-import {
-	N8nAlert,
-	N8nEmptyState,
-	N8nButton,
-	N8nIcon,
-	N8nInput,
-	N8nLink,
-	N8nNotice,
-	N8nPreviewBadge,
-	N8nTabs,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nAlert from '@n8n/design-system/components/N8nAlert/Alert.vue';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
+import N8nPreviewBadge from '@n8n/design-system/components/PreviewBadge/PreviewBadge.vue';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useMessage } from '@/app/composables/useMessage';
 
 const clipboard = useClipboard();

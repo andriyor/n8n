@@ -2,9 +2,12 @@
 import { computed } from 'vue';
 import type { KnowledgeCollectionDto } from '@n8n/api-types';
 import { useI18n } from '@n8n/i18n';
-import { N8nActionDropdown, N8nBadge, N8nText, type ActionDropdownItem } from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import { N8nDataTableServer } from '@n8n/design-system/legacy';
-import type { IconOrEmoji } from '@n8n/design-system';
+import type { IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 import type { TableHeader } from '@n8n/design-system/legacy';
 
 import TimeAgo from '@/app/components/TimeAgo.vue';

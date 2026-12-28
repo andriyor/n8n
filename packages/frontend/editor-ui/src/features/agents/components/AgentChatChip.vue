@@ -1,6 +1,11 @@
 <script setup lang="ts">
 import type { AgentConfigValidationIssue } from '@n8n/api-types';
-import { N8nBadge, N8nButton, N8nIcon, N8nPopover, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n } from '@n8n/i18n';
 import { vOnClickOutside } from '@vueuse/components';
 import { computed, onBeforeUnmount, ref, useId } from 'vue';

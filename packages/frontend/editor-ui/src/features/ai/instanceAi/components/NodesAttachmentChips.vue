@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import { computed, inject, nextTick, ref } from 'vue';
-import { N8nIcon } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { useI18n } from '@n8n/i18n';
 import type { INodeTypeDescription } from 'n8n-workflow';
 import type { InstanceAiNodesAttachment } from '@n8n/api-types';

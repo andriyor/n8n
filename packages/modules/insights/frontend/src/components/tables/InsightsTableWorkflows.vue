@@ -2,7 +2,8 @@
 import type { InsightsByWorkflow } from '@n8n/api-types';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import type { TableHeader } from '@n8n/design-system/legacy';
-import { N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { N8nDataTableServer } from '@n8n/design-system/legacy';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { useI18n } from '@n8n/i18n';

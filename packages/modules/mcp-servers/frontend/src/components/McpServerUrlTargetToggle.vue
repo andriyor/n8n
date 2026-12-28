@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { McpServerResponse, McpServerUrlTarget } from '@n8n/api-types';
-import { N8nSegmentControl, N8nText } from '@n8n/design-system';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 

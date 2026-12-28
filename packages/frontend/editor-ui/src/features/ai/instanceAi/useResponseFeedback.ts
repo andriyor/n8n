@@ -2,7 +2,7 @@ import { ref, computed, type Ref } from 'vue';
 import { isSafeObjectKey } from '@n8n/api-types';
 import { redactTelemetryText } from '@n8n/telemetry';
 import type { InstanceAiMessage, InstanceAiAgentNode } from '@n8n/api-types';
-import type { RatingFeedback } from '@n8n/design-system';
+import type { RatingFeedback } from '@n8n/design-system/types/assistant';
 import type { ITelemetryTrackProperties } from 'n8n-workflow';
 
 // ---------------------------------------------------------------------------

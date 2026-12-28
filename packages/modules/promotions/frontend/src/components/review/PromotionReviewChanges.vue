@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import type { PromotionReviewChanges } from '@n8n/api-types';
-import { N8nCallout, N8nEmptyState, N8nResizeWrapper, useResizablePanel } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nResizeWrapper from '@n8n/design-system/components/N8nResizeWrapper';
+import { useResizablePanel } from '@n8n/design-system/composables/useResizablePanel';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import type { PromotionChangesState, SlotPromotionChangesProps } from '@n8n/frontend-module-sdk';
 import { useI18n } from '@n8n/i18n';

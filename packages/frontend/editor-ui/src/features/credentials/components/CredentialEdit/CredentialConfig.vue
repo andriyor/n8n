@@ -43,14 +43,12 @@ import type { InstanceAiCredentialHelpHandler } from '@/app/composables/useInsta
 import { CREDENTIAL_EDIT_MODAL_KEY } from '../../credentials.constants';
 import FreeAiCreditsCallout from '@/app/components/FreeAiCreditsCallout.vue';
 
-import {
-	N8nButton,
-	N8nCallout,
-	N8nInfoTip,
-	N8nInlineAskAssistantButton,
-	N8nLink,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nInlineAskAssistantButton from '@n8n/design-system/components/InlineAskAssistantButton';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 import CredentialTypeSelector from './CredentialTypeSelector.vue';
 import { useQuickConnect } from '../../quickConnect/composables/useQuickConnect';
 import QuickConnectButton from '../../quickConnect/components/QuickConnectButton.vue';

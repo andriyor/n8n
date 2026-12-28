@@ -1,7 +1,8 @@
 <!-- Experiment cleanup (142_aia_inspiration_from_taxonomy_v3) -->
 <script lang="ts" setup>
 import { computed, ref, watch } from 'vue';
-import { N8nIcon, type IconName } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 
 import type { TaxonomyDisplaySuggestion } from '../metadata';

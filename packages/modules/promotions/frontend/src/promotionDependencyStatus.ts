@@ -1,5 +1,5 @@
 import type { PromotionMissingDependencyGroup } from '@n8n/api-types';
-import type { IconName } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 
 /**
  * The status of a dependency that a Promote leaves out. The Issues tab and the dialogs show the

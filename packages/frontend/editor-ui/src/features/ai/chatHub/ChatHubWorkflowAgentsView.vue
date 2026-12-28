@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useChatStore } from '@/features/ai/chatHub/chat.store';
 import { VIEWS } from '@n8n/frontend-constants/views';
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { computed, ref, watch } from 'vue';
 import ChatHubAgentCard from '@/features/ai/chatHub/components/ChatHubAgentCard.vue';
 import ChatHubAgentSearchSort from '@/features/ai/chatHub/components/ChatHubAgentSearchSort.vue';

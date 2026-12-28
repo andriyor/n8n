@@ -1,4 +1,4 @@
-import { N8nDialog } from '@n8n/design-system';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
 import { createComponentRenderer } from '@n8n/frontend-test-utils';
 import { TELEMETRY_EVENT } from '@n8n/telemetry';
 import { screen, waitFor, within } from '@testing-library/vue';

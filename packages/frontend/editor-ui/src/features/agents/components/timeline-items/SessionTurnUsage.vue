@@ -1,5 +1,6 @@
 <script lang="ts" setup>
-import { N8nHoverCard, N8nIcon } from '@n8n/design-system';
+import N8nHoverCard from '@n8n/design-system/components/N8nHoverCard';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { useI18n } from '@n8n/i18n';
 import { computed, inject, ref } from 'vue';
 

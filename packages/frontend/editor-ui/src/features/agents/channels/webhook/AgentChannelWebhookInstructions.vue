@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import type { AgentWebhookAuthentication } from '@n8n/api-types';
-import { N8nCodeBlock, N8nCollapsiblePanel, N8nLink, N8nText } from '@n8n/design-system';
+import N8nCodeBlock from '@n8n/design-system/components/N8nCodeBlock/CodeBlock.vue';
+import N8nCollapsiblePanel from '@n8n/design-system/components/N8nCollapsiblePanel';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref } from 'vue';
 

@@ -1,14 +1,12 @@
 <script setup lang="ts">
 import { computed, provide, ref } from 'vue';
-import {
-	N8nButton,
-	N8nCallout,
-	N8nIcon,
-	N8nIconButton,
-	N8nMarkdownEditor,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nMarkdownEditor from '@n8n/design-system/components/N8nMarkdownEditor/MarkdownEditor.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { SUB_AGENT_USE_WHEN_MAX_LENGTH, type AgentPersonalisation } from '@n8n/api-types';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 

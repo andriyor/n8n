@@ -12,7 +12,11 @@ import { useUIStore } from '@/app/stores/ui.store';
 import { AGENT_BUILDER_VIEW } from '@/features/agents/constants';
 import type { EventBus } from '@n8n/utils/event-bus';
 
-import { N8nAlertDialog, N8nIcon, N8nLink, N8nScrollArea, N8nText } from '@n8n/design-system';
+import N8nAlertDialog from '@n8n/design-system/components/N8nAlertDialog/AlertDialog.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nScrollArea from '@n8n/design-system/components/N8nScrollArea';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 export type WorkflowHistoryVersionUnpublishModalEventBusEvents = {
 	unpublish: undefined;

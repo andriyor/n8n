@@ -15,14 +15,12 @@ import { useDocumentTitle } from '@n8n/composables/useDocumentTitle';
 import { useI18n } from '@n8n/i18n';
 
 import { ElCol, ElRow } from 'element-plus';
-import {
-	N8nEmptyState,
-	N8nButton,
-	N8nText,
-	N8nInfoTip,
-	N8nNotice,
-	N8nSwitch,
-} from '@n8n/design-system';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
 const environment = process.env.NODE_ENV;
 
 const settingsStore = useSettingsStore();

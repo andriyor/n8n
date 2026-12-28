@@ -17,7 +17,8 @@ import { usePinnedData } from '@/app/composables/usePinnedData';
 import { inject, computed, ref } from 'vue';
 import { useRoute } from 'vue-router';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
-import { N8nDropdownMenu, N8nIconButton } from '@n8n/design-system';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
 type JsonPathData = {
 	path: string;
 	startPath: string;

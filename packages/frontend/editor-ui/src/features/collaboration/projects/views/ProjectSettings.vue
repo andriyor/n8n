@@ -30,9 +30,10 @@ import { useSettingsStore } from '@n8n/stores/settings.store';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useDocumentTitle } from '@/app/composables/useDocumentTitle';
 import ProjectHeader from '../components/ProjectHeader.vue';
-import { isIconOrEmoji, type IconOrEmoji } from '@n8n/design-system';
+import { isIconOrEmoji, type IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 import type { TableOptions } from '@n8n/design-system/legacy';
-import type { SelectOptionBase, SelectValue, UserAction } from '@n8n/design-system';
+import type { SelectOptionBase, SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
+import type { UserAction } from '@n8n/design-system/types/user';
 import { isProjectRole } from '@/app/utils/typeGuards';
 import ProjectExternalSecrets from '../components/ProjectExternalSecrets.vue';
 import ProjectSettingsCustomTelemetryTags from '../components/ProjectSettingsCustomTelemetryTags.vue';
@@ -42,21 +43,19 @@ import { isSelfHealingEnabled } from '@/features/collaboration/projects/projects
 import { hasPermission } from '@/app/utils/rbac/permissions';
 import { useWorkflowReviewsFeature } from '@/features/workflow-reviews/composables/useWorkflowReviewsFeature';
 
-import {
-	N8nAlert,
-	N8nButton,
-	N8nFormInput,
-	N8nIcon,
-	N8nIconPicker,
-	N8nInput,
-	N8nPreviewBadge,
-	N8nSelect2,
-	N8nSettingsRow,
-	N8nSettingsRowGroup,
-	N8nText,
-	N8nTooltip,
-	N8nUserSelect,
-} from '@n8n/design-system';
+import N8nAlert from '@n8n/design-system/components/N8nAlert/Alert.vue';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nFormInput from '@n8n/design-system/components/N8nFormInput';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconPicker from '@n8n/design-system/components/N8nIconPicker';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nPreviewBadge from '@n8n/design-system/components/PreviewBadge/PreviewBadge.vue';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nUserSelect from '@n8n/design-system/components/N8nUserSelect';
 type FormDataDiff = {
 	name?: string;
 	description?: string;

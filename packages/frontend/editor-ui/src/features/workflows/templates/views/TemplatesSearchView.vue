@@ -19,7 +19,10 @@ import { useI18n } from '@n8n/i18n';
 import { useRoute, onBeforeRouteLeave, useRouter } from 'vue-router';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 
-import { N8nButton, N8nIcon, N8nInput, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 interface ISearchEvent {
 	search_string: string;
 	workflow_results_count: number;

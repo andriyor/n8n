@@ -1,19 +1,17 @@
 <script setup lang="ts">
 import type { PromotionDirection } from '@n8n/api-types';
 import { useDocumentTitle } from '@n8n/composables/useDocumentTitle';
-import {
-	N8nButton,
-	N8nCallout,
-	N8nCount,
-	N8nEmptyState,
-	N8nIcon,
-	N8nLink,
-	N8nResizeWrapper,
-	N8nTabs,
-	N8nText,
-	N8nTooltip,
-	useResizablePanel,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nCount from '@n8n/design-system/components/N8nCount';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nResizeWrapper from '@n8n/design-system/components/N8nResizeWrapper';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { useResizablePanel } from '@n8n/design-system/composables/useResizablePanel';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { capabilities, capabilityRegistry } from '@n8n/frontend-module-sdk';

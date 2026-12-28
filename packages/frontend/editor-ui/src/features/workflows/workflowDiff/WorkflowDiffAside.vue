@@ -4,7 +4,9 @@ import type { INodeUi } from '@/Interface';
 import { useNodeTypesStore } from '@/app/stores/nodeTypes.store';
 import { computed, ref } from 'vue';
 
-import { N8nText, N8nIconButton, N8nResizeWrapper } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nResizeWrapper from '@n8n/design-system/components/N8nResizeWrapper';
 const props = defineProps<{
 	node: INodeUi;
 }>();

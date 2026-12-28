@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { N8nMarkdown } from '@n8n/design-system';
+import N8nMarkdown from '@n8n/design-system/components/N8nMarkdown';
 
 defineProps<{
 	text: string;

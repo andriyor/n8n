@@ -6,7 +6,8 @@ import { useRouter } from 'vue-router';
 import { useInstalledCommunityPackage } from '../../composables/useInstalledCommunityPackage';
 import { i18n } from '@n8n/i18n';
 
-import { N8nLink, N8nText } from '@n8n/design-system';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 export interface Props {
 	packageName: string;
 	nodeTypeName: string | undefined;

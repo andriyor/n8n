@@ -5,7 +5,7 @@ import type { Project } from '@/features/collaboration/projects/projects.types';
 import { computed } from 'vue';
 import { useRouter } from 'vue-router';
 
-import { N8nEmptyState } from '@n8n/design-system';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
 type Props = {
 	personalProject: Project;
 	resourceType?: 'workflows' | 'credentials';

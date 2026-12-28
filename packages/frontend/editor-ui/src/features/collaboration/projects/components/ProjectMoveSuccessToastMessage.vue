@@ -5,7 +5,7 @@ import type { ProjectSharingData } from '../projects.types';
 import { ProjectTypes } from '../projects.types';
 import { useI18n } from '@n8n/i18n';
 
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 const props = defineProps<{
 	routeName: string;
 	resourceType: ResourceType;

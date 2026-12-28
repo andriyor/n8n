@@ -2,7 +2,9 @@
 import { computed } from 'vue';
 import { useI18n } from '@n8n/i18n';
 import { useClipboard } from '@n8n/composables/useClipboard';
-import { N8nButton, N8nMarkdown, N8nTooltip } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nMarkdown from '@n8n/design-system/components/N8nMarkdown';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { MCP_TOOLTIP_DELAY } from '../mcp.constants';
 
 const props = defineProps<{

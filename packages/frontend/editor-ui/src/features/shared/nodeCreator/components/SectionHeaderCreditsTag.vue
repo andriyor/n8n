@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, onMounted } from 'vue';
-import { N8nBadge } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
 import { useI18n } from '@n8n/i18n';
 import { useAiGatewayStore } from '@/app/stores/aiGateway.store';
 import { getAiGatewayBalancePill } from '@/app/utils/formatters/aiGatewayBalanceFormatter';

@@ -1,7 +1,11 @@
 <script setup lang="ts">
 import { useI18n } from '@n8n/i18n';
 
-import { N8nIcon, N8nText, N8nTooltip, type IconName, type SelectSize } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
+import { type SelectSize } from '@n8n/design-system/types/select';
 import { N8nOption, N8nSelect } from '@n8n/design-system/legacy';
 import { nextTick, ref, computed } from 'vue';
 import type { PermissionsRecord } from '@n8n/permissions';

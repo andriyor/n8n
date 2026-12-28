@@ -1,23 +1,20 @@
 <script setup lang="ts">
 import type { McpServerListItem, McpServerResponse } from '@n8n/api-types';
 import { useLatestFetch } from '@n8n/composables/useLatestFetch';
-import {
-	isIconOrEmoji,
-	N8nActionDropdown,
-	N8nBreadcrumbs,
-	N8nButton,
-	N8nDropdownMenu,
-	N8nDropdownMenuItem,
-	N8nHoverCard,
-	N8nIcon,
-	N8nScrollArea,
-	N8nText,
-	useDropdownSearch,
-	type ActionDropdownItem,
-	type DropdownMenuItemProps,
-	type IconOrEmoji,
-	type PathItem,
-} from '@n8n/design-system';
+import { isIconOrEmoji, type IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nBreadcrumbs from '@n8n/design-system/components/N8nBreadcrumbs';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nDropdownMenuItem from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenuItem.vue';
+import N8nHoverCard from '@n8n/design-system/components/N8nHoverCard';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nScrollArea from '@n8n/design-system/components/N8nScrollArea';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { useDropdownSearch } from '@n8n/design-system/components/N8nDropdownMenu/composables/useDropdownSearch';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import { type PathItem } from '@n8n/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { capabilities, capabilityRegistry } from '@n8n/frontend-module-sdk';
 import { useI18n } from '@n8n/i18n';

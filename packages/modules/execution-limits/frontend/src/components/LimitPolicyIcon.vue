@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { N8nIcon, type IconName } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 
 // Follows `ProjectPolicyIcon` in the type availability policies module: a module cannot import
 // another module. The row draws the border of the tile and clips the fill to it.

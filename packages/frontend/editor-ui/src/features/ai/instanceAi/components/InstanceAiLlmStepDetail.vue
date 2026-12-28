@@ -12,7 +12,7 @@ import {
 	parseUsageSummary,
 	stepInstructions,
 } from '@n8n/api-types';
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref } from 'vue';
 import { mapWorkflowSnapshotsByToolCallId } from '../utils/workflow-code-match';

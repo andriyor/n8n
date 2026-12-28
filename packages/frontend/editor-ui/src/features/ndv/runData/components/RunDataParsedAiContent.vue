@@ -10,7 +10,7 @@ import hljs from 'highlight.js/lib/core';
 import { computed } from 'vue';
 import { createSearchHighlightPlugin } from '@/features/ndv/runData/components/ai/utils';
 
-import { N8nIconButton } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
 import TextWithHighlights from './TextWithHighlights.vue';
 
 const {

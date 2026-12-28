@@ -1,18 +1,15 @@
 <script setup lang="ts">
 import type { AppResponse, AppVersionResponse } from '@n8n/api-types';
 import { useLatestFetch } from '@n8n/composables/useLatestFetch';
-import {
-	isIconOrEmoji,
-	N8nBreadcrumbs,
-	N8nButton,
-	N8nDropdownMenu,
-	N8nIcon,
-	N8nSegmentControl,
-	N8nTooltip,
-	type DropdownMenuItemProps,
-	type IconOrEmoji,
-	type PathItem,
-} from '@n8n/design-system';
+import { isIconOrEmoji, type IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
+import N8nBreadcrumbs from '@n8n/design-system/components/N8nBreadcrumbs';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import { type PathItem } from '@n8n/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
 import { useI18n } from '@n8n/i18n';
 import { getProject, type Project } from '@n8n/rest-api-client/api/projects';
 import { useRootStore } from '@n8n/stores/useRootStore';

@@ -1,11 +1,9 @@
 <script setup lang="ts">
-import {
-	N8nIcon,
-	N8nSettingsRow,
-	N8nText,
-	N8nTooltip,
-	type SettingsRowLayout,
-} from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import { type SettingsRowLayout } from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 
 defineOptions({ inheritAttrs: false });
 

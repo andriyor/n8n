@@ -1,15 +1,14 @@
 <script setup lang="ts" generic="T extends KnowledgeFileListItem">
 import { computed, ref, shallowRef, useId, useTemplateRef, watch } from 'vue';
-import {
-	N8nActionDropdown,
-	N8nButton,
-	N8nIcon,
-	N8nTableBase,
-	N8nEmptyState,
-	N8nBadge,
-	N8nTooltip,
-} from '@n8n/design-system';
-import type { ActionDropdownItem, IconName } from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTableBase from '@n8n/design-system/components/TableBase';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { ElSkeletonItem } from 'element-plus';
 import { ALLOWED_AGENT_FILE_EXTENSIONS, type KnowledgeFileContentDto } from '@n8n/api-types';

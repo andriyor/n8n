@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { ref, computed, watch } from 'vue';
 import type { AgentVersionListItemDto } from '@n8n/api-types';
-import type { UserAction } from '@n8n/design-system';
-import { N8nText, N8nButton } from '@n8n/design-system';
+import type { UserAction } from '@n8n/design-system/types/user';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nButton from '@n8n/design-system/components/N8nButton';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import type { IUser } from 'n8n-workflow';
 import { useI18n } from '@n8n/i18n';

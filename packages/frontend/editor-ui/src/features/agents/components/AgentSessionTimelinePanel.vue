@@ -49,7 +49,9 @@ import type {
 import { parseApprovalInput } from '@/features/ai/shared/agentsChat/messageMappers';
 import type { ApprovalCardResume, ApprovalInput } from '@/features/ai/shared/agentsChat/types';
 import { useI18n } from '@n8n/i18n';
-import { N8nIcon, N8nInput, type BadgeVariant } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import { type BadgeVariant } from '@n8n/design-system/components/N8nBadge/Badge.type';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import {
 	computed,

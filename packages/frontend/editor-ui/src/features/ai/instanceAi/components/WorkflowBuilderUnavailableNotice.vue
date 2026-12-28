@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import { computed } from 'vue';
-import { N8nCallout } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { useInstanceAiSettingsStore } from '../instanceAiSettings.store';
 

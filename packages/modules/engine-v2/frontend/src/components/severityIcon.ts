@@ -1,4 +1,5 @@
-import type { IconColor, IconName } from '@n8n/design-system';
+import type { IconColor } from '@n8n/design-system/types/icon';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 
 import type { EngineCompatibilityReason } from '../engineV2Check';
 

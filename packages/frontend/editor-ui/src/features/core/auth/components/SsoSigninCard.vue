@@ -2,16 +2,14 @@
 import { computed, nextTick, onMounted, ref, watch } from 'vue';
 import { CollapsibleRoot, CollapsibleTrigger } from 'reka-ui';
 
-import {
-	createFormEventBus,
-	N8nAnimatedCollapsibleContent,
-	N8nButton,
-	N8nCallout,
-	N8nFormInputs,
-	N8nIcon,
-	N8nLink,
-	N8nText,
-} from '@n8n/design-system';
+import { createFormEventBus } from '@n8n/design-system/utils/form-event-bus';
+import N8nAnimatedCollapsibleContent from '@n8n/design-system/components/N8nAnimatedCollapsibleContent/AnimatedCollapsibleContent.vue';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nFormInputs from '@n8n/design-system/components/N8nFormInputs';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 
 import type { IFormBoxConfig } from '@/Interface';

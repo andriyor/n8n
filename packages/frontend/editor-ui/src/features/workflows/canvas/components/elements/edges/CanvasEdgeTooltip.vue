@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import { useCssModule } from 'vue';
-import { N8nTooltip } from '@n8n/design-system';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 
 defineProps<{
 	content: string;

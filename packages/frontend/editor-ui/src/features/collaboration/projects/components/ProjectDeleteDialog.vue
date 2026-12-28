@@ -7,17 +7,15 @@ import type { ProjectSearchFn } from '../projects.utils';
 import { useI18n } from '@n8n/i18n';
 import type { ResourceCounts } from '../projects.store';
 
-import {
-	N8nButton,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nInput,
-	N8nInputLabel,
-	N8nRadioGroup,
-	N8nRadioGroupItem,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nRadioGroup from '@n8n/design-system/components/N8nRadioGroup/RadioGroup.vue';
+import N8nRadioGroupItem from '@n8n/design-system/components/N8nRadioGroup/RadioGroupItem.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 defineOptions({ inheritAttrs: false });
 type Props = {

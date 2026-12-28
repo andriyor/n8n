@@ -1,6 +1,10 @@
 <script lang="ts" setup>
 import { ref, computed, watch, nextTick } from 'vue';
-import { N8nChatInput, N8nIconButton, N8nIcon, N8nPopover, N8nTooltip } from '@n8n/design-system';
+import N8nChatInput from '@n8n/design-system/components/N8nChatInput';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n } from '@n8n/i18n';
 import { useNodeMention } from '../../composables/useNodeMention';
 import { useFocusedNodesStore } from '../../focusedNodes.store';

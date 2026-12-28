@@ -1,7 +1,11 @@
 <script lang="ts" setup>
 import { computed, toRef } from 'vue';
 import SecretsProviderImage from './SecretsProviderImage.ee.vue';
-import { N8nActionDropdown, N8nBadge, N8nCard, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import type { SecretProviderConnection, SecretProviderTypeResponse } from '@n8n/api-types';
 import { DateTime } from 'luxon';
 import { isDateObject } from '@/app/utils/typeGuards';
@@ -11,7 +15,7 @@ import { useProjectsStore } from '@/features/collaboration/projects/projects.sto
 import ProjectIcon from '@/features/collaboration/projects/components/ProjectIcon.vue';
 import { splitName } from '@/features/collaboration/projects/projects.utils';
 import type { ProjectListItem } from '@/features/collaboration/projects/projects.types';
-import { isIconOrEmoji, type IconOrEmoji } from '@n8n/design-system';
+import { isIconOrEmoji, type IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 
 const i18n = useI18n();

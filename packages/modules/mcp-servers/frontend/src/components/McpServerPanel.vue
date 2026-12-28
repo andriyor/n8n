@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { N8nItemGroup, N8nText, N8nVisuallyHidden } from '@n8n/design-system';
+import N8nItemGroup from '@n8n/design-system/components/N8nItem/ItemGroup.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nVisuallyHidden from '@n8n/design-system/components/N8nVisuallyHidden/VisuallyHidden.vue';
 import { useId } from 'vue';
 
 // A surface panel of the server Build tab, matching AgentPanel in the agent builder.

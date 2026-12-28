@@ -32,7 +32,9 @@ import {
 	shouldShowCommunityNodeDetails,
 } from '../../nodeCreator.utils';
 
-import { N8nIcon, N8nTooltip, type NodeCreatorTag } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type NodeCreatorTag } from '@n8n/design-system/types/node-creator-node';
 import { N8nNodeCreatorNode } from '@n8n/design-system/legacy';
 import { RestrictedNodePopover } from '@n8n/frontend-module-type-availability-policies';
 export interface Props {

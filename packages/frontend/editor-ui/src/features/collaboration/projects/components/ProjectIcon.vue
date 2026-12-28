@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import { type IconOrEmoji } from '@n8n/design-system';
+import { type IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 
-import { N8nIcon, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 type Props = {
 	icon: IconOrEmoji;
 	size?: 'mini' | 'small' | 'medium' | 'large';

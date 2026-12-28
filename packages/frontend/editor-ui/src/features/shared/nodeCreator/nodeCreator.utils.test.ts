@@ -47,7 +47,7 @@ import { createTestingPinia } from '@pinia/testing';
 import { mock } from 'vitest-mock-extended';
 import type { ViewStack } from './composables/useViewStacks';
 import { NodeConnectionTypes, SEND_AND_WAIT_OPERATION } from 'n8n-workflow';
-import type { NodeCreatorTag } from '@n8n/design-system';
+import type { NodeCreatorTag } from '@n8n/design-system/types/node-creator-node';
 import {
 	AGENT_NODE_TYPE,
 	AGENT_TOOL_NODE_TYPE,

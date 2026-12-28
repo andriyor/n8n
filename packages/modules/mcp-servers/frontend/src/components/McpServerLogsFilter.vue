@@ -4,14 +4,12 @@ import {
 	type McpServerPerson,
 	type McpServerToolCallStatus,
 } from '@n8n/api-types';
-import {
-	N8nBadge,
-	N8nButton,
-	N8nInputLabel,
-	N8nPopover,
-	N8nSelect2,
-	N8nText,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { computed, useId } from 'vue';
 

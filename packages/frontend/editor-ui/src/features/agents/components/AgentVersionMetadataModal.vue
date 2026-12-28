@@ -5,7 +5,9 @@ import {
 	WORKFLOW_VERSION_DESCRIPTION_MAX_LENGTH,
 	type UpdateAgentVersionDto,
 } from '@n8n/api-types';
-import { N8nButton, N8nIcon, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { useRouter } from 'vue-router';
 import { generateVersionLabelFromId } from '@n8n/composables/useWorkflowVersionLabel';

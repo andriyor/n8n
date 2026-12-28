@@ -8,14 +8,12 @@
  * setup stepper is gone by then — it closes on connect — so without this the
  * only step left in the flow had nowhere to happen.
  */
-import {
-	N8nActionDropdown,
-	N8nButton,
-	N8nIcon,
-	N8nLink,
-	N8nSpinner,
-	N8nText,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
 import type { AgentTeamsIntegrationSettings, TeamsAgentSetupState } from '@n8n/api-types';
 import { useToast } from '@n8n/composables/useToast';
 import { useI18n } from '@n8n/i18n';

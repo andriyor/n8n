@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue';
-import { N8nButton } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
 import type { ChatHubMessageButton } from '@n8n/api-types';
 
 const { buttons, isDisabled } = defineProps<{

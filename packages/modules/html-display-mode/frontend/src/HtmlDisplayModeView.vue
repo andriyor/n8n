@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { N8nHtmlPreview } from '@n8n/design-system';
+import N8nHtmlPreview from '@n8n/design-system/components/N8nHtmlPreview';
 import type { RunDataDisplayModeProps } from '@n8n/frontend-module-sdk';
 
 const props = defineProps<RunDataDisplayModeProps>();

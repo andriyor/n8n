@@ -8,7 +8,11 @@ import {
 	type SubAgentTaskDifficulty,
 } from '@n8n/api-types';
 import type { BaseTextKey } from '@n8n/i18n';
-import { N8nIconButton, N8nInputNumber, N8nItem, N8nSwitch, N8nTooltip } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInputNumber from '@n8n/design-system/components/N8nInputNumber';
+import N8nItem from '@n8n/design-system/components/N8nItem/Item.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n } from '@n8n/i18n';
 import { useToast } from '@n8n/composables/useToast';
 import { useUsersStore } from '@n8n/stores/users.store';

@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { N8nAiActivityStep } from '@n8n/design-system';
+import N8nAiActivityStep from '@n8n/design-system/components/N8nAiActivityStep/AiActivityStep.vue';
 import { ref, computed, watch, onUnmounted } from 'vue';
 import type { InstanceAiMessage } from '@n8n/api-types';
 import { useThread } from '@/features/ai/instanceAi/instanceAi.store';

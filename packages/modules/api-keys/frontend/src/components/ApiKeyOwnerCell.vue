@@ -2,7 +2,8 @@
 import { computed } from 'vue';
 import { useI18n } from '@n8n/i18n';
 import type { ApiKeyOwner } from '@n8n/api-types';
-import { N8nAvatar, N8nText } from '@n8n/design-system';
+import N8nAvatar from '@n8n/design-system/components/N8nAvatar';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 import { getApiKeyOwnerDisplayName } from '../apiKeys.utils';
 

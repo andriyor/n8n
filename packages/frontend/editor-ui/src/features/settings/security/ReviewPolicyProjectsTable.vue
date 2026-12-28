@@ -1,8 +1,11 @@
 <script lang="ts" setup>
 import { computed } from 'vue';
-import { N8nSelect2, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { N8nDataTableServer } from '@n8n/design-system/legacy';
-import type { IconOrEmoji, SelectOptionBase, SelectValue } from '@n8n/design-system';
+import type { IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
+import type { SelectOptionBase, SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
 import type { TableHeader, TableOptions } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
 

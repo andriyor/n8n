@@ -9,7 +9,9 @@ import {
 	type QualityCheckCadence,
 	type QualityCheckSchedule,
 } from '@n8n/api-types';
-import { N8nInputNumber, N8nSelect2, N8nText } from '@n8n/design-system';
+import N8nInputNumber from '@n8n/design-system/components/N8nInputNumber';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import type { SelectItem } from '@n8n/design-system/v2/components/Select/Select.types';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref, watch } from 'vue';

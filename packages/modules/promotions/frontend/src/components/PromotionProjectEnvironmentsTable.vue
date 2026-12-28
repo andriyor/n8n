@@ -1,12 +1,10 @@
 <script setup lang="ts">
-import {
-	N8nActionDropdown,
-	N8nIcon,
-	N8nIconButton,
-	N8nInfoTip,
-	N8nText,
-	type ActionDropdownItem,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import { N8nDataTableServer, type TableHeader } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
 import { computed, type ComponentPublicInstance } from 'vue';

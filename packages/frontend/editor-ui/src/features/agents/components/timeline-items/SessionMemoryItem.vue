@@ -1,6 +1,7 @@
 <script lang="ts" setup>
 import type { AgentThreadMemoryDto } from '@n8n/api-types';
-import { N8nAiActivityStepButton, N8nText } from '@n8n/design-system';
+import N8nAiActivityStepButton from '@n8n/design-system/components/N8nAiActivityStepButton/AiActivityStepButton.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 import type { TimelineItem } from '../../session-timeline.types';

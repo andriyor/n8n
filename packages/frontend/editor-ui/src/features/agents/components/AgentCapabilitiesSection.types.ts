@@ -1,7 +1,7 @@
 import type { SimplifiedNodeType } from '@/Interface';
 import type { NodeTypeAvailabilityScope } from '@n8n/api-types';
-import type { DropdownMenuItemProps } from '@n8n/design-system';
-import type { IconName } from '@n8n/design-system';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import type { AgentJsonToolRef } from '../types';
 
 export type ToolRowNodeType = SimplifiedNodeType | null;

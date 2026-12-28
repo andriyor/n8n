@@ -9,7 +9,7 @@ import { PiniaVuePlugin, setActivePinia } from 'pinia';
 import { computed, nextTick } from 'vue';
 import { flushPromises, mount, type VueWrapper } from '@vue/test-utils';
 import { i18nInstance } from '@n8n/i18n';
-import { N8nPlugin } from '@n8n/design-system';
+import { N8nPlugin } from '@n8n/design-system/plugin';
 import { GlobalDirectivesPlugin } from '@/app/plugins/directives';
 import {
 	NodeVersionNewParameterKey,

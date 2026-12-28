@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { N8nButton, N8nCallout } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref } from 'vue';
 

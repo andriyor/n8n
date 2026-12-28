@@ -3,7 +3,8 @@ import {
 	WORKFLOW_VERSION_NAME_MAX_LENGTH,
 	WORKFLOW_VERSION_DESCRIPTION_MAX_LENGTH,
 } from '@n8n/api-types';
-import { N8nInput, N8nInputLabel } from '@n8n/design-system';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
 import { useI18n } from '@n8n/i18n';
 import { useTemplateRef } from 'vue';
 

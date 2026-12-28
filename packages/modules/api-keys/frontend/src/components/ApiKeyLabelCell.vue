@@ -1,7 +1,8 @@
 <script lang="ts" setup>
 import { ref } from 'vue';
 import { useElementOverflow } from '@n8n/composables/useElementOverflow';
-import { N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 
 const props = defineProps<{
 	label: string;

@@ -2,7 +2,9 @@
 import { computed } from 'vue';
 import { I18nT } from 'vue-i18n';
 import { useLocalStorage } from '@vueuse/core';
-import { N8nIconButton, N8nLink, N8nText } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import { useUsersStore } from '@n8n/stores/users.store';

@@ -1,5 +1,5 @@
 import { N8N_CHAT_INTEGRATION_TYPE, type AgentIntegrationDisconnectWarning } from '@n8n/api-types';
-import { N8nButton } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
 import { h, readonly, ref } from 'vue';
 
 import { n8nChatDescriptionKey } from '../composables/useAgentsN8nChatVariantC';

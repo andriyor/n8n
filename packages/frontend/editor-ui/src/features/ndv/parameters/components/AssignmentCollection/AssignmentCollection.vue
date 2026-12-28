@@ -23,7 +23,7 @@ import { ExpressionLocalResolveContextSymbol } from '@/app/constants';
 import { useExperimentalNdvStore } from '@/features/workflows/canvas/experimental/experimentalNdv.store';
 import type { ParameterOptionsOverrides } from '@/features/ndv/shared/ndv.utils';
 
-import { N8nInputLabel } from '@n8n/design-system';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
 import { injectWorkflowDocumentStore } from '@/app/stores/workflowDocument.store';
 interface Props {
 	parameter: INodeProperties;

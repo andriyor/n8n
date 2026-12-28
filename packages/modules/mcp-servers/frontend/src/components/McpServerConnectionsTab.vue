@@ -6,17 +6,15 @@ import type {
 	McpServerUrlTarget,
 } from '@n8n/api-types';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nAlertDialog,
-	N8nAvatar,
-	N8nBadge,
-	N8nButton,
-	N8nEmptyState,
-	N8nSettingsEnableRow,
-	N8nText,
-	N8nTimeAgo,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nAlertDialog from '@n8n/design-system/components/N8nAlertDialog/AlertDialog.vue';
+import N8nAvatar from '@n8n/design-system/components/N8nAvatar';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nSettingsEnableRow from '@n8n/design-system/components/N8nSettingsEnableRow/SettingsEnableRow.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTimeAgo from '@n8n/design-system/components/N8nTimeAgo';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { N8nDataTableServer, N8nLoading, type TableHeader } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';

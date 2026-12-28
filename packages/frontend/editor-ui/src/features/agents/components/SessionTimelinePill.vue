@@ -1,6 +1,8 @@
 <script lang="ts" setup>
 import { computed } from 'vue';
-import { N8nBadge, N8nIcon, type IconName } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import type { EventKind } from '../session-timeline.types';
 
 const props = withDefaults(

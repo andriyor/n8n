@@ -1,4 +1,4 @@
-import { N8nPlugin } from '@n8n/design-system';
+import { N8nPlugin } from '@n8n/design-system/plugin';
 import { i18nInstance } from '@n8n/i18n';
 import type { TestingPinia } from '@pinia/testing';
 import { render, type RenderOptions as TestingLibraryRenderOptions } from '@testing-library/vue';

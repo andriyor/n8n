@@ -1,15 +1,13 @@
 <script setup lang="ts">
 import { useDocumentTitle } from '@n8n/composables/useDocumentTitle';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nActionDropdown,
-	N8nBadge,
-	N8nCallout,
-	N8nSegmentControl,
-	N8nSettingsLayout,
-	N8nSettingsPageHeader,
-	type ActionDropdownItem,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import { useMessage } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
 import { ResponseError } from '@n8n/rest-api-client';

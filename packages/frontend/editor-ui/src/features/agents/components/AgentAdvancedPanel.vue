@@ -9,7 +9,10 @@ import {
 	resolveAgentSandboxEgressEnabled,
 	type AgentReasoningLevel,
 } from '@n8n/api-types';
-import { N8nInputNumber, N8nItem, N8nSelect2, N8nSwitch } from '@n8n/design-system';
+import N8nInputNumber from '@n8n/design-system/components/N8nInputNumber';
+import N8nItem from '@n8n/design-system/components/N8nItem/Item.vue';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
 import { useI18n } from '@n8n/i18n';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import AgentMemoryModelSetting from './AgentMemoryModelSetting.vue';

@@ -2,12 +2,10 @@
 import type { PutInstanceExecutionLimitDto } from '@n8n/api-types';
 import { useDocumentTitle } from '@n8n/composables/useDocumentTitle';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nAlertDialog,
-	N8nButton,
-	N8nSettingsLayout,
-	N8nSettingsPageHeader,
-} from '@n8n/design-system';
+import N8nAlertDialog from '@n8n/design-system/components/N8nAlertDialog/AlertDialog.vue';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
 import { type BaseTextKey, useI18n } from '@n8n/i18n';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import { computed, onMounted, ref } from 'vue';

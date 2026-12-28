@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import type { KnowledgeCollectionAgentUsageDto } from '@n8n/api-types';
-import { N8nCallout } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
 import { type BaseTextKey, useI18n } from '@n8n/i18n';
 import { formatMbOrGb, formatStorageSize } from '@n8n/utils/number/bytes';
 

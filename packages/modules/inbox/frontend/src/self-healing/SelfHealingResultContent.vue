@@ -1,17 +1,15 @@
 <script setup lang="ts">
 import type { SelfHealingResultDetail } from '@n8n/api-types';
-import {
-	N8nButton,
-	N8nCallout,
-	N8nCount,
-	N8nDropdownMenu,
-	N8nIcon,
-	N8nMarkdown,
-	N8nSpinner,
-	N8nTabs,
-	N8nText,
-	type DropdownMenuItemProps,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nCount from '@n8n/design-system/components/N8nCount';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nMarkdown from '@n8n/design-system/components/N8nMarkdown';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 

@@ -6,14 +6,12 @@
  */
 import { INSTANCE_AI_THREAD_SOURCE_FALLBACK, type InstanceAiConfirmRequest } from '@n8n/api-types';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
-import {
-	N8nApprovalCard,
-	N8nButton,
-	N8nCard,
-	N8nInput,
-	N8nText,
-	type ApprovalOption,
-} from '@n8n/design-system';
+import N8nApprovalCard from '@n8n/design-system/components/N8nApprovalCard/ApprovalCard.vue';
+import { type ApprovalOption } from '@n8n/design-system/components/N8nApprovalCard/ApprovalCard.vue';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { computed, inject, nextTick, onBeforeUnmount, provide, ref, watch } from 'vue';

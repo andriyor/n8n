@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, onUnmounted, watch } from 'vue';
-import { N8nButton, N8nInput, N8nText, N8nIcon } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { useI18n } from '@n8n/i18n';
 import { useDebounce } from '@n8n/composables/useDebounce';
 import { useCredentialsStore } from '@/features/credentials/credentials.store';

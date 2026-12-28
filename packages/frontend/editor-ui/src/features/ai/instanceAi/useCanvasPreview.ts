@@ -1,6 +1,6 @@
 import { computed, reactive, ref, watch } from 'vue';
 import type { AssistantArtifactType, InstanceAiAttachment } from '@n8n/api-types';
-import type { IconName } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { useSeenAppPreviewVersions } from '@n8n/frontend-module-apps';
 import { useI18n } from '@n8n/i18n';
 import { useRecentWorkflowsStore } from '@/app/stores/recentWorkflows.store';

@@ -4,8 +4,12 @@ import { onClickOutside } from '@vueuse/core';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useI18n } from '@n8n/i18n';
 import { TELEMETRY_EVENT } from '@n8n/telemetry';
-import { N8nButton, N8nIcon, N8nTooltip, TOOLTIP_DELAY_MS } from '@n8n/design-system';
-import type { ButtonSize, IconSize } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { TOOLTIP_DELAY_MS } from '@n8n/design-system/constants';
+import type { ButtonSize } from '@n8n/design-system/types/button';
+import type { IconSize } from '@n8n/design-system/types/icon';
 import { round2 } from './creditFormatting';
 
 const props = withDefaults(

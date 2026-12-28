@@ -1,13 +1,11 @@
 <script setup lang="ts">
 import type { SelfHealingResultDetail } from '@n8n/api-types';
-import {
-	N8nCallout,
-	N8nIcon,
-	N8nLink,
-	N8nResizeWrapper,
-	N8nText,
-	useResizablePanel,
-} from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nResizeWrapper from '@n8n/design-system/components/N8nResizeWrapper';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { useResizablePanel } from '@n8n/design-system/composables/useResizablePanel';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { componentRegistry } from '@n8n/frontend-module-sdk';
 import { useI18n } from '@n8n/i18n';

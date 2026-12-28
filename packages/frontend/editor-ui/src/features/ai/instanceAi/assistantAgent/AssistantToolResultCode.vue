@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { N8nCodeBlock } from '@n8n/design-system';
+import N8nCodeBlock from '@n8n/design-system/components/N8nCodeBlock/CodeBlock.vue';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 

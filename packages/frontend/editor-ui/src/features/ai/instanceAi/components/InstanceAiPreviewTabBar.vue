@@ -1,16 +1,13 @@
 <script lang="ts" setup>
-import {
-	N8nContextMenu,
-	N8nSpinner,
-	N8nHoverCard,
-	N8nIcon,
-	N8nIconButton,
-	N8nTabsList,
-	N8nTabsTrigger,
-} from '@n8n/design-system';
+import N8nContextMenu from '@n8n/design-system/components/N8nContextMenu/ContextMenu.vue';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nHoverCard from '@n8n/design-system/components/N8nHoverCard';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import { TabsList as N8nTabsList, TabsTrigger as N8nTabsTrigger } from '@n8n/design-system/components/N8nTabs/reka-ui';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
-import type { ContextMenuItem } from '@n8n/design-system';
+import type { ContextMenuItem } from '@n8n/design-system/components/N8nContextMenu/ContextMenu.types';
 import { computed, nextTick, ref, shallowRef, watch } from 'vue';
 import { useTimeoutFn } from '@vueuse/core';
 import { useClipboard } from '@n8n/composables/useClipboard';

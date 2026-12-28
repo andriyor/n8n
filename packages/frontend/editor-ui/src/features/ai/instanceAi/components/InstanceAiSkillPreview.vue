@@ -1,7 +1,8 @@
 <script lang="ts" setup>
 import { ref, shallowRef, watch } from 'vue';
 import type { SkillDetail } from '@n8n/api-types';
-import { N8nSpinner, N8nText } from '@n8n/design-system';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import AgentSkillModal, {
 	type AgentSkillModalData,

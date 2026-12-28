@@ -172,12 +172,10 @@ import { useSourceControlPullReload } from './useSourceControlPullReload';
 import { injectWorkflowDocumentStore } from '@/app/stores/workflowDocument.store';
 import { useUnusableWorkflowCredentials } from '@/features/credentials/composables/useUnusableWorkflowCredentials';
 
-import {
-	N8nCallout,
-	N8nCanvasThinkingPill,
-	N8nCanvasCollaborationPill,
-	N8nLogo,
-} from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nCanvasThinkingPill from '@n8n/design-system/components/CanvasThinkingPill';
+import N8nCanvasCollaborationPill from '@n8n/design-system/components/CanvasCollaborationPill';
+import N8nLogo from '@n8n/design-system/components/N8nLogo';
 import { useWorkflowHelpers } from '../composables/useWorkflowHelpers';
 import { useEmptyCanvasGroupsFlag } from '@/features/workflows/canvas/composables/useEmptyCanvasGroupsFlag';
 import { findTriggerNodeToAutoSelect } from '@/features/execution/executions/executions.utils';

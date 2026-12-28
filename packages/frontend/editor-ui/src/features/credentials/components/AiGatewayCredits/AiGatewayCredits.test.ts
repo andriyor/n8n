@@ -1,4 +1,4 @@
-import { N8nBadge } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
 import { mount } from '@vue/test-utils';
 import { describe, expect, it } from 'vitest';
 

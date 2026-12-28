@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { ProjectIcon } from '@n8n/api-types';
-import { N8nIcon } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 
 // Follows `ProjectMembersIcon` in the self-healing module: a module cannot import another module,
 // and the editor's `ProjectIcon` lives in the shell.

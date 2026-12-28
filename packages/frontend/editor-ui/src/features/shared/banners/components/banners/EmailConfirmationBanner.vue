@@ -6,7 +6,7 @@ import { useUsersStore } from '@n8n/stores/users.store';
 import { computed } from 'vue';
 import { useCloudPlanStore } from '@n8n/stores/cloudPlan.store';
 
-import { N8nButton } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
 const toast = useToast();
 const cloudPlanStore = useCloudPlanStore();
 

@@ -1,6 +1,9 @@
 <script lang="ts" setup>
-import { N8nButton, N8nIcon, N8nText } from '@n8n/design-system';
-import type { ActionDropdownItem, DropdownMenuItemProps } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { useI18n } from '@n8n/i18n';
 import type { InstanceAiThreadSummary, SystemAgentThreadSummary } from '@n8n/api-types';
 import { useEventListener } from '@vueuse/core';

@@ -1,6 +1,10 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue';
-import { N8nEmptyState, N8nButton, N8nText, N8nTooltip, N8nBadge } from '@n8n/design-system';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
 import { N8nDataTableServer, N8nLoading } from '@n8n/design-system/legacy';
 import type { TableHeader } from '@n8n/design-system/legacy';
 import type { AiGatewayUsageEntry } from '@n8n/api-types';

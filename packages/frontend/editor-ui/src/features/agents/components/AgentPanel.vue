@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { N8nItemGroup } from '@n8n/design-system';
+import N8nItemGroup from '@n8n/design-system/components/N8nItem/ItemGroup.vue';
 import { useId } from 'vue';
 
 import AgentPanelHeader from './AgentPanelHeader.vue';

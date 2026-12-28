@@ -1,6 +1,10 @@
 <script setup lang="ts">
 import { isSlackManagerCredentialReady, type SlackManagedSetupState } from '@n8n/api-types';
-import { N8nButton, N8nIconButton, N8nStepper, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nStepper from '@n8n/design-system/components/N8nStepper/Stepper.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { N8nOption, N8nSelect } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
 import type { PermissionsRecord } from '@n8n/permissions';

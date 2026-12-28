@@ -2,7 +2,7 @@
 import { ref, type Ref } from 'vue';
 import { mount } from '@vue/test-utils';
 import { i18nInstance } from '@n8n/i18n';
-import { N8nPagination } from '@n8n/design-system';
+import N8nPagination from '@n8n/design-system/components/N8nPagination';
 import type { AgentChatListItem } from '@n8n/api-types';
 
 import { INSTANCE_AI_VIEW } from '@/features/ai/instanceAi/constants';

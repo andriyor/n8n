@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref, useTemplateRef } from 'vue';
-import { N8nAiModelSelectorDropdown } from '@n8n/design-system';
+import N8nAiModelSelectorDropdown from '@n8n/design-system/components/N8nAiModelSelectorDropdown/AiModelSelectorDropdown.vue';
 import { PROVIDER_CREDENTIAL_TYPE_MAP } from '@n8n/api-types';
 import type {
 	ChatHubProvider,

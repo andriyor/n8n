@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { N8nStatusDot } from '@n8n/design-system';
+import N8nStatusDot from '@n8n/design-system/components/N8nStatusDot';
 
 defineProps<{
 	/** True paints enabled. False paints disabled. */

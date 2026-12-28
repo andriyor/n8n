@@ -51,23 +51,21 @@ import {
 	getParameterTypeOption,
 	type ParameterOptionsOverrides,
 } from '@/features/ndv/shared/ndv.utils';
-import type { IconName } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { captureException } from '@sentry/vue';
 import { throttledWatch } from '@vueuse/core';
 import get from 'lodash/get';
 
-import {
-	N8nCallout,
-	N8nIcon,
-	N8nIconButton,
-	N8nInfoTip,
-	N8nInputLabel,
-	N8nLink,
-	N8nNotice,
-	N8nSectionHeader,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
+import N8nSectionHeader from '@n8n/design-system/components/N8nSectionHeader/SectionHeader.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { injectWorkflowDocumentStore } from '@/app/stores/workflowDocument.store';
 const LazyFixedCollectionParameter = defineAsyncComponent(
 	async () => await import('./FixedCollection/FixedCollectionParameter.vue'),

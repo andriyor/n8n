@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { N8nButton, N8nPopover, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import MainSidebarCloudConsolePreview from '@/app/components/MainSidebarCloudConsolePreview.vue';
 

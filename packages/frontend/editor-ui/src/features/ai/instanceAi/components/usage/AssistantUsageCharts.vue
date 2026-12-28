@@ -3,7 +3,8 @@ import { computed } from 'vue';
 import type { ChartData, ChartOptions, TooltipItem } from 'chart.js';
 import { useCssVar } from '@vueuse/core';
 import type { AssistantUsageDay } from '@n8n/api-types';
-import { N8nCard, N8nText } from '@n8n/design-system';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { Bar } from '@n8n/design-system/charts';
 import { type BaseTextKey, useI18n } from '@n8n/i18n';
 

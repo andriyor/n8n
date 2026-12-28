@@ -2,7 +2,8 @@
 import StepIndicator from './StepIndicator.vue';
 import { useI18n } from '@n8n/i18n';
 
-import { N8nBadge, N8nText } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nText from '@n8n/design-system/components/N8nText';
 defineProps<{
 	stepNumber: number;
 	title: string;

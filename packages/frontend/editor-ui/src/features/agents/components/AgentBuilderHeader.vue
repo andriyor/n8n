@@ -9,21 +9,19 @@
 import { computed, onMounted, ref, useCssModule } from 'vue';
 import { useRouter, type RouteLocationRaw } from 'vue-router';
 import type { AgentConfigValidationIssue } from '@n8n/api-types';
-import {
-	N8nBadge,
-	N8nBreadcrumbs,
-	N8nButton,
-	N8nDropdownMenu,
-	N8nDropdownMenuItem,
-	N8nIcon,
-	N8nHoverCard,
-	N8nText,
-	useDropdownSearch,
-	type ActionDropdownItem,
-	type DropdownMenuItemProps,
-	type IconOrEmoji,
-	type PathItem,
-} from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nBreadcrumbs from '@n8n/design-system/components/N8nBreadcrumbs';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nDropdownMenuItem from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenuItem.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nHoverCard from '@n8n/design-system/components/N8nHoverCard';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { useDropdownSearch } from '@n8n/design-system/components/N8nDropdownMenu/composables/useDropdownSearch';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import { type IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
+import { type PathItem } from '@n8n/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
 import { useI18n } from '@n8n/i18n';
 import { useAgentFolderBreadcrumb } from '../composables/useAgentFolderBreadcrumb';
 import { PROJECT_AGENTS } from '@/features/agents/constants';

@@ -2,8 +2,10 @@
 import { computed, ref } from 'vue';
 import { onClickOutside, useElementBounding } from '@vueuse/core';
 import { useI18n } from '@n8n/i18n';
-import { N8nActionDropdown, N8nIcon, RestoreVersionConfirm } from '@n8n/design-system';
-import type { ActionDropdownItem } from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import RestoreVersionConfirm from '@n8n/design-system/components/AskAssistantChat/messages/RestoreVersionConfirm.vue';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import NodeIcon from '@/app/components/NodeIcon.vue';
 import DiffBadge from '@/features/workflows/workflowDiff/DiffBadge.vue';
 import type { NodeChangeEntry } from '@/features/ai/assistant/composables/useReviewChanges';

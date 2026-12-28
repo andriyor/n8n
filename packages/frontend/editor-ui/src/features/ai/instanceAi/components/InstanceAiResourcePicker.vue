@@ -1,6 +1,6 @@
 <script lang="ts" setup>
-import { N8nDropdownMenu } from '@n8n/design-system';
-import type { DropdownMenuItemProps } from '@n8n/design-system';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { getDebounceTime } from '@n8n/composables/useDebounce';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref } from 'vue';

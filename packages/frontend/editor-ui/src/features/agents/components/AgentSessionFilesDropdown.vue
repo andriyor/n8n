@@ -1,12 +1,10 @@
 <script setup lang="ts">
 import type { AgentSessionFile } from '@n8n/api-types';
-import {
-	N8nDropdownMenu,
-	N8nIconButton,
-	N8nTooltip,
-	TOOLTIP_DELAY_MS,
-	type DropdownMenuItemProps,
-} from '@n8n/design-system';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { TOOLTIP_DELAY_MS } from '@n8n/design-system/constants';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref } from 'vue';
 

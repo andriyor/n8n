@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import type { AgentIconOrEmoji } from '@n8n/api-types';
-import { N8nButton, N8nIconPicker, N8nInput } from '@n8n/design-system';
-import type { IconOrEmoji } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIconPicker from '@n8n/design-system/components/N8nIconPicker';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import type { IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 import { useI18n } from '@n8n/i18n';
 import { nextTick, ref } from 'vue';
 

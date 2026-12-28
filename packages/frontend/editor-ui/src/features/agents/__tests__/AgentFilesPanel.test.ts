@@ -2,7 +2,7 @@ import { beforeEach, describe, it, expect, vi } from 'vitest';
 import { flushPromises, mount } from '@vue/test-utils';
 import userEvent from '@testing-library/user-event';
 import { screen } from '@testing-library/vue';
-import { n8nHtml } from '@n8n/design-system';
+import { n8nHtml } from '@n8n/design-system/directives/n8n-html';
 import type { AgentFileDto, KnowledgeCollectionFileDto } from '@n8n/api-types';
 import { TELEMETRY_EVENT } from '@n8n/telemetry';
 import type { ComponentProps } from 'vue-component-type-helpers';

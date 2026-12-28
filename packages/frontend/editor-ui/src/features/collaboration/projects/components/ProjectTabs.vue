@@ -5,11 +5,12 @@ import { useRoute } from 'vue-router';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { useI18n } from '@n8n/i18n';
 import type { BaseTextKey } from '@n8n/i18n';
-import type { TabOptions } from '@n8n/design-system';
+import type { TabOptions } from '@n8n/design-system/types/tabs';
 import type { DynamicTabOptions } from '@n8n/frontend-module-sdk';
 import { processDynamicTabs } from '@/app/utils/modules/tabUtils';
 
-import { N8nPreviewBadge, N8nTabs } from '@n8n/design-system';
+import N8nPreviewBadge from '@n8n/design-system/components/PreviewBadge/PreviewBadge.vue';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
 import { useProjectsStore } from '../projects.store';
 import { ProjectTypes } from '../projects.types';
 import { useTelemetry } from '@n8n/composables/useTelemetry';

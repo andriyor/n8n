@@ -8,7 +8,7 @@
  * there to narrow or widen that.
  */
 import { computed, ref, watch } from 'vue';
-import { N8nSwitch } from '@n8n/design-system';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import type { AgentApproval, ChatIntegrationApprovableAction } from '@n8n/api-types';
 

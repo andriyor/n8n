@@ -1,5 +1,8 @@
 <script setup lang="ts">
-import { N8nStatusDot, N8nTooltip, N8nBadge, type StatusDotVariant } from '@n8n/design-system';
+import N8nStatusDot from '@n8n/design-system/components/N8nStatusDot';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import { type StatusDotVariant } from '@n8n/design-system/components/N8nStatusDot/StatusDot.types';
 
 /**
  * "Published" chip shown on list cards. Attributes such as `data-test-id`

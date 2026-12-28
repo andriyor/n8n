@@ -17,8 +17,8 @@ import {
 	createWorkflowDocumentId,
 } from '@/app/stores/workflowDocument.store';
 import { useRoute, useRouter } from 'vue-router';
-import type { ChatUI, RatingFeedback, WorkflowSuggestion } from '@n8n/design-system';
-import { isTaskAbortedMessage, isWorkflowUpdatedMessage } from '@n8n/design-system';
+import type { ChatUI, RatingFeedback, WorkflowSuggestion } from '@n8n/design-system/types/assistant';
+import { isTaskAbortedMessage, isWorkflowUpdatedMessage } from '@n8n/design-system/types/assistant';
 import { nodeViewEventBus } from '@/app/event-bus';
 import { jsonParse } from 'n8n-workflow';
 import ExecuteMessage from './ExecuteMessage.vue';
@@ -49,7 +49,8 @@ import { useChatPanelStateStore } from '@/features/ai/assistant/chatPanelState.s
 import { useReviewChanges } from '@/features/ai/assistant/composables/useReviewChanges';
 import { watchExecutionCompletion } from '@/features/ai/assistant/composables/useExecutionWatcher';
 
-import { N8nAskAssistantChat, N8nInfoTip } from '@n8n/design-system';
+import N8nAskAssistantChat from '@n8n/design-system/components/AskAssistantChat';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
 import BuildModeEmptyState from './BuildModeEmptyState.vue';
 import { AiBuilderScrollToBottomKey } from '@/app/constants/injectionKeys';
 import {

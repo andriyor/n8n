@@ -10,7 +10,10 @@ import {
 	CHAT_WORKFLOW_AGENTS_VIEW,
 	CHAT_PERSONAL_AGENTS_VIEW,
 } from '@/features/ai/chatHub/constants';
-import { type IMenuItem, N8nMenuItem, N8nScrollArea, N8nText } from '@n8n/design-system';
+import { type IMenuItem } from '@n8n/design-system/types/menu';
+import N8nMenuItem from '@n8n/design-system/components/N8nMenuItem';
+import N8nScrollArea from '@n8n/design-system/components/N8nScrollArea';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { computed, onMounted, ref } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import ChatHubSessionMenuItem from './ChatHubSessionMenuItem.vue';

@@ -3,7 +3,9 @@ import { computed, nextTick, ref, useId, useTemplateRef, watch } from 'vue';
 import type { ComponentPublicInstance } from 'vue';
 import { useI18n } from '@n8n/i18n';
 import type { AgentJsonConfig } from '@n8n/api-types';
-import { N8nIcon, N8nPopover, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 import { useAgentTelemetry } from '@/features/agents/composables/useAgentTelemetry';
 

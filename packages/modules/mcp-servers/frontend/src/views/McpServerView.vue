@@ -3,17 +3,15 @@ import type { InstanceAiPrefillPayload, McpServerResponse } from '@n8n/api-types
 import { useLatestFetch } from '@n8n/composables/useLatestFetch';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nAlertDialog,
-	N8nButton,
-	N8nEmptyState,
-	N8nIcon,
-	N8nTabs,
-	N8nText,
-	N8nTooltip,
-	N8nVisuallyHidden,
-	type ActionDropdownItem,
-} from '@n8n/design-system';
+import N8nAlertDialog from '@n8n/design-system/components/N8nAlertDialog/AlertDialog.vue';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nVisuallyHidden from '@n8n/design-system/components/N8nVisuallyHidden/VisuallyHidden.vue';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import { capabilities, capabilityRegistry } from '@n8n/frontend-module-sdk';
 import { useI18n } from '@n8n/i18n';

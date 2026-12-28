@@ -10,15 +10,13 @@
  * output, to reach the correction form.
  */
 import { computed, nextTick, ref, watch } from 'vue';
-import {
-	N8nButton,
-	N8nIcon,
-	N8nInput,
-	N8nText,
-	N8nTimeAgo,
-	N8nTooltip,
-	type TextColor,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTimeAgo from '@n8n/design-system/components/N8nTimeAgo';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type TextColor } from '@n8n/design-system/types/text';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { MODAL_CONFIRM } from '@/app/constants';
 import type { ToolCall } from '@/features/ai/shared/agentsChat/types';

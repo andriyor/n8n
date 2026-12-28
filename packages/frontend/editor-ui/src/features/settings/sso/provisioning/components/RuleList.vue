@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import Draggable from 'vuedraggable';
 import { ROLE } from '@n8n/api-types';
-import { N8nIcon } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { useI18n } from '@n8n/i18n';
 import type {
 	RoleMappingRuleResponse,

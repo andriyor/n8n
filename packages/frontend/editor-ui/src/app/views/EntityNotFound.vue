@@ -1,7 +1,9 @@
 <script lang="ts" setup>
 import { useI18n } from '@n8n/i18n';
 
-import { N8nButton, N8nCard, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nText from '@n8n/design-system/components/N8nText';
 defineProps<{
 	entityType: 'credential' | 'workflow';
 	/** Hides the link to the overview, for a card that shows inside another page. */

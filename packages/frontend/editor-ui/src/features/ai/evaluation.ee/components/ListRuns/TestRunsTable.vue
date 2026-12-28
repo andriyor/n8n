@@ -11,7 +11,9 @@ import {
 	resolveCompilationFailureReason,
 } from '../../evaluation.constants';
 import { I18nT } from 'vue-i18n';
-import { N8nIcon, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import AnimatedSpinner from '@/app/components/AnimatedSpinner.vue';
 const emit = defineEmits<{
 	rowClick: [run: TestRunRecord & { index: number }];

@@ -1,7 +1,11 @@
 <script setup lang="ts">
 import type { WorkflowReviewRequirementLevel } from '@n8n/api-types';
 import { computed } from 'vue';
-import { N8nDropdownMenuItem, N8nIcon, N8nSwitch, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nDropdownMenuItem from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenuItem.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n } from '@n8n/i18n';
 
 import { useReviewRequiredStore } from '@/features/workflow-reviews/reviewRequired.store';

@@ -3,7 +3,11 @@
  * The Cost filter of the model picker: a slider for the highest input price a model
  * can have. Its last stop is any price, which is the filter turned off.
  */
-import { N8nButton, N8nIcon, N8nPopover, N8nSlider, type SliderValue } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
+import N8nSlider from '@n8n/design-system/components/N8nSlider';
+import { type SliderValue } from '@n8n/design-system/components/N8nSlider/Slider.types';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 

@@ -1,5 +1,7 @@
 <script lang="ts" setup>
-import { N8nIcon, N8nTooltip, type IconName } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { computed, onUnmounted, ref } from 'vue';
 import type { InstanceAiPrefillDeclaration } from '@/features/ai/instanceAi/prefills';

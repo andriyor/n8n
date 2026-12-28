@@ -11,7 +11,7 @@ import {
 } from 'vue';
 import { useRouter } from 'vue-router';
 import { usePushConnection } from '@/app/composables/usePushConnection';
-import { N8nSpinner } from '@n8n/design-system';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
 import { ResponseError } from '@n8n/rest-api-client';
 import type { IWorkflowDb } from '@/Interface';
 import type { IExecutionResponse } from '@/features/execution/executions/executions.types';

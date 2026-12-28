@@ -24,7 +24,9 @@ import { useIntersectionObserver } from '@/app/composables/useIntersectionObserv
 import { useSelfHealingStatus } from '@/features/shared/selfHealing/useSelfHealingStatus';
 import { isFailedExecutionStatus } from '@/features/execution/executions/executions.utils';
 
-import { N8nCallout, N8nSwitch, N8nText } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nLoading } from '@n8n/design-system/legacy';
 type AutoScrollDeps = { activeExecutionSet: boolean; cardsMounted: boolean; scroll: boolean };
 

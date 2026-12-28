@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { N8nSpinner, N8nText, N8nVisuallyHidden } from '@n8n/design-system';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nVisuallyHidden from '@n8n/design-system/components/N8nVisuallyHidden/VisuallyHidden.vue';
 import { useI18n } from '@n8n/i18n';
 import { useIntervalFn } from '@vueuse/core';
 import { ref } from 'vue';

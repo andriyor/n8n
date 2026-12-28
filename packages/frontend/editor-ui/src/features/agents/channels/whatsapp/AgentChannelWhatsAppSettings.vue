@@ -3,13 +3,11 @@
  * Runtime behavior of the WhatsApp channel. None of these need Meta's approval,
  * so they change here at any time, whichever way the channel was set up.
  */
-import {
-	N8nInputNumber,
-	N8nSettingsRow,
-	N8nSettingsRowGroup,
-	N8nSwitch,
-	N8nText,
-} from '@n8n/design-system';
+import N8nInputNumber from '@n8n/design-system/components/N8nInputNumber';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { WHATSAPP_MEDIA_RETENTION_DAYS_MAX, type resolveWhatsAppSettings } from '@n8n/api-types';
 import { useI18n } from '@n8n/i18n';
 

@@ -4,7 +4,9 @@ import { PopOutWindowKey } from '@n8n/composables/injectionKeys';
 import { useI18n } from '@n8n/i18n';
 import { computed, inject, ref } from 'vue';
 
-import { N8nActionDropdown, N8nIconButton, N8nTooltip } from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 const {
 	isOpen,
 	isSyncSelectionEnabled: isSyncEnabled,

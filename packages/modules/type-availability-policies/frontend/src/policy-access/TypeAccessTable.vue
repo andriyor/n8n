@@ -1,18 +1,16 @@
 <script setup lang="ts">
 import type { PolicyAction, PolicyProject, TypeUsage } from '@n8n/api-types';
-import {
-	N8nSpinner,
-	N8nButton,
-	N8nDropdownMenu,
-	N8nEmptyState,
-	N8nIcon,
-	N8nInput,
-	N8nNodeIcon,
-	N8nPagination,
-	N8nText,
-	N8nTooltip,
-	type DropdownMenuItemProps,
-} from '@n8n/design-system';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nNodeIcon from '@n8n/design-system/components/N8nNodeIcon';
+import N8nPagination from '@n8n/design-system/components/N8nPagination';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { N8nDataTableServer, type TableHeader, type TableOptions } from '@n8n/design-system/legacy';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { computed, nextTick, ref, useTemplateRef, watch } from 'vue';

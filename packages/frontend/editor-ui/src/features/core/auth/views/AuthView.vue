@@ -1,10 +1,11 @@
 <script setup lang="ts">
-import { N8nLogo } from '@n8n/design-system';
+import N8nLogo from '@n8n/design-system/components/N8nLogo';
 import type { FormFieldValueUpdate, IFormBoxConfig } from '@/Interface';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import type { EmailOrLdapLoginIdAndPassword } from './SigninView.vue';
 
-import { N8nFormBox, N8nText } from '@n8n/design-system';
+import N8nFormBox from '@n8n/design-system/components/N8nFormBox';
+import N8nText from '@n8n/design-system/components/N8nText';
 withDefaults(
 	defineProps<{
 		/** The standard form box. Omit it when the default slot renders the card instead. */

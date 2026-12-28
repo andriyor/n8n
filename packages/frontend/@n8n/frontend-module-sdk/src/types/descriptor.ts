@@ -1,5 +1,5 @@
 import type { FrontendSettings } from '@n8n/api-types';
-import type { IMenuItem } from '@n8n/design-system';
+import type { IMenuItem } from '@n8n/design-system/types/menu';
 import type { Component } from 'vue';
 import type { RouteRecordRaw } from 'vue-router';
 

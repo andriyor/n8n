@@ -1,6 +1,6 @@
 <script lang="ts" setup>
 import type { InstanceAiRunDebugWorkflowCodeSnapshot } from '@n8n/api-types';
-import { N8nCard } from '@n8n/design-system';
+import N8nCard from '@n8n/design-system/components/N8nCard';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 import InstanceAiDebugJsonPanel from './InstanceAiDebugJsonPanel.vue';

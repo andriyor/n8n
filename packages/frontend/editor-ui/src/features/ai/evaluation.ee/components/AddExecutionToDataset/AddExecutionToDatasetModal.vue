@@ -8,17 +8,15 @@ import type {
 	EvaluationConfigDto,
 } from '@n8n/api-types';
 import { useI18n } from '@n8n/i18n';
-import {
-	N8nButton,
-	N8nCombobox,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nInputLabel,
-	N8nSelect2,
-	N8nSpinner,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCombobox from '@n8n/design-system/v2/components/Combobox/Combobox.vue';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 import { ADD_EXECUTION_TO_DATASET_MODAL_KEY } from '@/app/constants';
 import { useToast } from '@n8n/composables/useToast';

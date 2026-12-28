@@ -7,16 +7,14 @@ import { useFoldersStore } from '../folders.store';
 import type { FolderPathItem, FolderShortInfo } from '../folders.types';
 import type { IUser } from 'n8n-workflow';
 import ProjectBreadcrumb from '@/features/core/folders/components/ProjectBreadcrumb.vue';
-import {
-	N8nBreadcrumbs,
-	N8nDropdownMenu,
-	N8nIconButton,
-	N8nText,
-	N8nTooltip,
-	type DropdownMenuItemProps,
-	type PathItem,
-	type UserAction,
-} from '@n8n/design-system';
+import N8nBreadcrumbs from '@n8n/design-system/components/N8nBreadcrumbs';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import { type PathItem } from '@n8n/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
+import { type UserAction } from '@n8n/design-system/types/user';
 
 type FolderBreadcrumbAction = UserAction<IUser> & {
 	children?: FolderBreadcrumbAction[];

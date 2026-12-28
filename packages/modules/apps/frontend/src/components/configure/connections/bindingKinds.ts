@@ -7,7 +7,7 @@ import {
 	type AppBindingWarning,
 	type AppDataTablePermission,
 } from '@n8n/api-types';
-import type { IconName } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { AGENT_VIEW } from '@n8n/frontend-constants/agents';
 import { DATA_TABLE_DETAILS } from '@n8n/frontend-constants/data-tables';
 import { VIEWS } from '@n8n/frontend-constants/views';

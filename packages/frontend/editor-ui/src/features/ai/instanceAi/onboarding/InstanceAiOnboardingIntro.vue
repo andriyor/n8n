@@ -1,12 +1,10 @@
 <script setup lang="ts">
-import {
-	N8nButton,
-	N8nIcon,
-	N8nItem,
-	N8nItemGroup,
-	N8nSettingsRowConfigure,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nItem from '@n8n/design-system/components/N8nItem/Item.vue';
+import N8nItemGroup from '@n8n/design-system/components/N8nItem/ItemGroup.vue';
+import N8nSettingsRowConfigure from '@n8n/design-system/components/N8nSettingsRowConfigure/SettingsRowConfigure.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 
 defineProps<{

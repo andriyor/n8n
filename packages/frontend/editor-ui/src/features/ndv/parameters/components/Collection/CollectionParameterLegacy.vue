@@ -20,7 +20,8 @@ import { useNodeHelpers } from '@/app/composables/useNodeHelpers';
 import { useAiGatewayStore } from '@/app/stores/aiGateway.store';
 import { useI18n } from '@n8n/i18n';
 
-import { N8nButton, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nOption, N8nSelect } from '@n8n/design-system/legacy';
 import { isPresent } from '@/app/utils/typesUtils';
 

@@ -45,7 +45,8 @@ import {
 	type CredentialTypeUsabilityReason,
 } from '../composables/useCredentialTypeUsability';
 
-import { N8nCheckbox, N8nInputLabel } from '@n8n/design-system';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
 import { N8nOption, N8nSelect } from '@n8n/design-system/legacy';
 const props = defineProps<{
 	credentialId?: string;

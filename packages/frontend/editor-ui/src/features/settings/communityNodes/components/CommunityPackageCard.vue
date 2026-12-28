@@ -6,7 +6,7 @@ import { NPM_PACKAGE_DOCS_BASE_URL } from '@/app/constants';
 import { useI18n } from '@n8n/i18n';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useSettingsStore } from '@n8n/stores/settings.store';
-import type { ActionDropdownItem } from '@n8n/design-system';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import { useNodeTypesStore } from '@/app/stores/nodeTypes.store';
 import {
 	getNodeTypeRestriction,
@@ -20,14 +20,12 @@ import {
 	isCommunityPackageUpdateAvailable,
 } from '../communityNodes.utils';
 
-import {
-	N8nActionDropdown,
-	N8nBadge,
-	N8nButton,
-	N8nIcon,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { N8nLoading } from '@n8n/design-system/legacy';
 interface Props {
 	communityPackage?: PublicInstalledPackage | null;

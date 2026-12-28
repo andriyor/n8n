@@ -1,4 +1,4 @@
-import type { IconName } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { parseChatResourceHref } from '@n8n/utils/chat-tokens';
 import { camelCase } from 'change-case';
 

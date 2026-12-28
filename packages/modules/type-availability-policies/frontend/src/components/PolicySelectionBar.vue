@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { N8nButton, N8nSelectedItemsInfo } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nSelectedItemsInfo from '@n8n/design-system/components/N8nSelectedItemsInfo';
 import { useI18n } from '@n8n/i18n';
 import { ref, watch } from 'vue';
 

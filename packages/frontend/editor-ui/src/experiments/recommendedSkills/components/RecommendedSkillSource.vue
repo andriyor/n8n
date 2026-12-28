@@ -1,6 +1,7 @@
 <script lang="ts" setup>
 import { I18nT } from 'vue-i18n';
-import { N8nLink, N8nText } from '@n8n/design-system';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 import type { RecommendedSkill } from '../recommendedSkills';
 

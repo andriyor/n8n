@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { N8nCommandBar } from '@n8n/design-system';
+import N8nCommandBar from '@n8n/design-system/components/N8nCommandBar';
 import { computed, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import { VIEWS } from '@n8n/frontend-constants/views';

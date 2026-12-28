@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { N8nIcon } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { computed } from 'vue';
 
 import NodeIcon from '@/app/components/NodeIcon.vue';

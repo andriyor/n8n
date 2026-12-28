@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import type { MetricScale } from '@n8n/api-types';
-import { N8nTabs, N8nText } from '@n8n/design-system';
-import type { TabOptions } from '@n8n/design-system';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import type { TabOptions } from '@n8n/design-system/types/tabs';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref } from 'vue';
 

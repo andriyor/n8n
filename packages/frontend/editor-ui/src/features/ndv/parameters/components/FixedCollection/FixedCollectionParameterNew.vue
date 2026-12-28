@@ -4,16 +4,14 @@ import { useNodeHelpers } from '@/app/composables/useNodeHelpers';
 import { telemetry } from '@/app/plugins/telemetry';
 import { injectNDVStore } from '@/features/ndv/shared/ndv.store';
 import type { IUpdateInformation } from '@/Interface';
-import type { DropdownMenuItemProps } from '@n8n/design-system';
-import {
-	N8nButton,
-	N8nCollapsiblePanel,
-	N8nDropdownMenu,
-	N8nHeaderAction,
-	N8nSectionHeader,
-	N8nTooltip,
-	TOOLTIP_DELAY_MS,
-} from '@n8n/design-system';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCollapsiblePanel from '@n8n/design-system/components/N8nCollapsiblePanel';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nHeaderAction from '@n8n/design-system/components/N8nHeaderAction';
+import N8nSectionHeader from '@n8n/design-system/components/N8nSectionHeader/SectionHeader.vue';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { TOOLTIP_DELAY_MS } from '@n8n/design-system/constants';
 import { useI18n } from '@n8n/i18n';
 import get from 'lodash/get';
 import isEqual from 'lodash/isEqual';

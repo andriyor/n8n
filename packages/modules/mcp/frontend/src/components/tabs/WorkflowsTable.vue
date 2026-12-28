@@ -2,17 +2,15 @@
 import { computed, ref, watch } from 'vue';
 import { useI18n } from '@n8n/i18n';
 import type { McpWorkflow } from '../../mcp.types';
-import type { ActionDropdownItem } from '@n8n/design-system';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import type { TableHeader, TableOptions } from '@n8n/design-system/legacy';
-import {
-	N8nActionDropdown,
-	N8nButton,
-	N8nIcon,
-	N8nLink,
-	N8nSelectedItemsInfo,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nSelectedItemsInfo from '@n8n/design-system/components/N8nSelectedItemsInfo';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { N8nDataTableServer, N8nLoading } from '@n8n/design-system/legacy';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { useRouter } from 'vue-router';

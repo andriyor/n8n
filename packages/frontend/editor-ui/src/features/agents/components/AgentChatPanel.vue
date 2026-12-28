@@ -14,25 +14,22 @@ import {
 	type ComponentPublicInstance,
 	type Ref,
 } from 'vue';
-import {
-	N8nSpinner,
-	N8nAiActivityStepGroup,
-	N8nAttachment,
-	N8nAttachmentGroup,
-	N8nButton,
-	N8nCallout,
-	N8nIcon,
-	N8nIconButton,
-	N8nLink,
-	N8nText,
-	N8nTooltip,
-	type IconName,
-	N8nChatScrollArea,
-	N8nScrollArea,
-	type ChatInputTokenQueryEnd,
-	type ChatScrollAreaExposed,
-	type N8nChatInputTokenOptions,
-} from '@n8n/design-system';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nAiActivityStepGroup from '@n8n/design-system/components/N8nAiActivityStepGroup/AiActivityStepGroup.vue';
+import N8nAttachment from '@n8n/design-system/components/N8nAttachments/Attachment/Attachment.vue';
+import N8nAttachmentGroup from '@n8n/design-system/components/N8nAttachments/AttachmentGroup/AttachmentGroup.vue';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
+import N8nChatScrollArea from '@n8n/design-system/components/N8nChatScrollArea';
+import N8nScrollArea from '@n8n/design-system/components/N8nScrollArea';
+import { type ChatInputTokenQueryEnd, type N8nChatInputTokenOptions } from '@n8n/design-system/components/N8nChatInput/chatInputTokens';
+import { type ChatScrollAreaExposed } from '@n8n/design-system/components/N8nChatScrollArea/ChatScrollArea.types';
 import {
 	createReusableTemplate,
 	useDocumentVisibility,

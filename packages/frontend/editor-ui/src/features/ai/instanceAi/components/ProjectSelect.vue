@@ -1,15 +1,13 @@
 <script setup lang="ts">
 import ProjectIcon from '@/features/collaboration/projects/components/ProjectIcon.vue';
 import type { ProjectListItem } from '@/features/collaboration/projects/projects.types';
-import {
-	N8nDropdownMenu,
-	N8nIcon,
-	N8nTooltip,
-	N8nButton,
-	TOOLTIP_DELAY_MS,
-	type DropdownMenuItemProps,
-} from '@n8n/design-system';
-import { isIconOrEmoji, type IconOrEmoji } from '@n8n/design-system';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import { TOOLTIP_DELAY_MS } from '@n8n/design-system/constants';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import { isIconOrEmoji, type IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref, watch } from 'vue';
 

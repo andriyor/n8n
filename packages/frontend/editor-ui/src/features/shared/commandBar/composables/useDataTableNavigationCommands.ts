@@ -13,7 +13,7 @@ import type {
 	CommandGroup,
 } from '../types';
 import type { DataTable } from '@/features/core/dataTable/dataTable.types';
-import { N8nIcon } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { useSourceControlStore } from '@/features/integrations/sourceControl.ee/sourceControl.store';
 import { getResourcePermissions } from '@n8n/permissions';
 

@@ -49,7 +49,9 @@ import {
 import { useToast } from '@n8n/composables/useToast';
 import type { SessionTimelineMetadata } from '@/features/agents/types';
 import { useI18n } from '@n8n/i18n';
-import type { DropdownMenuItemProps, IconName, PathItem } from '@n8n/design-system';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
+import type { PathItem } from '@n8n/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
 import { computed, onScopeDispose, provide, ref, watch } from 'vue';
 import { useRoute, useRouter, type RouteLocationRaw } from 'vue-router';
 

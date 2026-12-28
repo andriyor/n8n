@@ -1,11 +1,8 @@
 <script setup lang="ts">
 import { computed, onMounted, ref, useTemplateRef, watch } from 'vue';
-import {
-	N8nAiModelSelectorDropdown,
-	useDropdownSearch,
-	type AiModelSelectorMenuItem,
-	type AiModelSelectorMenuItemData,
-} from '@n8n/design-system';
+import N8nAiModelSelectorDropdown from '@n8n/design-system/components/N8nAiModelSelectorDropdown/AiModelSelectorDropdown.vue';
+import { useDropdownSearch } from '@n8n/design-system/components/N8nDropdownMenu/composables/useDropdownSearch';
+import { type AiModelSelectorMenuItem, type AiModelSelectorMenuItemData } from '@n8n/design-system/components/N8nAiModelSelectorDropdown/AiModelSelectorDropdown.types';
 import { useToast } from '@n8n/composables/useToast';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { truncateBeforeLast } from '@n8n/utils/string/truncate';

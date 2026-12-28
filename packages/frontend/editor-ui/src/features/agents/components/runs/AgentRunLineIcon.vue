@@ -3,7 +3,8 @@
  * The icon slot of a run line. A new icon rolls up into the slot and the old one leaves upwards, so
  * the text beside it never moves. A verdict icon lands with a slight overshoot instead.
  */
-import { N8nIcon, type IconName } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { computed } from 'vue';
 
 import AgentAvatar from '@/features/agents/components/AgentAvatar.vue';

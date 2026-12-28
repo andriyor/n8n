@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { isPromotionGitHostType } from '@n8n/api-types';
-import { N8nAlertDialog, N8nCallout } from '@n8n/design-system';
+import N8nAlertDialog from '@n8n/design-system/components/N8nAlertDialog/AlertDialog.vue';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
 import { useI18n } from '@n8n/i18n';
 import { ResponseError } from '@n8n/rest-api-client';
 import { useRootStore } from '@n8n/stores/useRootStore';

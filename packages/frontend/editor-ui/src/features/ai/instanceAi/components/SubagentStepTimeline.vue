@@ -1,10 +1,8 @@
 <script lang="ts" setup>
-import {
-	N8nButton,
-	N8nIcon,
-	N8nAnimatedCollapsibleContent as AnimatedCollapsibleContent,
-	N8nAiActivityStepResultSection,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import AnimatedCollapsibleContent from '@n8n/design-system/components/N8nAnimatedCollapsibleContent/AnimatedCollapsibleContent.vue';
+import N8nAiActivityStepResultSection from '@n8n/design-system/components/N8nAiActivityStepResultSection/AiActivityStepResultSection.vue';
 import type {
 	InstanceAiAgentNode,
 	InstanceAiTimelineEntry,

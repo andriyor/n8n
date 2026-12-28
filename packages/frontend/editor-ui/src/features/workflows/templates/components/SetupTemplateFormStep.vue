@@ -13,7 +13,7 @@ import type { TemplateCredentialKey } from '../utils/templateTransforms';
 import { I18nT } from 'vue-i18n';
 import type { SetupCredentialsModalSource } from './SetupWorkflowCredentialsModal.vue';
 
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 // Props
 const props = withDefaults(
 	defineProps<{

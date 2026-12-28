@@ -2,7 +2,7 @@
 import { computed, nextTick, onMounted, ref, watch } from 'vue';
 import { vElementSize } from '@vueuse/components';
 import type { AgentChatResumeDto, AgentJsonConfig, AgentThreadMemoryDto } from '@n8n/api-types';
-import { N8nRecycleScroller } from '@n8n/design-system';
+import N8nRecycleScroller from '@n8n/design-system/components/N8nRecycleScroller';
 import { useScrollEdges } from '@n8n/design-system/composables/useScrollEdges';
 import { useI18n } from '@n8n/i18n';
 import SessionTimelineRow from './SessionTimelineRow.vue';

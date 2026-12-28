@@ -1,7 +1,10 @@
 <script setup lang="ts">
 import type { DateValue } from '@internationalized/date';
 import { getLocalTimeZone, parseDate } from '@internationalized/date';
-import { N8nAlert, N8nButton, N8nIcon, N8nText } from '@n8n/design-system';
+import N8nAlert from '@n8n/design-system/components/N8nAlert/Alert.vue';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref } from 'vue';
 

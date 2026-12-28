@@ -3,7 +3,7 @@ import type {
 	AgentBackgroundJobSignal,
 	AgentWakeupTimerDto,
 } from '@n8n/api-types';
-import type { BadgeVariant } from '@n8n/design-system';
+import type { BadgeVariant } from '@n8n/design-system/components/N8nBadge/Badge.type';
 import type { ThinkingSegment } from '@/features/ai/shared/agentsChat/types';
 
 export type EventKind =

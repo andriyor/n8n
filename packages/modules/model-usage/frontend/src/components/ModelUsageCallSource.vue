@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { ModelUsageCallItem } from '@n8n/api-types';
-import { N8nLink, N8nText } from '@n8n/design-system';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { AGENT_BUILDER_VIEW, AGENT_SESSION_DETAIL_VIEW } from '@n8n/frontend-constants/agents';
 import { ASSISTANT_AGENT_ID, SELF_HEALING_AGENT_ID } from '@n8n/frontend-constants/instance-ai';
 import { VIEWS } from '@n8n/frontend-constants/views';

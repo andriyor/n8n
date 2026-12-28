@@ -3,7 +3,7 @@ import { ref } from 'vue';
 import { createPinia } from 'pinia';
 import { waitFor } from '@testing-library/vue';
 import { onClickOutside } from '@vueuse/core';
-import { OVERLAY_LAYER_SELECTOR } from '@n8n/design-system';
+import { OVERLAY_LAYER_SELECTOR } from '@n8n/design-system/constants';
 import { createComponentRenderer } from '@/__tests__/render';
 import { EmbeddedCanvasElementKey } from '@/app/constants/injectionKeys';
 import NodeCreator from './NodeCreator.vue';

@@ -5,7 +5,7 @@ import { useRouter } from 'vue-router';
 import AuthView from './AuthView.vue';
 
 import { useI18n } from '@n8n/i18n';
-import { createPasswordRules } from '@n8n/design-system';
+import { createPasswordRules } from '@n8n/design-system/components/N8nFormInput/validators';
 import { useToast } from '@n8n/composables/useToast';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import { useUsersStore } from '@n8n/stores/users.store';

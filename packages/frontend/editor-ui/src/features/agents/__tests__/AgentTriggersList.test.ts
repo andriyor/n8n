@@ -4,7 +4,7 @@ import type {
 	AgentJsonTaskConfig,
 	AgentTaskDto,
 } from '@n8n/api-types';
-import { N8nHoverCard } from '@n8n/design-system';
+import N8nHoverCard from '@n8n/design-system/components/N8nHoverCard';
 import { enableAutoUnmount, flushPromises, mount } from '@vue/test-utils';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 

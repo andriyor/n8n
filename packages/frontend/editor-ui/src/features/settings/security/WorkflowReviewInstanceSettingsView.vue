@@ -3,17 +3,15 @@ import { computed, onMounted, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import { useDebounceFn } from '@vueuse/core';
 import type { WorkflowReviewInstanceSettingsProject } from '@n8n/api-types';
-import {
-	N8nIcon,
-	N8nInput,
-	N8nInputLabel,
-	N8nNotice,
-	N8nSelect2,
-	N8nSettingsLayout,
-	N8nSettingsPageHeader,
-	N8nText,
-} from '@n8n/design-system';
-import type { SelectOptionBase } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import type { SelectOptionBase } from '@n8n/design-system/v2/components/Select/Select.types';
 import type { TableOptions } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
 import { useToast } from '@n8n/composables/useToast';

@@ -1,12 +1,10 @@
 <script lang="ts" setup>
-import {
-	N8nAvatar,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogDescription,
-	N8nLink,
-	N8nText,
-} from '@n8n/design-system';
+import N8nAvatar from '@n8n/design-system/components/N8nAvatar';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogDescription from '@n8n/design-system/components/N8nDialog/DialogDescription.vue';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';

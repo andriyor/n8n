@@ -4,11 +4,9 @@ import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import type { ITelemetryTrackProperties } from 'n8n-workflow';
 import ChatInputBase from '@/features/ai/shared/components/ChatInputBase.vue';
 import AttachmentPreview from './AttachmentPreview.vue';
-import {
-	N8nAttachment,
-	N8nAttachmentGroup,
-	type N8nChatInputTokenOptions,
-} from '@n8n/design-system';
+import N8nAttachment from '@n8n/design-system/components/N8nAttachments/Attachment/Attachment.vue';
+import N8nAttachmentGroup from '@n8n/design-system/components/N8nAttachments/AttachmentGroup/AttachmentGroup.vue';
+import { type N8nChatInputTokenOptions } from '@n8n/design-system/components/N8nChatInput/chatInputTokens';
 import { useAttachmentPreviews } from '@/features/ai/shared/composables/useAttachmentPreviews';
 import InstanceAiPromptSuggestions from './InstanceAiPromptSuggestions.vue';
 import InstanceAiInputMenu from './InstanceAiInputMenu.vue';

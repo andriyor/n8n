@@ -1,6 +1,7 @@
 <script lang="ts" setup>
 import { useI18n } from '@n8n/i18n';
-import { N8nEmptyState, N8nInfoTip } from '@n8n/design-system';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
 import { useBasePageRedirectionHelper } from '@n8n/stores/composables/useBasePageRedirectionHelper';
 
 const i18n = useI18n();

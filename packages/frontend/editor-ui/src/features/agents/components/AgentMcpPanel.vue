@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { N8nItem, N8nSwitch } from '@n8n/design-system';
+import N8nItem from '@n8n/design-system/components/N8nItem/Item.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
 import { useI18n } from '@n8n/i18n';
 import shared from '../styles/agent-panel.module.scss';
 

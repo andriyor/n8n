@@ -16,7 +16,7 @@ import { useExpressionResolveCtx } from '@/features/workflows/canvas/experimenta
 import { useTelemetryContext } from '@/app/composables/useTelemetryContext';
 import { injectWorkflowDocumentStore } from '@/app/stores/workflowDocument.store';
 
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 const { nodeId, isReadOnly } = defineProps<{
 	nodeId: string;
 	isReadOnly?: boolean;

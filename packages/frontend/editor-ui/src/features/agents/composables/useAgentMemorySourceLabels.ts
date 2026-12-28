@@ -1,5 +1,5 @@
 import type { AgentMemoryEntrySourceKind, AgentMemoryFilterSource } from '@n8n/api-types';
-import { updatedIconSet, type IconName } from '@n8n/design-system';
+import { updatedIconSet, type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 
 import { useAgentIntegrationsCatalog } from './useAgentIntegrationsCatalog';

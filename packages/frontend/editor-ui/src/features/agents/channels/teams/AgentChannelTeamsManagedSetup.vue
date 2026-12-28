@@ -5,17 +5,15 @@ import {
 	type TeamsManagedSetupState,
 } from '@n8n/api-types';
 import { ResponseError } from '@n8n/rest-api-client';
-import {
-	N8nActionDropdown,
-	N8nButton,
-	N8nCallout,
-	N8nIcon,
-	N8nIconButton,
-	N8nInputLabel,
-	N8nLink,
-	N8nStepper,
-	N8nText,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nStepper from '@n8n/design-system/components/N8nStepper/Stepper.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nOption, N8nSelect } from '@n8n/design-system/legacy';
 import { useClipboard } from '@n8n/composables/useClipboard';
 import { getErrorMessage } from '@n8n/utils/errors/get-error-message';

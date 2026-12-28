@@ -1,24 +1,21 @@
 <script setup lang="ts">
 import type { SaveSelfHealingConfigurationDto } from '@n8n/api-types';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nButton,
-	N8nAvatar,
-	N8nCombobox,
-	N8nIcon,
-	N8nIconButton,
-	N8nSegmentControl,
-	N8nText,
-	N8nSettingsLayout,
-	N8nSettingsPageHeader,
-	N8nSettingsRow,
-	N8nSettingsRowGroup,
-	N8nSettingsSection,
-	N8nSwitch,
-	type ComboboxItem,
-	type ComboboxValue,
-	type SegmentOption,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nAvatar from '@n8n/design-system/components/N8nAvatar';
+import N8nCombobox from '@n8n/design-system/v2/components/Combobox/Combobox.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSettingsSection from '@n8n/design-system/components/N8nSettingsSection/SettingsSection.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import { type ComboboxItem, type ComboboxValue } from '@n8n/design-system/v2/components/Combobox/Combobox.types';
+import { type SegmentOption } from '@n8n/design-system/components/N8nSegmentControl/SegmentControl.types';
 import { N8nLoading, useMessage } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
 import {

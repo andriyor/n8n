@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
-import { N8nLink, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { type INodeProperties, NodeHelpers } from 'n8n-workflow';
 
 import NodeCredentials from '@/features/credentials/components/NodeCredentials.vue';

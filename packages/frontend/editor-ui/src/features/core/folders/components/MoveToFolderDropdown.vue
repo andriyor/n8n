@@ -5,7 +5,8 @@ import { useFoldersStore } from '../folders.store';
 import { computed, ref, useTemplateRef, watch } from 'vue';
 import type { FolderResourceType } from '@n8n/api-types';
 
-import { N8nIcon, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nLoading, N8nOption, N8nSelect } from '@n8n/design-system/legacy';
 /**
  * This component is used to select a folder within a project.

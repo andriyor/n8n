@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { i18n } from '@n8n/i18n';
 
-import { N8nIcon, N8nLink, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 export interface Props {
 	packageName: string;
 }

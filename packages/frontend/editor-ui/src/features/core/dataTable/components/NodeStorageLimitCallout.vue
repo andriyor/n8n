@@ -5,7 +5,7 @@ import { injectNDVStore } from '@/features/ndv/shared/ndv.store';
 import { DATA_TABLE_NODES } from '@/app/constants';
 import { useDataTableStore } from '@/features/core/dataTable/dataTable.store';
 
-import { N8nCallout } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
 const i18n = useI18n();
 const nvdStore = injectNDVStore();
 const dataTableStore = useDataTableStore();

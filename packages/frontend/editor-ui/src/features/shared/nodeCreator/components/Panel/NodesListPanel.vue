@@ -30,7 +30,8 @@ import { useUsersStore } from '@n8n/stores/users.store';
 import { useUIStore } from '@/app/stores/ui.store';
 import { injectWorkflowDocumentStore } from '@/app/stores/workflowDocument.store';
 
-import { N8nIcon, N8nNotice } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
 const i18n = useI18n();
 const { callDebounced, debounce } = useDebounce();
 

@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { computed, onMounted, toRef, useTemplateRef, watch } from 'vue';
-import type { UserAction } from '@n8n/design-system';
-import { N8nTabs, N8nIconButton, N8nTooltip } from '@n8n/design-system';
+import type { UserAction } from '@n8n/design-system/types/user';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import type { IUser } from 'n8n-workflow';
 import { useI18n } from '@n8n/i18n';
 import { useAgentVersionHistory } from '../../composables/useAgentVersionHistory';

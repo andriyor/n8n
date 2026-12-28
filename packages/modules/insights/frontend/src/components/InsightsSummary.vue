@@ -2,7 +2,8 @@
 import type { DateValue } from '@internationalized/date';
 import type { InsightsSummary } from '@n8n/api-types';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
-import { N8nIcon, N8nTooltip } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { useI18n } from '@n8n/i18n';
 import { smartDecimal } from '@n8n/utils/number/smart-decimal';

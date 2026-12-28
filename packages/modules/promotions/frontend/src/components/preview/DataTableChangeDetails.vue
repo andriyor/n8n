@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { PromotionDataTableChange } from '@n8n/api-types';
-import { N8nIcon, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { I18nT } from 'vue-i18n';
 

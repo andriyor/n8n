@@ -11,14 +11,12 @@ import {
 	EnterpriseEditionFeature,
 } from '@/app/constants';
 import { VIEWS } from '@n8n/frontend-constants/views';
-import {
-	type ActionDropdownItem,
-	N8nActionDropdown,
-	N8nButton,
-	N8nIconButton,
-	N8nSpinner,
-	N8nTooltip,
-} from '@n8n/design-system';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { type BaseTextKey } from '@n8n/i18n';
 // Experiment cleanup (169_clarify_publishing): restore `useI18n` from '@n8n/i18n' and `const i18n = useI18n();`
 import { useClarifyPublishingI18n } from '@/experiments/clarifyPublishing/composables/useClarifyPublishingI18n';

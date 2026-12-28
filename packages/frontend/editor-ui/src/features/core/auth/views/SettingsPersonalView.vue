@@ -29,22 +29,20 @@ import { confirmPasswordEventBus, promptMfaCodeBus } from '../auth.eventBus';
 import { useSSOStore } from '@/features/settings/sso/sso.store';
 import SavedLoginsSettingsSection from '@/features/ai/instanceAi/components/SavedLoginsSettingsSection.vue';
 
-import type { SelectOptionBase, SelectValue } from '@n8n/design-system';
-import {
-	N8nAvatar,
-	N8nButton,
-	N8nExternalLink,
-	N8nInput,
-	N8nNotice,
-	N8nSelect2,
-	N8nSettingsLayout,
-	N8nSettingsPageHeader,
-	N8nSettingsRow,
-	N8nSettingsRowGroup,
-	N8nSettingsSection,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import type { SelectOptionBase, SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
+import N8nAvatar from '@n8n/design-system/components/N8nAvatar';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nExternalLink from '@n8n/design-system/components/N8nExternalLink';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSettingsSection from '@n8n/design-system/components/N8nSettingsSection/SettingsSection.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 
 type ProfileField = 'firstName' | 'lastName' | 'email';
 

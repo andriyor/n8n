@@ -7,11 +7,9 @@ import {
 	type ChatModelsResponse,
 	type ChatProviderSettingsDto,
 } from '@n8n/api-types';
-import type {
-	AiModelSelectorMenuItemData,
-	DropdownMenuItemProps,
-	IconOrEmoji,
-} from '@n8n/design-system';
+import type { AiModelSelectorMenuItemData } from '@n8n/design-system/components/N8nAiModelSelectorDropdown/AiModelSelectorDropdown.types';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import type { IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 import type { I18nClass } from '@n8n/i18n';
 import {
 	createFakeAgent,

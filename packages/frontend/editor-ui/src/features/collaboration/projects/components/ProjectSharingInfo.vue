@@ -2,7 +2,8 @@
 import { computed } from 'vue';
 import type { ProjectListItem, ProjectSharingData } from '../projects.types';
 import { splitName } from '../projects.utils';
-import { isIconOrEmoji, N8nAvatar, type IconOrEmoji } from '@n8n/design-system';
+import { isIconOrEmoji, type IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
+import N8nAvatar from '@n8n/design-system/components/N8nAvatar';
 import ProjectIcon from './ProjectIcon.vue';
 import { useI18n } from '@n8n/i18n';
 type Props = {

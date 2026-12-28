@@ -1,15 +1,13 @@
 <script setup lang="ts">
 import { Comment, Fragment, computed, inject, isVNode, ref, watch } from 'vue';
-import {
-	N8nButton,
-	N8nCallout,
-	N8nChatMessage,
-	N8nIcon,
-	N8nIconButton,
-	N8nLink,
-	N8nSpinner,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nChatMessage from '@n8n/design-system/components/N8nChatMessage/ChatMessage.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { APPROVAL_TOOL_NAME, N8N_CHAT_ACTION_TOOL_NAME } from '@n8n/api-types';
 import { isAwaitingCard } from '@/features/ai/shared/agentsChat/n8nChatInteraction';
 import { useI18n } from '@n8n/i18n';

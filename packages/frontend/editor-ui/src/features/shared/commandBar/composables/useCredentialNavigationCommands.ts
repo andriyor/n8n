@@ -1,6 +1,6 @@
 import { computed, type Ref } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
-import { N8nIcon } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { getResourcePermissions } from '@n8n/permissions';

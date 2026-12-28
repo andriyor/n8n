@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { useId } from 'vue';
-import { N8nButton, N8nIcon } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import ClaudeLogo from './ClaudeLogo.vue';
 withDefaults(
 	defineProps<{

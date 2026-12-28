@@ -1,13 +1,11 @@
 <script setup lang="ts">
 import { KNOWLEDGE_FILE_CONTENT_MAX_BYTES, type KnowledgeFileContentDto } from '@n8n/api-types';
-import {
-	N8nButton,
-	N8nCallout,
-	N8nIcon,
-	N8nLoading2,
-	N8nText,
-	N8nVisuallyHidden,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLoading2 from '@n8n/design-system/v2/components/Loading/Loading.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nVisuallyHidden from '@n8n/design-system/components/N8nVisuallyHidden/VisuallyHidden.vue';
 import { useI18n } from '@n8n/i18n';
 import { formatMbOrGb } from '@n8n/utils/number/bytes';
 import { computed, ref, watch } from 'vue';

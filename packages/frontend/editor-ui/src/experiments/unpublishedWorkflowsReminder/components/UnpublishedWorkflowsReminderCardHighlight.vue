@@ -4,7 +4,7 @@
  * Wraps a workflow card. When the unpublished workflows reminder modal showed the workflow, a
  * subtle strip above the card gives its status and the same action as the modal.
  */
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { defineAsyncComponent } from 'vue';
 

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { N8nAiActivityStepGroup } from '@n8n/design-system';
+import N8nAiActivityStepGroup from '@n8n/design-system/components/N8nAiActivityStepGroup/AiActivityStepGroup.vue';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 import { formatThinkingDuration } from './useThinkingLabel';

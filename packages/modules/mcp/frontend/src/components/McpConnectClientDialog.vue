@@ -2,22 +2,21 @@
 import { computed, ref } from 'vue';
 import { useI18n } from '@n8n/i18n';
 import type { BaseTextKey } from '@n8n/i18n';
-import {
-	N8nButton,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogDescription,
-	N8nDialogHeader,
-	N8nDialogTitle,
-	N8nDropdownMenu,
-	N8nIcon,
-	N8nLink,
-	N8nItem,
-	N8nItemGroup,
-	N8nTabs,
-	N8nText,
-} from '@n8n/design-system';
-import type { DropdownMenuItemProps, TabOptions } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogDescription from '@n8n/design-system/components/N8nDialog/DialogDescription.vue';
+import N8nDialogHeader from '@n8n/design-system/components/N8nDialog/DialogHeader.vue';
+import N8nDialogTitle from '@n8n/design-system/components/N8nDialog/DialogTitle.vue';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nItem from '@n8n/design-system/components/N8nItem/Item.vue';
+import N8nItemGroup from '@n8n/design-system/components/N8nItem/ItemGroup.vue';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import type { TabOptions } from '@n8n/design-system/types/tabs';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { capabilities, capabilityRegistry } from '@n8n/frontend-module-sdk';
 import { VIEWS } from '@n8n/frontend-constants/views';

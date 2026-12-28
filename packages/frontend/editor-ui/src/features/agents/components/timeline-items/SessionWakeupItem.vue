@@ -2,14 +2,12 @@
 import { formatTimelineTime } from '@/features/agents/utils/timeline-time';
 import { formatWakeTimestamp } from '@/features/agents/utils/relative-time';
 import { AGENT_SESSION_DETAIL_VIEW } from '@/features/agents/constants';
-import {
-	N8nAiActivityStepButton,
-	N8nAiActivityStepChevron,
-	N8nAiActivityStepResultSection,
-	N8nAnimatedCollapsibleContent,
-	N8nLink,
-	N8nText,
-} from '@n8n/design-system';
+import N8nAiActivityStepButton from '@n8n/design-system/components/N8nAiActivityStepButton/AiActivityStepButton.vue';
+import N8nAiActivityStepChevron from '@n8n/design-system/components/N8nAiActivityStepChevron/AiActivityStepChevron.vue';
+import N8nAiActivityStepResultSection from '@n8n/design-system/components/N8nAiActivityStepResultSection/AiActivityStepResultSection.vue';
+import N8nAnimatedCollapsibleContent from '@n8n/design-system/components/N8nAnimatedCollapsibleContent/AnimatedCollapsibleContent.vue';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { CollapsibleRoot, CollapsibleTrigger } from 'reka-ui';
 import { computed } from 'vue';

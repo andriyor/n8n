@@ -5,7 +5,8 @@ import { type INodeTypeDescription } from 'n8n-workflow';
 import { useI18n } from '@n8n/i18n';
 import { SCHEMA_PREVIEW_DOCS_URL } from '@/app/constants';
 
-import { N8nIcon, N8nLink } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
 import { I18nT } from 'vue-i18n';
 const props = defineProps<{
 	title: string;

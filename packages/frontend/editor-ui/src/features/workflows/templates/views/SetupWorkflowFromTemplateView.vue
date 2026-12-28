@@ -8,7 +8,10 @@ import TemplatesView from '@/features/workflows/templates/views/TemplatesView.vu
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { useI18n } from '@n8n/i18n';
 
-import { N8nButton, N8nText, N8nLink, N8nTooltip } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { N8nLoading } from '@n8n/design-system/legacy';
 // Store
 const setupTemplateStore = useSetupTemplateStore();

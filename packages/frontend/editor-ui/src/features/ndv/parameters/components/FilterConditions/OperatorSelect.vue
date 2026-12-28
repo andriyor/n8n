@@ -7,8 +7,9 @@ import { getFilterOperator } from './utils';
 import type { FilterOperatorType } from 'n8n-workflow';
 import { Primitive } from 'reka-ui';
 
-import { N8nIcon } from '@n8n/design-system';
-import { N8nDropdownMenu, type DropdownMenuItemProps } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 
 interface Props {
 	selected: string;

@@ -1,5 +1,6 @@
 import type { McpServerListItem, McpServerToolKind, McpServerToolResponse } from '@n8n/api-types';
-import type { DropdownMenuItemProps, IconName } from '@n8n/design-system';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { AGENT_BUILDER_VIEW } from '@n8n/frontend-constants/agents';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';

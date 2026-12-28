@@ -6,7 +6,9 @@ import { useBuilderStore } from '../../builder.store';
 import { useChatPanelStore } from '../../chatPanel.store';
 import { computed } from 'vue';
 
-import { N8nAskAssistantButton, N8nAssistantAvatar, N8nTooltip } from '@n8n/design-system';
+import N8nAskAssistantButton from '@n8n/design-system/components/AskAssistantButton';
+import N8nAssistantAvatar from '@n8n/design-system/components/AskAssistantAvatar';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import { useWorkflowId } from '@/app/composables/useWorkflowId';
 import { useEditorContext } from '@/app/composables/useEditorContext';

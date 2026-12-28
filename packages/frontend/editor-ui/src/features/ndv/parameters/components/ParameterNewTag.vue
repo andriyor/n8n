@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { inject } from 'vue';
-import { N8nBadge } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
 import { useI18n } from '@n8n/i18n';
 import { NodeVersionNewParameterKey } from '@/app/constants';
 

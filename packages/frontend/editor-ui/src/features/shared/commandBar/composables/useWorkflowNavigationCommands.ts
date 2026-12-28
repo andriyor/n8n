@@ -1,6 +1,7 @@
 import { computed, type Ref } from 'vue';
 import { useRouter, useRoute } from 'vue-router';
-import { N8nIcon, isIconOrEmoji, type IconOrEmoji } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import { isIconOrEmoji, type IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 import { useI18n } from '@n8n/i18n';
 import { getResourcePermissions } from '@n8n/permissions';
 import { ProjectTypes } from '@/features/collaboration/projects/projects.types';

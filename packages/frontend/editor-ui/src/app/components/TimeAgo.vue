@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { N8nTimeAgo } from '@n8n/design-system';
+import N8nTimeAgo from '@n8n/design-system/components/N8nTimeAgo';
 import { useRootStore } from '@n8n/stores/useRootStore';
 
 type Props = {

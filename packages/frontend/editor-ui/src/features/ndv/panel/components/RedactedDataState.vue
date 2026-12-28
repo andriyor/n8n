@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { useI18n } from '@n8n/i18n';
-import { N8nButton, N8nIcon, N8nLink } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
 import NDVEmptyState from './NDVEmptyState.vue';
 import { I18nT } from 'vue-i18n';
 import { EXECUTION_DATA_REDACTION_DOCS_URL } from '@/app/constants';

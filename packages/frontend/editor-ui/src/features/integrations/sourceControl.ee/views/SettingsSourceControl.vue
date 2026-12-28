@@ -16,23 +16,21 @@ import {
 } from '../sourceControl.constants';
 import type { SshKeyTypes, SourceControlPreferences } from '../sourceControl.types';
 import type { TupleToUnion } from '@/app/utils/typeHelpers';
-import type { Rule, RuleGroup } from '@n8n/design-system';
+import type { Rule, RuleGroup } from '@n8n/design-system/types/form';
 import { useI18n } from '@n8n/i18n';
-import type { Validatable } from '@n8n/design-system';
+import type { Validatable } from '@n8n/design-system/types/form';
 import { computed, onMounted, reactive, ref, watch } from 'vue';
 import { I18nT } from 'vue-i18n';
 
-import {
-	N8nEmptyState,
-	N8nButton,
-	N8nCallout,
-	N8nCheckbox,
-	N8nExternalLink,
-	N8nFormInput,
-	N8nNotice,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nExternalLink from '@n8n/design-system/components/N8nExternalLink';
+import N8nFormInput from '@n8n/design-system/components/N8nFormInput';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { N8nColorPicker } from '@n8n/design-system/legacy';
 const locale = useI18n();
 const sourceControlStore = useSourceControlStore();

@@ -23,18 +23,16 @@ import { dropInExpressionEditor } from '@/features/shared/editors/plugins/codemi
 
 import { useThrottleFn } from '@vueuse/core';
 
-import {
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogHeader,
-	N8nDialogTitle,
-	N8nIcon,
-	N8nInput,
-	N8nSegmentControl,
-	N8nResizeWrapper,
-	N8nText,
-	type ResizeData,
-} from '@n8n/design-system';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogHeader from '@n8n/design-system/components/N8nDialog/DialogHeader.vue';
+import N8nDialogTitle from '@n8n/design-system/components/N8nDialog/DialogTitle.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nResizeWrapper from '@n8n/design-system/components/N8nResizeWrapper';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type ResizeData } from '@n8n/design-system/types/resize';
 import { injectWorkflowDocumentStore } from '@/app/stores/workflowDocument.store';
 
 defineOptions({ inheritAttrs: false });

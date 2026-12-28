@@ -21,7 +21,9 @@ import { useTemplateRestrictedNodeTypes } from '../composables/useTemplateRestri
 import { useProjectsStore } from '@/features/collaboration/projects/projects.store';
 import { RestrictedTemplateNodesCallout } from '@n8n/frontend-module-type-availability-policies';
 
-import { N8nButton, N8nMarkdown, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nMarkdown from '@n8n/design-system/components/N8nMarkdown';
+import N8nText from '@n8n/design-system/components/N8nText';
 import type { IWorkflowTemplate } from '@n8n/rest-api-client';
 
 const externalHooks = useExternalHooks();

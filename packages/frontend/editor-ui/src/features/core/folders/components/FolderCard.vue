@@ -7,13 +7,17 @@ import { useRoute, useRouter } from 'vue-router';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import type { FolderResource } from '@/Interface';
 import { ResourceType } from '@/features/collaboration/projects/projects.utils';
-import type { PathItem } from '@n8n/design-system';
+import type { PathItem } from '@n8n/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
 import { useFoldersStore } from '../folders.store';
 import FolderCardActions, { type FolderCardAction } from './FolderCardActions.vue';
 import FolderCardSubtitle from './FolderCardSubtitle.vue';
 import ProjectCardBadge from '@/features/collaboration/projects/components/ProjectCardBadge.vue';
 
-import { N8nBadge, N8nBreadcrumbs, N8nCard, N8nText, N8nIcon } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nBreadcrumbs from '@n8n/design-system/components/N8nBreadcrumbs';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 
 type Props = {
 	data: FolderResource;

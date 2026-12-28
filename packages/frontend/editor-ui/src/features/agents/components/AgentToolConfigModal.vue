@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { N8nButton, N8nIcon } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { useTypeAvailability } from '@n8n/frontend-module-type-availability-policies';
 import { useI18n } from '@n8n/i18n';
 import { computed, provide, ref } from 'vue';

@@ -3,7 +3,7 @@ import type { AppResponse } from '@n8n/api-types';
 import { getDebounceTime, useDebounce } from '@n8n/composables/useDebounce';
 import { useLatestFetch } from '@n8n/composables/useLatestFetch';
 import { useToast } from '@n8n/composables/useToast';
-import { N8nEmptyState } from '@n8n/design-system';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
 import { DEBOUNCE_TIME } from '@n8n/frontend-constants/durations';
 import { capabilities, capabilityRegistry, componentRegistry } from '@n8n/frontend-module-sdk';
 import { useI18n } from '@n8n/i18n';

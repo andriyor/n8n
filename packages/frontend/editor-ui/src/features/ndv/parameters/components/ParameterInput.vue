@@ -40,7 +40,7 @@ import {
 	resolveRelativePath,
 } from 'n8n-workflow';
 
-import type { IconOrEmoji as DesignSystemIconOrEmoji } from '@n8n/design-system';
+import type { IconOrEmoji as DesignSystemIconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 
 import type { CodeNodeLanguageOption } from '@/features/shared/editors/components/CodeNodeEditor/CodeNodeEditor.vue';
 import CodeNodeEditor from '@/features/shared/editors/components/CodeNodeEditor/CodeNodeEditor.vue';
@@ -119,15 +119,13 @@ import { getParameterDisplayableOptions } from '@/app/utils/nodes/nodeTransforms
 import { useBuilderStore } from '@/features/ai/assistant/builder.store';
 
 import { ElColorPicker, ElDatePicker } from 'element-plus';
-import {
-	N8nDialog,
-	N8nDialogBody,
-	N8nIcon,
-	N8nIconPicker,
-	N8nInput,
-	N8nInputNumber,
-	N8nSwitch,
-} from '@n8n/design-system';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconPicker from '@n8n/design-system/components/N8nIconPicker';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputNumber from '@n8n/design-system/components/N8nInputNumber';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
 import { N8nOption, N8nSelect } from '@n8n/design-system/legacy';
 import { useCollectionOverhaul } from '@/app/composables/useCollectionOverhaul';
 import { injectWorkflowDocumentStore } from '@/app/stores/workflowDocument.store';

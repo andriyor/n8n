@@ -9,7 +9,12 @@
  * run, and nothing here grades an answer automatically.
  */
 import { computed } from 'vue';
-import { N8nBadge, N8nButton, N8nIcon, N8nInput, N8nSpinner, N8nText } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 
 import type { AgentEvalResultRecord, AgentEvalVote } from '../agentEvals.types';

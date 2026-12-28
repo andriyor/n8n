@@ -8,7 +8,7 @@ import { VIEWS } from '@n8n/frontend-constants/views';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import { useUsersStore } from '@n8n/stores/users.store';
 import { useI18n } from '@n8n/i18n';
-import { createPasswordRules } from '@n8n/design-system';
+import { createPasswordRules } from '@n8n/design-system/components/N8nFormInput/validators';
 import { useRoute, useRouter } from 'vue-router';
 
 const usersStore = useUsersStore();

@@ -1,11 +1,9 @@
 <script setup lang="ts" generic="T extends string">
-import {
-	N8nDropdownMenu,
-	N8nIconButton,
-	N8nTooltip,
-	type DropdownMenuItemProps,
-	type IconName,
-} from '@n8n/design-system';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { computed } from 'vue';
 
 defineOptions({ inheritAttrs: false });

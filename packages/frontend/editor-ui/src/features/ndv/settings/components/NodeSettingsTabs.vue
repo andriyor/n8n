@@ -11,7 +11,10 @@ import { useNodeDocsUrl } from '@/app/composables/useNodeDocsUrl';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import type { NodeSettingsTab } from '@/app/types/nodeSettings';
 import { useI18n } from '@n8n/i18n';
-import { N8nIcon, N8nLink, N8nTabs, N8nTooltip } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { injectWorkflowDocumentStore } from '@/app/stores/workflowDocument.store';
 
 type Props = {

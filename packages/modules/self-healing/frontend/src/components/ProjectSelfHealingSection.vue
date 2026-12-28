@@ -1,18 +1,16 @@
 <script setup lang="ts">
 import type { SelfHealingConfigurationDto } from '@n8n/api-types';
-import {
-	N8nActionDropdown,
-	N8nAvatar,
-	N8nButton,
-	N8nEmptyState,
-	N8nEnterpriseReadinessBadge,
-	N8nIconButton,
-	N8nPreviewBadge,
-	N8nSwitch,
-	N8nText,
-	N8nTimeAgo,
-	type ActionDropdownItem,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nAvatar from '@n8n/design-system/components/N8nAvatar';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nEnterpriseReadinessBadge from '@n8n/design-system/components/EnterpriseReadinessBadge/EnterpriseReadinessBadge.vue';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nPreviewBadge from '@n8n/design-system/components/PreviewBadge/PreviewBadge.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTimeAgo from '@n8n/design-system/components/N8nTimeAgo';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import {
 	N8nDataTableServer,
 	N8nLoading,

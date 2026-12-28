@@ -18,7 +18,8 @@ import RedactedDataState from '@/features/ndv/panel/components/RedactedDataState
 import { type SearchShortcut } from '@/features/workflows/canvas/canvas.types';
 import NDVEmptyState from '@/features/ndv/panel/components/NDVEmptyState.vue';
 
-import { N8nLink, N8nText } from '@n8n/design-system';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
 const {
 	title,
 	logEntry,

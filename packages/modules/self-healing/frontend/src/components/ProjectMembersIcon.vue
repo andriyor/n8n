@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { ProjectIcon } from '@n8n/api-types';
-import { N8nIcon } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 
 withDefaults(defineProps<{ icon?: ProjectIcon | null; size?: 'xsmall' | 'small' | 'medium' }>(), {
 	icon: null,

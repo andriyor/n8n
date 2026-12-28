@@ -31,7 +31,7 @@ import { VIEWS } from '@n8n/frontend-constants/views';
 import { useNDVStore } from '@/features/ndv/shared/ndv.store';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import LoadingView from '@/app/views/LoadingView.vue';
-import { N8nTooltipProvider } from '@n8n/design-system';
+import N8nTooltipProvider from '@n8n/design-system/components/N8nTooltip/TooltipProvider.vue';
 import { switchLocale } from '@/app/init/uiCatalog';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { computed, onMounted, provide, ref, shallowRef, watch } from 'vue';

@@ -16,7 +16,8 @@ import {
 	DropdownMenuTrigger,
 } from 'reka-ui';
 
-import { N8nIcon, N8nKeyboardShortcut } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nKeyboardShortcut from '@n8n/design-system/components/N8nKeyboardShortcut/N8nKeyboardShortcut.vue';
 
 // The menu is driven by `isOpen` instead of Reka's `ContextMenuRoot`. That
 // component only opens from a `contextmenu` event, so we used to re-dispatch

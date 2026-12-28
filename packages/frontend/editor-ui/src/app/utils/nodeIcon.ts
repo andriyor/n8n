@@ -13,7 +13,7 @@ import {
 	type WorkflowExpression,
 	isExpression,
 } from 'n8n-workflow';
-import { isNodeIcon } from '@n8n/design-system';
+import { isNodeIcon } from '@n8n/design-system/components/N8nIcon/icons';
 import { getThemedValue } from './nodeTypesUtils';
 
 type NodeIconSourceIcon = { type: 'icon'; name: string; color?: string };

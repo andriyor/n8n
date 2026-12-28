@@ -17,7 +17,8 @@ import { OnClickOutside } from '@vueuse/components';
 import { useI18n } from '@n8n/i18n';
 import { injectNDVStore } from '@/features/ndv/shared/ndv.store';
 
-import { N8nIconButton, N8nTooltip } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 interface Props {
 	rootNode: INodeUi;
 }

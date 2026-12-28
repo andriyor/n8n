@@ -3,7 +3,7 @@ import { useCredentialsStore } from '../credentials.store';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 
-import { N8nNotice } from '@n8n/design-system';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
 const credentialsStore = useCredentialsStore();
 const i18n = useI18n();
 

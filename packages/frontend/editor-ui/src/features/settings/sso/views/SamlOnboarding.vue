@@ -1,7 +1,7 @@
 <script lang="ts" setup>
 import { reactive, ref } from 'vue';
 import { useRouter } from 'vue-router';
-import type { IFormBoxConfig } from '@n8n/design-system';
+import type { IFormBoxConfig } from '@n8n/design-system/types/form';
 import AuthView from '@/features/core/auth/views/AuthView.vue';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { useI18n } from '@n8n/i18n';

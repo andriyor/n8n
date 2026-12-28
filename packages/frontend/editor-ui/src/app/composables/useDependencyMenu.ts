@@ -1,7 +1,8 @@
 import { useI18n } from '@n8n/i18n';
 import type { BaseTextKey } from '@n8n/i18n';
 import { useRouter } from 'vue-router';
-import type { DropdownMenuItemProps, IconName } from '@n8n/design-system';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import type { DependencyType, ResolvedDependency } from '@n8n/api-types';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { useUIStore } from '@/app/stores/ui.store';

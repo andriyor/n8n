@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { useArtifactLinks } from '@/features/ai/instanceAi/artifactLinks';
-import { N8nCodeBlock, N8nMarkdown } from '@n8n/design-system';
+import N8nCodeBlock from '@n8n/design-system/components/N8nCodeBlock/CodeBlock.vue';
+import N8nMarkdown from '@n8n/design-system/components/N8nMarkdown';
 import ChatResourceLink from './ChatResourceLink.vue';
 import { computed } from 'vue';
 import type { PluginSimple } from 'markdown-it';

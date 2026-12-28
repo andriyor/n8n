@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useMCPStore } from '../mcp.store';
 import { LOADING_INDICATOR_TIMEOUT } from '../mcp.constants';
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nSelect, N8nOption } from '@n8n/design-system/legacy';
 import { computed, onMounted, ref, useCssModule } from 'vue';
 import type { McpAgent } from '../mcp.types';

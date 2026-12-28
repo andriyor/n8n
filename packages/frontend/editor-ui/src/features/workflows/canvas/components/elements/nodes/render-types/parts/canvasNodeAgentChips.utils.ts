@@ -3,7 +3,7 @@ import {
 	type AgentCapabilitySummary,
 	type AgentCapabilityTool,
 } from '@n8n/api-types';
-import type { IconName } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { nodeNameToToolName } from 'n8n-workflow';
 import { formatToolNameForDisplay } from '@/features/agents/utils/toolDisplayName';
 import { MIN_GROUPED_TOOLS_PER_TYPE } from '@/features/agents/components/AgentCapabilitiesSection.utils';

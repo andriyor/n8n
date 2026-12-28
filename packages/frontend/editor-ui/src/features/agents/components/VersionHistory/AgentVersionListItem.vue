@@ -1,8 +1,12 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import type { AgentVersionListItemDto } from '@n8n/api-types';
-import type { ActionDropdownItem, UserAction } from '@n8n/design-system';
-import { N8nActionDropdown, N8nIconButton, N8nText, N8nTooltip } from '@n8n/design-system';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
+import type { UserAction } from '@n8n/design-system/types/user';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import type { IUser } from 'n8n-workflow';
 import { useI18n } from '@n8n/i18n';
 import AgentVersionStatusIndicator from './AgentVersionStatusIndicator.vue';

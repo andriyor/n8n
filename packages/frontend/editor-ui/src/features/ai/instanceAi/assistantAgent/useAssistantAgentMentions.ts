@@ -4,7 +4,7 @@ import {
 	type InstanceAiResourceAttachment,
 } from '@n8n/api-types';
 import { useToast } from '@n8n/composables/useToast';
-import type { ChatInputTokenQueryEnd } from '@n8n/design-system';
+import type { ChatInputTokenQueryEnd } from '@n8n/design-system/components/N8nChatInput/chatInputTokens';
 import { useI18n } from '@n8n/i18n';
 import { formatChatToken, type ChatToken } from '@n8n/utils/chat-tokens';
 import { computed, ref, watch, type MaybeRefOrGetter, type Ref } from 'vue';

@@ -15,7 +15,8 @@ import TypeSelect from './TypeSelect.vue';
 
 import { removeExpressionPrefix } from '@/app/utils/expressions';
 import { propertyNameFromExpression } from '@/app/utils/mappingUtils';
-import { N8nIconButton, N8nTooltip } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { typeFromExpression } from '../../utils/assignmentCollection.utils';
 import { injectWorkflowDocumentStore } from '@/app/stores/workflowDocument.store';
 import type { ParameterOptionsOverrides } from '@/features/ndv/shared/ndv.utils';

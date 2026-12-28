@@ -1,4 +1,4 @@
-import type { IconName } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import type { BuiltInDisplayMode } from '@n8n/frontend-module-sdk';
 
 // `satisfies` makes a new built-in mode without an icon a type error

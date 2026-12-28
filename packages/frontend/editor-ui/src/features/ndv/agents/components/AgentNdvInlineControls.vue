@@ -11,7 +11,9 @@
  * features — the builder banner above nudges users there.
  */
 import { computed, inject } from 'vue';
-import { N8nMarkdownEditor, N8nSectionHeader, N8nText } from '@n8n/design-system';
+import N8nMarkdownEditor from '@n8n/design-system/components/N8nMarkdownEditor/MarkdownEditor.vue';
+import N8nSectionHeader from '@n8n/design-system/components/N8nSectionHeader/SectionHeader.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 
 import AgentInfoPanel from '@/features/agents/components/AgentInfoPanel.vue';

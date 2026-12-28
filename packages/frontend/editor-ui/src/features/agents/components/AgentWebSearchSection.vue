@@ -1,16 +1,14 @@
 <script setup lang="ts">
 import { computed, onMounted, ref, watch } from 'vue';
-import {
-	N8nButton,
-	N8nDropdownMenu,
-	N8nInputNumber,
-	N8nSegmentControl,
-	N8nSwitch,
-	N8nIcon,
-	N8nItem,
-	N8nItemGroup,
-	type DropdownMenuItemProps,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nInputNumber from '@n8n/design-system/components/N8nInputNumber';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nItem from '@n8n/design-system/components/N8nItem/Item.vue';
+import N8nItemGroup from '@n8n/design-system/components/N8nItem/ItemGroup.vue';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { useToast } from '@n8n/composables/useToast';
 import { useI18n } from '@n8n/i18n';
 import { getResourcePermissions } from '@n8n/permissions';

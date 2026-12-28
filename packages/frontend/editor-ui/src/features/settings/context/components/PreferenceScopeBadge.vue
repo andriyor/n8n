@@ -1,8 +1,10 @@
 <script lang="ts" setup>
 import { computed } from 'vue';
 import { useI18n } from '@n8n/i18n';
-import { N8nBadge, N8nIcon, N8nText } from '@n8n/design-system';
-import type { IconOrEmoji } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import type { IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 import { useUsersStore } from '@n8n/stores/users.store';
 
 import { DEFAULT_PROJECT_ICON } from '@/features/collaboration/projects/projects.constants';

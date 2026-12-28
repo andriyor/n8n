@@ -1,5 +1,8 @@
 <script setup lang="ts">
-import { N8nIcon, N8nIconButton, N8nTag, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTag from '@n8n/design-system/components/N8nTag';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { i18n } from '@n8n/i18n';
 import ParameterIssues from '../ParameterIssues.vue';
 

@@ -3,7 +3,7 @@ import { computed } from 'vue';
 import { useI18n } from '@n8n/i18n';
 import type { BaseTextKey } from '@n8n/i18n';
 import type { MetricScale } from '@n8n/api-types';
-import { N8nCard } from '@n8n/design-system';
+import N8nCard from '@n8n/design-system/components/N8nCard';
 import type { TestCaseExecutionRecord } from '../../evaluation.api';
 import {
 	computeDurationMs,

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { KNOWLEDGE_COLLECTION_DESCRIPTION_MAX_LENGTH } from '@n8n/api-types';
-import { N8nInput, N8nText } from '@n8n/design-system';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { ref, useTemplateRef, watch } from 'vue';
 

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { useToast } from '@n8n/composables/useToast';
-import { N8nSettingsRowGroup, N8nSettingsSection } from '@n8n/design-system';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSettingsSection from '@n8n/design-system/components/N8nSettingsSection/SettingsSection.vue';
 import { useI18n } from '@n8n/i18n';
 import { onMounted } from 'vue';
 import { useRouter } from 'vue-router';

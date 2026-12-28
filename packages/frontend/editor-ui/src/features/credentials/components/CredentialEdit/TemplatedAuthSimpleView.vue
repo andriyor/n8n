@@ -14,15 +14,13 @@ import {
 	TEMPLATED_AUTH_REDACTED_VALUE,
 	type TemplatedAuthPlaceholderDef,
 } from '@/features/credentials/templatedAuth.utils';
-import {
-	N8nButton,
-	N8nIcon,
-	N8nInput,
-	N8nInputLabel,
-	N8nSegmentControl,
-	N8nSwitch,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import type { ICredentialDataDecryptedObject, INodeProperties } from 'n8n-workflow';
 import { CREDENTIAL_BLANKING_VALUE } from 'n8n-workflow';

@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import type { KeyboardShortcut } from '@/Interface';
-import type { N8nTooltipProps } from '@n8n/design-system';
+import type { N8nTooltipProps } from '@n8n/design-system/components/N8nTooltip/Tooltip.types';
 
-import { N8nKeyboardShortcut, N8nTooltip } from '@n8n/design-system';
+import N8nKeyboardShortcut from '@n8n/design-system/components/N8nKeyboardShortcut/N8nKeyboardShortcut.vue';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 interface Props {
 	label: string;
 	/** Put the tooltip trigger on the slotted control. */

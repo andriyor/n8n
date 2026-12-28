@@ -4,7 +4,11 @@ import AgentPersonalisationIcon from '@/features/agents/components/AgentPersonal
 import { getAgent } from '@/features/agents/composables/useAgentApi';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import type { AgentPersonalisation } from '@n8n/api-types';
-import { N8nBadge, N8nCard, N8nIcon, N8nText, type IconName } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { useI18n } from '@n8n/i18n';
 import { computed, inject, ref, watch } from 'vue';
 import { I18nT } from 'vue-i18n';

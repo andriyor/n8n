@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { N8nSwitch } from '@n8n/design-system';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
 import { useI18n } from '@n8n/i18n';
 import AgentFormSettingRow from './AgentFormSettingRow.vue';
 

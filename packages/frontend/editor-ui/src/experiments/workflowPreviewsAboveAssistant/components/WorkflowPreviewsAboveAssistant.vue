@@ -2,7 +2,8 @@
 <script lang="ts" setup>
 import { computed, ref } from 'vue';
 import { useElementSize } from '@vueuse/core';
-import { N8nButton, N8nIcon } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 
 import { WORKFLOW_PREVIEW_EXAMPLES } from '../examples';

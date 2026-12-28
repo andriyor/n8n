@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { N8nEmptyStateIconCards } from '@n8n/design-system';
+import N8nEmptyStateIconCards from '@n8n/design-system/components/N8nEmptyState/EmptyStateIconCards.vue';
 
 import { MCP_CLIENT_LOGO_CYCLE } from '../mcp.clients.catalog';
 </script>

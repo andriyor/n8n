@@ -1,6 +1,9 @@
 <script lang="ts" setup>
 import { computed, useId } from 'vue';
-import { N8nButton, N8nIconButton, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n } from '@n8n/i18n';
 import ConfirmationFooter from '../../components/ConfirmationFooter.vue';
 import { useWorkflowSetupContext } from '../composables/useWorkflowSetupContext';

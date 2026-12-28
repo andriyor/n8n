@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import type { PromotionDirection } from '@n8n/api-types';
-import { N8nSpinner, N8nBadge, N8nTooltip, type IconName } from '@n8n/design-system';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { capabilities, capabilityRegistry } from '@n8n/frontend-module-sdk';
 import { useI18n } from '@n8n/i18n';

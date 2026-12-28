@@ -1,6 +1,9 @@
 <script lang="ts" setup>
 import { computed } from 'vue';
-import { N8nDialog, N8nDialogBody, N8nDialogHeader, N8nDialogTitle } from '@n8n/design-system';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogHeader from '@n8n/design-system/components/N8nDialog/DialogHeader.vue';
+import N8nDialogTitle from '@n8n/design-system/components/N8nDialog/DialogTitle.vue';
 import { useI18n } from '@n8n/i18n';
 import { useUIStore } from '@/app/stores/ui.store';
 import BrowserUseSetupContent from './BrowserUseSetupContent.vue';

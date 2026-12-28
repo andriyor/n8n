@@ -5,7 +5,8 @@ import { useI18n } from '@n8n/i18n';
 import { useCanvasNode } from '../../../../composables/useCanvasNode';
 import type { CanvasNodeStickyNoteRender } from '../../../../canvas.types';
 
-import { N8nIcon, N8nPopover } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
 
 const emit = defineEmits<{
 	update: [color: number | string];

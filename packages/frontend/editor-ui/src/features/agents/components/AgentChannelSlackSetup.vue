@@ -1,13 +1,11 @@
 <script setup lang="ts">
 import { computed, shallowRef, watch } from 'vue';
-import {
-	N8nButton,
-	N8nCollapsiblePanel,
-	N8nIconButton,
-	N8nInput,
-	N8nStepper,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCollapsiblePanel from '@n8n/design-system/components/N8nCollapsiblePanel';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nStepper from '@n8n/design-system/components/N8nStepper/Stepper.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import AgentChannelSlackSetupSnapshots from './AgentChannelSlackSetupSnapshots.vue';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';

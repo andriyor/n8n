@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import { mount } from '@vue/test-utils';
-import { N8nDropdownMenu } from '@n8n/design-system';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
 import type { Component } from 'vue';
 import type { AgentHitlConfiguration, AgentToolGuardrailConfig } from '@n8n/api-types';
 import { TELEMETRY_EVENT } from '@n8n/telemetry';

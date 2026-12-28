@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { N8nBadge } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
 
 import type { AiGatewayBalancePillValue } from '@/app/utils/formatters/aiGatewayBalanceFormatter';
 

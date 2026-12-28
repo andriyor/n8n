@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import type { NodeTypeAvailabilityScope, TypeUsage } from '@n8n/api-types';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
-import { N8nAlertDialog, N8nText } from '@n8n/design-system';
+import N8nAlertDialog from '@n8n/design-system/components/N8nAlertDialog/AlertDialog.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { TELEMETRY_EVENT } from '@n8n/telemetry';
 import { computed } from 'vue';

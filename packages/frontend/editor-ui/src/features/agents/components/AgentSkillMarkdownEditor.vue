@@ -1,11 +1,8 @@
 <script setup lang="ts">
 import { getSkillWorkflowMentionUrl, type SkillWorkflowMention } from '@n8n/api-types';
-import {
-	N8nMarkdownEditor,
-	type DropdownMenuProps,
-	type N8nMarkdownEditorEmits,
-	type N8nMarkdownEditorProps,
-} from '@n8n/design-system';
+import N8nMarkdownEditor from '@n8n/design-system/components/N8nMarkdownEditor/MarkdownEditor.vue';
+import { type DropdownMenuProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
+import { type N8nMarkdownEditorEmits, type N8nMarkdownEditorProps } from '@n8n/design-system/components/N8nMarkdownEditor/MarkdownEditor.types';
 import { computed, nextTick, ref, shallowRef, useTemplateRef } from 'vue';
 import { useRouter } from 'vue-router';
 

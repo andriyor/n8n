@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import type { InstanceAiPrefillPayload } from '@n8n/api-types';
 import { useLatestFetch } from '@n8n/composables/useLatestFetch';
-import { N8nIcon, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { computed, ref, watch } from 'vue';

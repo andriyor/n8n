@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { usePersonalizedTemplatesStore } from '@/experiments/personalizedTemplates/stores/personalizedTemplates.store';
 import { useI18n } from '@n8n/i18n';
-import { N8nCallout, N8nIcon, N8nLink } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
 
 type SuggestedWorkflow = {
 	id: number;

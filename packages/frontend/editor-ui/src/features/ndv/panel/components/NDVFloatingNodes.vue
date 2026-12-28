@@ -6,7 +6,7 @@ import { computed, onMounted, onBeforeUnmount } from 'vue';
 import NodeIcon from '@/app/components/NodeIcon.vue';
 import { NodeConnectionTypes, type INodeTypeDescription } from 'n8n-workflow';
 
-import { N8nTooltip } from '@n8n/design-system';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 interface Props {
 	rootNode: INodeUi;
 }

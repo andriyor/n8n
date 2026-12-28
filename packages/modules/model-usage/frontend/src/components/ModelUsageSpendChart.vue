@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { ModelUsageDay, ModelUsageRangeQueryDto } from '@n8n/api-types';
-import { N8nCard, N8nText } from '@n8n/design-system';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { Bar } from '@n8n/design-system/charts';
 import { useI18n } from '@n8n/i18n';
 import { useCssVar } from '@vueuse/core';

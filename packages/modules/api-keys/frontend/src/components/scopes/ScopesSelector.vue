@@ -6,19 +6,17 @@ import { CollapsibleRoot, CollapsibleTrigger } from 'reka-ui';
 import { useI18n } from '@n8n/i18n';
 import type { BaseTextKey } from '@n8n/i18n';
 
-import {
-	N8nAnimatedCollapsibleContent,
-	N8nBadge,
-	N8nCheckbox,
-	N8nIcon,
-	N8nIconButton,
-	N8nInput,
-	N8nInputLabel,
-	N8nRadioGroup,
-	N8nRadioGroupItem,
-	N8nTooltip,
-	N8nVisuallyHidden,
-} from '@n8n/design-system';
+import N8nAnimatedCollapsibleContent from '@n8n/design-system/components/N8nAnimatedCollapsibleContent/AnimatedCollapsibleContent.vue';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nRadioGroup from '@n8n/design-system/components/N8nRadioGroup/RadioGroup.vue';
+import N8nRadioGroupItem from '@n8n/design-system/components/N8nRadioGroup/RadioGroupItem.vue';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nVisuallyHidden from '@n8n/design-system/components/N8nVisuallyHidden/VisuallyHidden.vue';
 
 import {
 	DEFAULT_READ_SCOPE_ACTIONS,

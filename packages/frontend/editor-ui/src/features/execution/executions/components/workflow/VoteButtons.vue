@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { AnnotationVote } from 'n8n-workflow';
 
-import { N8nIconButton } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
 defineProps<{
 	vote: AnnotationVote | null;
 }>();

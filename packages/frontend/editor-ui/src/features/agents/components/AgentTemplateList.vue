@@ -1,5 +1,6 @@
 <script lang="ts" setup>
-import { N8nIcon, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { AGENT_TEMPLATES, type AgentTemplate } from '../agentTemplates';
 import AgentPersonalisationIcon from './AgentPersonalisationIcon.vue';

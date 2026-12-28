@@ -7,7 +7,8 @@ import { useRouter } from 'vue-router';
 import { useUIStore } from '@/app/stores/ui.store';
 import { EXPERIMENT_TEMPLATE_RECO_V3_KEY } from '@/app/constants';
 import NodeIcon from '@/app/components/NodeIcon.vue';
-import { N8nCard, N8nText } from '@n8n/design-system';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 const props = defineProps<{
 	template: ITemplatesWorkflowResponse;

@@ -1,6 +1,6 @@
 <script lang="ts">
 import type { BaseTextKey } from '@n8n/i18n';
-import type { IconName } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 
 type EmptyStateConfig = {
 	icon: IconName;
@@ -66,7 +66,7 @@ export function isEmptyStateResourceKey(key: string): key is EmptyStateResourceK
 <script lang="ts" setup>
 import { computed } from 'vue';
 import { useI18n } from '@n8n/i18n';
-import { N8nEmptyState } from '@n8n/design-system';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
 
 const props = withDefaults(
 	defineProps<{

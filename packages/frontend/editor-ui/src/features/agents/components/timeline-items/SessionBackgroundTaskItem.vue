@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import { N8nAiActivityStepButton, N8nIcon, N8nSpinner, N8nText } from '@n8n/design-system';
+import N8nAiActivityStepButton from '@n8n/design-system/components/N8nAiActivityStepButton/AiActivityStepButton.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
 import type { AgentChatResumeDto, AgentJsonConfig } from '@n8n/api-types';
 import { parseApprovalInput } from '@/features/ai/shared/agentsChat/messageMappers';
 import type { ApprovalCardResume } from '@/features/ai/shared/agentsChat/types';

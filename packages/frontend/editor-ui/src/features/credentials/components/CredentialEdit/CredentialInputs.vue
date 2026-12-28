@@ -12,7 +12,10 @@ import { computed, useId } from 'vue';
 import CredentialOptionsInput from './CredentialOptionsInput.vue';
 import { CREDENTIAL_SECRET_INPUT_ATTRS } from '@/features/credentials/credentials.constants';
 
-import { N8nInput, N8nInputLabel, N8nNotice, N8nText } from '@n8n/design-system';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nNotice from '@n8n/design-system/components/N8nNotice';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 type Props = {
 	credentialProperties: INodeProperties[];

@@ -2,12 +2,10 @@
 import { computed, onMounted, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import { useI18n } from '@n8n/i18n';
-import {
-	N8nButton,
-	N8nSettingsLayout,
-	N8nSettingsPageHeader,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import type { TableOptions } from '@n8n/design-system/legacy';
 
 import { useDocumentTitle } from '@n8n/composables/useDocumentTitle';

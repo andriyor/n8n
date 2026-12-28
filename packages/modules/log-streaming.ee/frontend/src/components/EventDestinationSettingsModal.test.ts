@@ -1,7 +1,9 @@
 import { shallowMount, flushPromises } from '@vue/test-utils';
 import { createTestingPinia } from '@pinia/testing';
 import { defineComponent, h, ref } from 'vue';
-import { N8nDialog, N8nInlineTextEdit, N8nMenuItem } from '@n8n/design-system';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nInlineTextEdit from '@n8n/design-system/components/N8nInlineTextEdit';
+import N8nMenuItem from '@n8n/design-system/components/N8nMenuItem';
 import { capabilities, capabilityRegistry, componentRegistry } from '@n8n/frontend-module-sdk';
 import { useRBACStore } from '@n8n/stores/rbac.store';
 import type { INodeCredentials } from 'n8n-workflow';

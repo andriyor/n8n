@@ -2,7 +2,10 @@
 import { computed, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import type { AgentKnowledgeCollectionDto, KnowledgeCollectionDto } from '@n8n/api-types';
-import { N8nButton, N8nEmptyState, N8nIcon, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useToast } from '@n8n/composables/useToast';
 import { useI18n } from '@n8n/i18n';
 import { formatMbOrGb, formatStorageSize } from '@n8n/utils/number/bytes';

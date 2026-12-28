@@ -20,20 +20,18 @@ import { useApiKeysStore } from '../apiKeys.store';
 import { storeToRefs } from 'pinia';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import type { ApiKey } from '@n8n/api-types';
-import type { IUser } from '@n8n/design-system';
-import {
-	N8nCount,
-	N8nEmptyState,
-	N8nButton,
-	N8nExternalLink,
-	N8nIcon,
-	N8nInput,
-	N8nSettingsLayout,
-	N8nSettingsPageHeader,
-	N8nTabs,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import type { IUser } from '@n8n/design-system/types/user';
+import N8nCount from '@n8n/design-system/components/N8nCount';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nExternalLink from '@n8n/design-system/components/N8nExternalLink';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { I18nT } from 'vue-i18n';
 import ApiKeyOwnerFilter from '../components/ApiKeyOwnerFilter.vue';
 

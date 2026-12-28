@@ -15,15 +15,13 @@ import { useSkillTelemetry } from '@/features/settings/context/skills.telemetry'
 import { useSkillScopeDisplay } from '@/features/settings/context/skills.utils';
 import SkillAddedLabel from '@/features/shared/skills/SkillAddedLabel.vue';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
-import {
-	N8nButton,
-	N8nCard,
-	N8nExternalLink,
-	N8nIcon,
-	N8nInput,
-	N8nSelect2,
-	N8nText,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nExternalLink from '@n8n/design-system/components/N8nExternalLink';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 const props = defineProps<{
 	loading?: boolean;

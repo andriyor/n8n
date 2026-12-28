@@ -7,7 +7,7 @@ import type {
 	UpdatePromotionProviderDto,
 } from '@n8n/api-types';
 import { promotionProviderTypeCapabilities } from '@n8n/api-types';
-import type { IconName } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 
 import type { PromotionEnvironmentSummary, PromotionProvider } from './promotionsSettings.api';
 

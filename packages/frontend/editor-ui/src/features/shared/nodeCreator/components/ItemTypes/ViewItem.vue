@@ -2,7 +2,7 @@
 import type { ViewItemProps } from '@/Interface';
 import { NODE_ICON_SIZES } from '@/app/utils/nodeIcon';
 
-import { N8nNodeIcon } from '@n8n/design-system';
+import N8nNodeIcon from '@n8n/design-system/components/N8nNodeIcon';
 import { N8nNodeCreatorNode } from '@n8n/design-system/legacy';
 export interface Props {
 	view: ViewItemProps;

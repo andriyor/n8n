@@ -7,7 +7,8 @@
  * The values stay hidden until every row has finished, so a half-run never reads as a result. Then
  * they fade in, and the decision follows: the parent puts the callout of the verdict in `actions`.
  */
-import { N8nIcon, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 
 import AgentModelPicker from '@/features/agents/components/AgentModelPicker.vue';

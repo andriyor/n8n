@@ -3,15 +3,13 @@ import { computed, ref, watch } from 'vue';
 import { storeToRefs } from 'pinia';
 import { useDebounceFn } from '@vueuse/core';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
-import {
-	N8nActionDropdown,
-	N8nButton,
-	N8nCollapsiblePanel,
-	N8nIcon,
-	N8nInlineTextEdit,
-	N8nInput,
-	N8nText,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCollapsiblePanel from '@n8n/design-system/components/N8nCollapsiblePanel';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInlineTextEdit from '@n8n/design-system/components/N8nInlineTextEdit';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { getParentNodes, mapConnectionsByDestination, NodeConnectionTypes } from 'n8n-workflow';
 
 import { getDebounceTime } from '@n8n/composables/useDebounce';

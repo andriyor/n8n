@@ -5,7 +5,8 @@ import { useRouter } from 'vue-router';
 import type { KnowledgeCollectionAgentDto } from '@n8n/api-types';
 import type { BaseTextKey } from '@n8n/i18n';
 import { useI18n } from '@n8n/i18n';
-import { N8nLink, N8nTooltip } from '@n8n/design-system';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 
 import { AGENT_BUILDER_VIEW } from '@/features/agents/constants';
 

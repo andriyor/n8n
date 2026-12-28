@@ -5,7 +5,10 @@ import type { INodeProperties } from 'n8n-workflow';
 import { useI18n } from '@n8n/i18n';
 import { injectNDVStore } from '@/features/ndv/shared/ndv.store';
 
-import { N8nDialog, N8nDialogBody, N8nInput, N8nInputLabel } from '@n8n/design-system';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
 const props = defineProps<{
 	dialogVisible: boolean;
 	parameter: INodeProperties;

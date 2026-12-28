@@ -1,7 +1,8 @@
 <script lang="ts" setup>
 import type { InstanceAiAttachment, InstanceAiNodesAttachment } from '@n8n/api-types';
 import { useAttachmentPreviews } from '@/features/ai/shared/composables/useAttachmentPreviews';
-import { N8nAttachment, type IconName } from '@n8n/design-system';
+import N8nAttachment from '@n8n/design-system/components/N8nAttachments/Attachment/Attachment.vue';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { computed } from 'vue';
 import { useNodeTypesStore } from '@/app/stores/nodeTypes.store';
 import { useNodeTypesLoad } from '@/app/composables/useNodeTypesLoad';

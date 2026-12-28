@@ -7,7 +7,12 @@ import type {
 	McpServerToolInputSettings,
 	McpServerToolResponse,
 } from '@n8n/api-types';
-import { N8nBadge, N8nCallout, N8nIcon, N8nLink, N8nSpinner, N8nText } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nLoading } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref } from 'vue';

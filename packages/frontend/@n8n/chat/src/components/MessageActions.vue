@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { N8nTooltip, N8nIcon } from '@n8n/design-system';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 
 import { useI18n, useChat, useOptions } from '@n8n/chat/composables';
 import { chatEventBus } from '@n8n/chat/event-buses';

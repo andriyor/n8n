@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { N8nIcon, N8nText } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { getProject } from '@n8n/rest-api-client/api/projects';
 import { useRootStore } from '@n8n/stores/useRootStore';

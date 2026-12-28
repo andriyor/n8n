@@ -1,15 +1,13 @@
 <script lang="ts" setup>
 import { VIEWS } from '@n8n/frontend-constants/views';
 import { formatTimelineTime } from '../../utils/timeline-time';
-import {
-	N8nAiActivityStepButton,
-	N8nAiActivityStepChevron,
-	N8nAiActivityStepResultSection,
-	N8nAnimatedCollapsibleContent,
-	N8nBadge,
-	N8nButton,
-	N8nText,
-} from '@n8n/design-system';
+import N8nAiActivityStepButton from '@n8n/design-system/components/N8nAiActivityStepButton/AiActivityStepButton.vue';
+import N8nAiActivityStepChevron from '@n8n/design-system/components/N8nAiActivityStepChevron/AiActivityStepChevron.vue';
+import N8nAiActivityStepResultSection from '@n8n/design-system/components/N8nAiActivityStepResultSection/AiActivityStepResultSection.vue';
+import N8nAnimatedCollapsibleContent from '@n8n/design-system/components/N8nAnimatedCollapsibleContent/AnimatedCollapsibleContent.vue';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { CollapsibleRoot, CollapsibleTrigger } from 'reka-ui';
 import { computed } from 'vue';

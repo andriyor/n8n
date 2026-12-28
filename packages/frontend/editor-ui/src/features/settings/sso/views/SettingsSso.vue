@@ -7,19 +7,17 @@ import { computed, onMounted, ref, useTemplateRef } from 'vue';
 import { onBeforeRouteLeave, useRouter, type NavigationGuardNext } from 'vue-router';
 import { useRBACStore } from '@n8n/stores/rbac.store';
 import { useSettingsStore } from '@n8n/stores/settings.store';
-import {
-	N8nButton,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nEmptyState,
-	N8nCallout,
-	N8nSelect2,
-	N8nSettingsLayout,
-	N8nSettingsPageHeader,
-	N8nText,
-	type SelectValue,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
 import { VIEWS } from '@n8n/frontend-constants/views';
 import SamlSettingsForm from '../components/SamlSettingsForm.vue';
 import OidcSettingsForm from '../components/OidcSettingsForm.vue';

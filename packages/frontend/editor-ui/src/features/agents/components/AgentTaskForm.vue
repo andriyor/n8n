@@ -6,17 +6,15 @@ import {
 	StrictTimeZoneSchema,
 	type AgentTaskDto,
 } from '@n8n/api-types';
-import {
-	N8nCombobox,
-	N8nFormInput,
-	N8nIcon,
-	N8nInput,
-	N8nMarkdownEditor,
-	N8nSelect2,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
-import type { IValidator, Validatable } from '@n8n/design-system';
+import N8nCombobox from '@n8n/design-system/v2/components/Combobox/Combobox.vue';
+import N8nFormInput from '@n8n/design-system/components/N8nFormInput';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nMarkdownEditor from '@n8n/design-system/components/N8nMarkdownEditor/MarkdownEditor.vue';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import type { IValidator, Validatable } from '@n8n/design-system/types/form';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { useSettingsStore } from '@n8n/stores/settings.store';

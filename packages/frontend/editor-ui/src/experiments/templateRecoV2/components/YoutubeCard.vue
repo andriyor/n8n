@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { usePersonalizedTemplatesV2Store } from '../stores/templateRecoV2.store';
-import { N8nCard, N8nText } from '@n8n/design-system';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 const props = defineProps<{
 	videoId: string;

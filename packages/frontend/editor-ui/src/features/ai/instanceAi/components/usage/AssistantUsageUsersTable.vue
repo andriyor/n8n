@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { ASSISTANT_USAGE_USERS_SORT_OPTIONS, type AssistantUsageUser } from '@n8n/api-types';
-import { N8nText, N8nUserInfo } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nUserInfo from '@n8n/design-system/components/N8nUserInfo';
 import type { TableHeader } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';

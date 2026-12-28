@@ -4,7 +4,8 @@ import NodeSettingsTabs from '@/features/ndv/settings/components/NodeSettingsTab
 import type { INode, INodeTypeDescription } from 'n8n-workflow';
 import type { NodeSettingsTab } from '@/app/types/nodeSettings';
 
-import { N8nInlineTextEdit, N8nText } from '@n8n/design-system';
+import N8nInlineTextEdit from '@n8n/design-system/components/N8nInlineTextEdit';
+import N8nText from '@n8n/design-system/components/N8nText';
 defineProps<{
 	node: INode;
 	readOnly: boolean;

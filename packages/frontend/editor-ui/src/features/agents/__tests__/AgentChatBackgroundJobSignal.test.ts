@@ -1,5 +1,6 @@
 import type { AgentBackgroundJobSignal } from '@n8n/api-types';
-import { N8nAiActivityStep, N8nIcon } from '@n8n/design-system';
+import N8nAiActivityStep from '@n8n/design-system/components/N8nAiActivityStep/AiActivityStep.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import userEvent from '@testing-library/user-event';
 import { mount } from '@vue/test-utils';
 import { describe, expect, it, vi } from 'vitest';

@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { N8nAiActivityStep } from '@n8n/design-system';
+import N8nAiActivityStep from '@n8n/design-system/components/N8nAiActivityStep/AiActivityStep.vue';
 import { computed } from 'vue';
 
 import type { AgentsChatHostEvent } from '@/features/ai/shared/agentsChat/types';

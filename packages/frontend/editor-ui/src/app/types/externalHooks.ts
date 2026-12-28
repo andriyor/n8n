@@ -1,4 +1,4 @@
-import type { N8nInput } from '@n8n/design-system';
+import type N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
 import type {
 	ExecutionError,
 	GenericValue,

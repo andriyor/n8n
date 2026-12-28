@@ -10,7 +10,7 @@ import HighlightedEdge from './HighlightedEdge.vue';
 import Node from '@/features/workflows/canvas/components/elements/nodes/CanvasNode.vue';
 import { useI18n } from '@n8n/i18n';
 import { computed, useCssModule } from 'vue';
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { NodeDiffStatus } from 'n8n-workflow';
 
 const props = defineProps<{

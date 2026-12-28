@@ -15,14 +15,12 @@ import {
 	type McpServerToolResponse,
 	type UpdateMcpServerToolDto,
 } from '@n8n/api-types';
-import {
-	N8nButton,
-	N8nIcon,
-	N8nIconButton,
-	N8nTabs,
-	type IconName,
-	type TabOptions,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
+import { type TabOptions } from '@n8n/design-system/types/tabs';
 import { useI18n } from '@n8n/i18n';
 import { computed, nextTick, ref, shallowRef, watch } from 'vue';
 

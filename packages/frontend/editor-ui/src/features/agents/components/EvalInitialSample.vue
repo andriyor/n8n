@@ -2,7 +2,7 @@
 import ChatBubble from './ChatBubble.vue';
 import AgentAnswerCard from './AgentAnswerCard.vue';
 import AgentEvalToolCalls from './AgentEvalToolCalls.vue';
-import { N8nCallout } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 import type { ToolCall } from '@/features/ai/shared/agentsChat/types';

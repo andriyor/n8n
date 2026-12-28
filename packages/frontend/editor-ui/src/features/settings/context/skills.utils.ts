@@ -7,7 +7,8 @@ import {
 	type SkillScope,
 	type SkillSourceReason,
 } from '@n8n/api-types';
-import type { IconName, SelectOptionBase } from '@n8n/design-system';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
+import type { SelectOptionBase } from '@n8n/design-system/v2/components/Select/Select.types';
 import { type BaseTextKey, useI18n } from '@n8n/i18n';
 
 import { useProjectsStore } from '@/features/collaboration/projects/projects.store';

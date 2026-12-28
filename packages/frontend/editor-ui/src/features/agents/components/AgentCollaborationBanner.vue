@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 
-import { N8nCallout, N8nButton, N8nUserStack } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nUserStack from '@n8n/design-system/components/N8nUserStack';
 import { useI18n } from '@n8n/i18n';
 
 import { useUsersStore } from '@n8n/stores/users.store';

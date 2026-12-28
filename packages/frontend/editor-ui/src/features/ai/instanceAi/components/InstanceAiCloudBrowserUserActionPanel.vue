@@ -3,7 +3,10 @@
  * The bar above the composer while a cloud browser task waits for the user: one row per task,
  * whose button opens the browser tab. A row goes away once the task stops waiting.
  */
-import { N8nButton, N8nIcon, N8nSetupPanel, type SetupPanelItem } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSetupPanel from '@n8n/design-system/components/N8nSetupPanel/SetupPanel.vue';
+import { type SetupPanelItem } from '@n8n/design-system/components/N8nSetupPanel/SetupPanel.types';
 import { useI18n } from '@n8n/i18n';
 import { computed, inject } from 'vue';
 

@@ -40,26 +40,24 @@ import { getDebounceTime } from '@n8n/composables/useDebounce';
 import { ResponseError } from '@n8n/rest-api-client';
 import { isRecord } from '@n8n/utils/is-record';
 import { TELEMETRY_EVENT } from '@n8n/telemetry';
-import {
-	N8nActionDropdown,
-	N8nButton,
-	N8nCallout,
-	N8nCheckbox,
-	N8nCombobox,
-	N8nEnterpriseReadinessBadge,
-	N8nIcon,
-	N8nInput,
-	N8nInputLabel,
-	N8nPopover,
-	N8nSettingsLayout,
-	N8nSelect2,
-	N8nSettingsPageHeader,
-	N8nSwitch,
-	N8nText,
-	N8nTabs,
-	N8nTooltip,
-} from '@n8n/design-system';
-import type { ActionDropdownItem } from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nCombobox from '@n8n/design-system/v2/components/Combobox/Combobox.vue';
+import N8nEnterpriseReadinessBadge from '@n8n/design-system/components/EnterpriseReadinessBadge/EnterpriseReadinessBadge.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
+import N8nInputLabel from '@n8n/design-system/components/N8nInputLabel';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nSettingsPageHeader from '@n8n/design-system/components/N8nSettingsPageHeader/SettingsPageHeader.vue';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTabs from '@n8n/design-system/components/N8nTabs/Tabs.vue';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import type { TableOptions } from '@n8n/design-system/legacy';
 
 import ResourceFiltersDropdown from '@/app/components/forms/ResourceFiltersDropdown.vue';

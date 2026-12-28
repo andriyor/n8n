@@ -1,15 +1,13 @@
 <script lang="ts" setup>
 import ProjectIcon from '@/features/collaboration/projects/components/ProjectIcon.vue';
 import type { InstanceAiHandoffContext, TaskItem } from '@n8n/api-types';
-import {
-	isIconOrEmoji,
-	N8nText,
-	N8nIcon,
-	N8nIconButton,
-	N8nSpinner,
-	N8nTooltip,
-	type IconName,
-} from '@n8n/design-system';
+import { isIconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nSpinner from '@n8n/design-system/components/N8nSpinner';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { convertToDisplayDate } from '@/app/utils/formatters/dateFormatter';
 import { injectAssistantSessionFiles } from '@/features/ai/instanceAi/composables/useAssistantSessionFiles';
 import { sessionFileBaseName, sessionFileIcon } from '@/features/agents/utils/sessionFile';

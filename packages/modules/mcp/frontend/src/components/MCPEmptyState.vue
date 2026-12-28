@@ -1,7 +1,10 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import { N8nButton, N8nEmptyState, N8nIcon, N8nTooltip } from '@n8n/design-system';
-import type { EmptyStateIconCards } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import type { EmptyStateIconCards } from '@n8n/design-system/components/N8nEmptyState/types';
 import { useI18n } from '@n8n/i18n';
 
 import { MCP_CLIENT_LOGO_CYCLE } from '../mcp.clients.catalog';

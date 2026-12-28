@@ -1,6 +1,6 @@
 import { ref, watch, type Ref } from 'vue';
 import { useRouter } from 'vue-router';
-import type { PathItem } from '@n8n/design-system';
+import type { PathItem } from '@n8n/design-system/components/N8nBreadcrumbs/Breadcrumbs.vue';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import { getFolderPath } from '@/features/core/folders/folders.api';

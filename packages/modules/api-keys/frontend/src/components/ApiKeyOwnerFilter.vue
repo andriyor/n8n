@@ -2,8 +2,13 @@
 import { computed, ref, watch } from 'vue';
 
 import { useI18n } from '@n8n/i18n';
-import type { IUser } from '@n8n/design-system';
-import { N8nAvatar, N8nBadge, N8nCheckbox, N8nIcon, N8nPopover, N8nText } from '@n8n/design-system';
+import type { IUser } from '@n8n/design-system/types/user';
+import N8nAvatar from '@n8n/design-system/components/N8nAvatar';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
+import N8nText from '@n8n/design-system/components/N8nText';
 
 import { getApiKeyOwnerDisplayName } from '../apiKeys.utils';
 

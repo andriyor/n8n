@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { N8nCallout, N8nLink } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nLink from '@n8n/design-system/components/N8nLink';
 import { INSTANCE_AI_SETTINGS_VIEW } from '@n8n/frontend-constants/instance-ai';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { useRBACStore } from '@n8n/stores/rbac.store';

@@ -16,7 +16,8 @@ import {
 } from '@/features/ndv/runData/components/ai/utils';
 import { type NodeLogEntry } from '@/features/execution/logs/logs.types';
 
-import { N8nInfoTip, N8nTooltip } from '@n8n/design-system';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 interface RunMeta {
 	startTimeMs: number;
 	executionTimeMs: number;

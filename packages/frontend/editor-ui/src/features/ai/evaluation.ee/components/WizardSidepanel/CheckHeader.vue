@@ -1,6 +1,8 @@
 <script setup lang="ts">
-import { N8nBadge, N8nIcon, N8nText } from '@n8n/design-system';
-import type { IconName } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 
 defineProps<{
 	icon: IconName;

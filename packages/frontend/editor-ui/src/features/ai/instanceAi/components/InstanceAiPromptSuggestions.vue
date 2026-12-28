@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import { N8nIcon } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { useI18n, type BaseTextKey } from '@n8n/i18n';
 import { onClickOutside } from '@vueuse/core';
 import { computed, onMounted, onUnmounted, ref } from 'vue';

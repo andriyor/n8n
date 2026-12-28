@@ -2,7 +2,7 @@ import { i18nInstance } from '@n8n/i18n';
 /* eslint-disable import-x/no-extraneous-dependencies -- test-only patterns */
 import { describe, it, expect, vi } from 'vitest';
 import { mount, type VueWrapper } from '@vue/test-utils';
-import { N8nIcon } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { createRouter, createMemoryHistory, type Router } from 'vue-router';
 import SessionTimelineTable from '../components/SessionTimelineTable.vue';
 import type { TimelineItem } from '../session-timeline.types';

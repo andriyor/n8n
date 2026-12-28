@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import type { TypeUsage } from '@n8n/api-types';
-import { N8nButton, N8nNodeIcon, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nNodeIcon from '@n8n/design-system/components/N8nNodeIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { componentRegistry } from '@n8n/frontend-module-sdk';
 import { useI18n } from '@n8n/i18n';
 import type { INodeTypeDescription } from 'n8n-workflow';

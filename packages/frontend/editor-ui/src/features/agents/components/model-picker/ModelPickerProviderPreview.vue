@@ -5,7 +5,8 @@
  * so the columns, the sorting and the features are the same. The provider confirms
  * the list after the user connects it.
  */
-import { N8nScrollArea, N8nText } from '@n8n/design-system';
+import N8nScrollArea from '@n8n/design-system/components/N8nScrollArea';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 import { computed } from 'vue';
 

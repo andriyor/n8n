@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { OpenTemplateItemProps } from '@/Interface';
 
-import { N8nNodeIcon } from '@n8n/design-system';
+import N8nNodeIcon from '@n8n/design-system/components/N8nNodeIcon';
 import { N8nNodeCreatorNode } from '@n8n/design-system/legacy';
 import NodeIcon from '@/app/components/NodeIcon.vue';
 export interface Props {

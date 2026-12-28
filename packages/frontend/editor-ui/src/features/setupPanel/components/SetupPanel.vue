@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 import { useI18n } from '@n8n/i18n';
-import { N8nSwitch, N8nText } from '@n8n/design-system';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
 import SetupPanelCards from '@/features/setupPanel/components/SetupPanelCards.vue';
 
 defineProps<{ isReadOnly?: boolean }>();

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { type AgentIconOrEmoji } from '@n8n/api-types';
-import { N8nButton, type IconName } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 
 defineProps<{
 	prompts: Array<{ text: string; icon?: AgentIconOrEmoji }>;

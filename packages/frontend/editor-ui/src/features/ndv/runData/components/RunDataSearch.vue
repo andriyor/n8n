@@ -9,7 +9,8 @@ import { useEventListener } from '@vueuse/core';
 import { PopOutWindowKey } from '@n8n/composables/injectionKeys';
 import { type SearchShortcut } from '@/features/workflows/canvas/canvas.types';
 
-import { N8nIcon, N8nInput } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nInput from '@n8n/design-system/components/N8nInput/Input.vue';
 type Props = {
 	modelValue: string;
 	paneType?: NodePanelType;

@@ -2,7 +2,10 @@
 import { computed } from 'vue';
 import { useI18n } from '@n8n/i18n';
 import type { usePinnedData } from '@/app/composables/usePinnedData';
-import { N8nIconButton, N8nLink, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nLink from '@n8n/design-system/components/N8nLink';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 const locale = useI18n();
 
 type Props = {

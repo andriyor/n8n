@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import type { AgentConfigValidationIssue, AgentToolGuardrailKind } from '@n8n/api-types';
 import type { AgentHitlContext } from './agent-hitl.types';
-import { N8nCallout, N8nIcon } from '@n8n/design-system';
-import type { IconName } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import type { IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref } from 'vue';
 import type { INodeTypeDescription } from 'n8n-workflow';

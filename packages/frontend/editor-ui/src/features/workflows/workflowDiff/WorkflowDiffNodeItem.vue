@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { N8nDropdownMenuItem } from '@n8n/design-system';
+import N8nDropdownMenuItem from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenuItem.vue';
 import type { VersionNode } from '@n8n/rest-api-client/api/versions';
 import type { NodeDiffStatus } from 'n8n-workflow';
 import { useId } from 'vue';

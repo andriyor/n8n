@@ -1,6 +1,6 @@
 import { computed } from 'vue';
 import { ROLE } from '@n8n/api-types';
-import type { SelectItem } from '@n8n/design-system';
+import type { SelectItem } from '@n8n/design-system/v2/components/Select/Select.types';
 import { useI18n } from '@n8n/i18n';
 import { useRolesStore } from '@n8n/stores/roles.store';
 

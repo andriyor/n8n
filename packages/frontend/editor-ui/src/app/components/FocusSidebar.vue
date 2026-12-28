@@ -12,7 +12,7 @@ import { useActiveElement, useThrottleFn } from '@vueuse/core';
 import { type CanvasNodeOrGroup } from '@/features/workflows/canvas/canvas.types';
 import { type CanvasMenuAction } from '@/features/workflows/canvas/composables/useCanvasMenuItems';
 import type { ResizeData } from '@/Interface';
-import { N8nResizeWrapper } from '@n8n/design-system';
+import N8nResizeWrapper from '@n8n/design-system/components/N8nResizeWrapper';
 import FocusSidebarTabs from '@/features/setupPanel/components/FocusSidebarTabs.vue';
 import SetupPanel from '@/features/setupPanel/components/SetupPanel.vue';
 import FocusPanel from '@/app/components/FocusPanel.vue';

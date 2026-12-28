@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { N8nBadge, N8nTooltip } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n } from '@n8n/i18n';
 
 const i18n = useI18n();

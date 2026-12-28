@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import type { AgentJsonConfig } from '@n8n/api-types';
-import { N8nIcon, type IconName, type DropdownMenuItemProps } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
+import { type DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { useI18n } from '@n8n/i18n';
 import NodeIcon from '@/app/components/NodeIcon.vue';
 import type { SimplifiedNodeType } from '@/Interface';

@@ -1,5 +1,7 @@
 <script setup lang="ts" generic="T extends LimitDraft">
-import { N8nSettingsRowGroup, N8nSettingsSaveBar, N8nSettingsSection } from '@n8n/design-system';
+import N8nSettingsRowGroup from '@n8n/design-system/components/N8nSettingsRowGroup/SettingsRowGroup.vue';
+import N8nSettingsSaveBar from '@n8n/design-system/components/N8nSettingsSaveBar/SettingsSaveBar.vue';
+import N8nSettingsSection from '@n8n/design-system/components/N8nSettingsSection/SettingsSection.vue';
 import { useI18n } from '@n8n/i18n';
 import isEqual from 'lodash/isEqual';
 import { computed, ref, shallowRef, useTemplateRef, watch } from 'vue';

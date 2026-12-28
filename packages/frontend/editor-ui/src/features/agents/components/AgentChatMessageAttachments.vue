@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { computed, inject, onBeforeUnmount, reactive } from 'vue';
-import { N8nAttachment, N8nAttachmentGroup, N8nIcon } from '@n8n/design-system';
+import N8nAttachment from '@n8n/design-system/components/N8nAttachments/Attachment/Attachment.vue';
+import N8nAttachmentGroup from '@n8n/design-system/components/N8nAttachments/AttachmentGroup/AttachmentGroup.vue';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import { useI18n } from '@n8n/i18n';
 import { useRootStore } from '@n8n/stores/useRootStore';
 import type { ChatMessageAttachment } from '@/features/ai/shared/agentsChat/types';

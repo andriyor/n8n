@@ -1,10 +1,13 @@
 <script lang="ts" setup>
-import type { ActionDropdownItem, ButtonVariant, UserAction } from '@n8n/design-system';
+import type { ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
+import type { ButtonVariant } from '@n8n/design-system/types/button';
+import type { UserAction } from '@n8n/design-system/types/user';
 import { useI18n } from '@n8n/i18n';
 import type { IUser } from 'n8n-workflow';
 import { computed, useTemplateRef } from 'vue';
 
-import { N8nActionDropdown, N8nIconButton } from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
 
 const props = defineProps<{
 	actions: Array<UserAction<IUser>>;

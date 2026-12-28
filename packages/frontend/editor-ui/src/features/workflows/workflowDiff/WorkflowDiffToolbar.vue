@@ -1,5 +1,8 @@
 <script setup lang="ts">
-import { N8nButton, N8nCheckbox, N8nText, N8nIconButton } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
 import { useI18n } from '@n8n/i18n';
 
 defineProps<{

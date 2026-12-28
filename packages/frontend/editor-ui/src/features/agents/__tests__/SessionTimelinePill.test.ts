@@ -1,6 +1,7 @@
 import { enableAutoUnmount, mount } from '@vue/test-utils';
 import { afterEach, describe, expect, it } from 'vitest';
-import { N8nBadge, N8nIcon } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 import SessionTimelinePill from '../components/SessionTimelinePill.vue';
 
 enableAutoUnmount(afterEach);

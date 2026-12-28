@@ -3,7 +3,10 @@ import { useI18n } from '@n8n/i18n';
 import { injectNDVStore } from '@/features/ndv/shared/ndv.store';
 import { computed } from 'vue';
 
-import { N8nIconButton, N8nInputNumber, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInputNumber from '@n8n/design-system/components/N8nInputNumber';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 const i18n = useI18n();
 const ndvStore = injectNDVStore();
 

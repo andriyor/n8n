@@ -4,7 +4,8 @@
  * agent. "Apply suggestion" hands it to the parent, which rewrites the agent's
  * instructions and reruns the check. "Keep as is" only hides the card.
  */
-import { N8nButton, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { useI18n } from '@n8n/i18n';
 
 defineProps<{

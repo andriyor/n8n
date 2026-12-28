@@ -1,6 +1,9 @@
 <script setup lang="ts">
 import type { AgentHitlConfiguration } from '@n8n/api-types';
-import { N8nButton, N8nInputNumber, N8nSwitch, N8nText } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nInputNumber from '@n8n/design-system/components/N8nInputNumber';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { N8nOption, N8nSelect } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
 import { useSettingsStore } from '@n8n/stores/settings.store';

@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue';
-import { N8nBadge, type BadgeSize } from '@n8n/design-system';
+import N8nBadge from '@n8n/design-system/components/N8nBadge';
+import { type BadgeSize } from '@n8n/design-system/components/N8nBadge/Badge.type';
 import { useI18n } from '@n8n/i18n';
 import { useSettingsStore } from '@n8n/stores/settings.store';
 import type { WorkflowEngineType } from 'n8n-workflow';

@@ -1,5 +1,9 @@
 <script setup lang="ts">
-import { N8nCallout, N8nCheckbox, N8nIconButton, N8nInfoTip, N8nLink } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nCheckbox from '@n8n/design-system/v2/components/Checkbox/Checkbox.vue';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nLink from '@n8n/design-system/components/N8nLink';
 import { useI18n } from '@n8n/i18n';
 import { computed, ref, useId } from 'vue';
 import { useSettingsStore } from '@n8n/stores/settings.store';

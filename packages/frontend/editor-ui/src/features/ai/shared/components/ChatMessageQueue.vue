@@ -2,15 +2,13 @@
 import { computed, nextTick, watch } from 'vue';
 import Draggable from 'vuedraggable';
 import ChatCollapsibleContainer from './ChatCollapsibleContainer.vue';
-import {
-	N8nButton,
-	N8nHoverCard,
-	N8nIcon,
-	N8nIconButton,
-	N8nScrollArea,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nHoverCard from '@n8n/design-system/components/N8nHoverCard';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nScrollArea from '@n8n/design-system/components/N8nScrollArea';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { useI18n } from '@n8n/i18n';
 import { chatTokensToPlainText } from '@n8n/utils/chat-tokens';
 import type { ChatMessageQueueSteerAction, ChatMessageQueueItem } from './chatMessageQueue.types';

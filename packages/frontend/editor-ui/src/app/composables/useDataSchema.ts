@@ -12,7 +12,7 @@ import { injectWorkflowDocumentStore } from '@/app/stores/workflowDocument.store
 import { generatePath, getNodeParentExpression } from '@/app/utils/mappingUtils';
 import { isObject } from '@/app/utils/objectUtils';
 import { isObj } from '@/app/utils/typeGuards';
-import { isBinary } from '@n8n/design-system';
+import { isBinary } from '@n8n/design-system/types/binary';
 import { isPresent, shorten } from '@/app/utils/typesUtils';
 import type { JSONSchema7, JSONSchema7Definition, JSONSchema7TypeName } from 'json-schema';
 import merge from 'lodash/merge';
@@ -24,7 +24,7 @@ import {
 	NodeConnectionTypes,
 } from 'n8n-workflow';
 import { ref, toRaw } from 'vue';
-import { type IconName } from '@n8n/design-system';
+import { type IconName } from '@n8n/design-system/components/N8nIcon/icons';
 import { DATA_TYPE_ICON_MAP } from '@/app/constants';
 import { DEFAULT_SETTINGS } from '@/app/constants/workflows';
 

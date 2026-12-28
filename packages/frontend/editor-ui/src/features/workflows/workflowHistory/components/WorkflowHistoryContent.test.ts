@@ -3,7 +3,7 @@ import { defineComponent, h, inject, type Ref } from 'vue';
 import { createPinia, setActivePinia } from 'pinia';
 import { waitFor } from '@testing-library/vue';
 import userEvent from '@testing-library/user-event';
-import type { UserAction } from '@n8n/design-system';
+import type { UserAction } from '@n8n/design-system/types/user';
 import { createComponentRenderer } from '@/__tests__/render';
 import WorkflowHistoryContent from './WorkflowHistoryContent.vue';
 import type { WorkflowHistoryActionTypes } from '@n8n/rest-api-client/api/workflowHistory';

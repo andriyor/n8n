@@ -1,7 +1,8 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 import { CollapsibleRoot, CollapsibleTrigger } from 'reka-ui';
-import { N8nAnimatedCollapsibleContent, N8nButton } from '@n8n/design-system';
+import N8nAnimatedCollapsibleContent from '@n8n/design-system/components/N8nAnimatedCollapsibleContent/AnimatedCollapsibleContent.vue';
+import N8nButton from '@n8n/design-system/components/N8nButton';
 
 defineProps<{
 	/** The question that the hint answers. It is the label of the toggle. */

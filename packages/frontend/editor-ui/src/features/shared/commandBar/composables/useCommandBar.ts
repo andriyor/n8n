@@ -1,7 +1,7 @@
 import { computed, ref, shallowRef, watch, watchEffect } from 'vue';
 import { useRouter, useRoute } from 'vue-router';
 import debounce from 'lodash/debounce';
-import type { CommandBarSection, CommandBarSelectOptions, CommandBarTab } from '@n8n/design-system';
+import type { CommandBarSection, CommandBarSelectOptions, CommandBarTab } from '@n8n/design-system/components/N8nCommandBar/types';
 import { useI18n } from '@n8n/i18n';
 import { useTelemetry } from '@n8n/composables/useTelemetry';
 import { getDebounceTime } from '@n8n/composables/useDebounce';

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue';
-import { N8nItem } from '@n8n/design-system';
+import N8nItem from '@n8n/design-system/components/N8nItem/Item.vue';
 import { useI18n } from '@n8n/i18n';
 import { useUsersStore } from '@n8n/stores/users.store';
 

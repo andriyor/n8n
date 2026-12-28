@@ -1,5 +1,7 @@
 <script setup lang="ts">
-import { N8nIcon, N8nText, N8nTooltip } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { computed } from 'vue';
 import type { AgentTriggerListItemProps } from './AgentTriggerListItem.types';
 

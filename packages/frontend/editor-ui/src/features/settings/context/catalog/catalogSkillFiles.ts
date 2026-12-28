@@ -1,4 +1,4 @@
-import type { TreeBranch } from '@n8n/design-system';
+import type { TreeBranch } from '@n8n/design-system/v2/components/Tree/Tree.types';
 import { parseSkillMarkdown } from '@/features/agents/composables/useAgentSkillImport';
 
 export function fileTree(paths: string[]) {

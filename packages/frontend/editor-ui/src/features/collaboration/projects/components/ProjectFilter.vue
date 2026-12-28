@@ -1,5 +1,5 @@
 <script lang="ts" setup>
-import type { SelectSize } from '@n8n/design-system';
+import type { SelectSize } from '@n8n/design-system/types/select';
 import type { SlotProjectSelection } from '@n8n/frontend-module-sdk';
 import { useI18n } from '@n8n/i18n';
 import { onBeforeMount, ref, watch } from 'vue';

@@ -1,14 +1,12 @@
 <script lang="ts" setup>
 import { computed, ref, watch } from 'vue';
 import { useI18n } from '@n8n/i18n';
-import {
-	N8nButton,
-	N8nDialog,
-	N8nDialogBody,
-	N8nDialogFooter,
-	N8nFormInput,
-} from '@n8n/design-system';
-import type { IValidator } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nDialog from '@n8n/design-system/components/N8nDialog/Dialog.vue';
+import N8nDialogBody from '@n8n/design-system/components/N8nDialog/DialogBody.vue';
+import N8nDialogFooter from '@n8n/design-system/components/N8nDialog/DialogFooter.vue';
+import N8nFormInput from '@n8n/design-system/components/N8nFormInput';
+import type { IValidator } from '@n8n/design-system/types/form';
 import { useUIStore } from '@/app/stores/ui.store';
 import { useFolders } from '../composables/useFolders';
 

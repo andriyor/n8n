@@ -2,13 +2,11 @@
 import { computed, ref } from 'vue';
 import { useI18n } from '@n8n/i18n';
 import { type TableHeader } from '@n8n/design-system/legacy';
-import {
-	N8nEmptyState,
-	N8nActionDropdown,
-	N8nButton,
-	N8nText,
-	N8nTooltip,
-} from '@n8n/design-system';
+import N8nEmptyState from '@n8n/design-system/components/N8nEmptyState';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { N8nDataTableServer, N8nLoading } from '@n8n/design-system/legacy';
 import {
 	type ChatHubLLMProvider,

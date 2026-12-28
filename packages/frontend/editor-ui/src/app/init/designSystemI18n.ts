@@ -1,5 +1,5 @@
 import { locale as designSystemLocale } from '@n8n/design-system';
-import type { N8nLocaleTranslateFn, N8nLocaleTranslateFnOptions } from '@n8n/design-system';
+import type { N8nLocaleTranslateFn, N8nLocaleTranslateFnOptions } from '@n8n/design-system/types/i18n';
 import { i18nInstance, i18nVersion } from '@n8n/i18n';
 import { isRecord } from '@n8n/utils/is-record';
 

@@ -2,7 +2,7 @@
 import { computed, ref } from 'vue';
 import { ROLE, type UsersList } from '@n8n/api-types';
 import { useI18n } from '@n8n/i18n';
-import { N8nLink } from '@n8n/design-system';
+import N8nLink from '@n8n/design-system/components/N8nLink';
 import SettingsUsersProjectsModal from './SettingsUsersProjectsModal.vue';
 
 const props = defineProps<{ data: UsersList['items'][number] }>();

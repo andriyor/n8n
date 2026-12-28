@@ -12,7 +12,7 @@ export type UsageRow = Pick<AssistantUsageUser, MetricKey | 'inputTokens' | 'out
 
 <script setup lang="ts" generic="Row extends UsageRow, SortBy extends string">
 import { onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue';
-import { N8nTooltip } from '@n8n/design-system';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
 import { N8nDataTableServer, type TableHeader, type TableOptions } from '@n8n/design-system/legacy';
 import { useI18n } from '@n8n/i18n';
 import { useToast } from '@n8n/composables/useToast';

@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import { DEFAULT_AGENT_PERSONALISATION, resolveAgentPersonalisation } from '@n8n/api-types';
-import { N8nIconPicker, N8nInlineTextEdit } from '@n8n/design-system';
-import type { IconOrEmoji } from '@n8n/design-system';
+import N8nIconPicker from '@n8n/design-system/components/N8nIconPicker';
+import N8nInlineTextEdit from '@n8n/design-system/components/N8nInlineTextEdit';
+import type { IconOrEmoji } from '@n8n/design-system/utils/iconOrEmoji';
 import { useI18n } from '@n8n/i18n';
 
 import type { AgentJsonConfig } from '../types';

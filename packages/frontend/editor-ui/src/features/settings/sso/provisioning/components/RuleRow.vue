@@ -1,7 +1,9 @@
 <script lang="ts" setup>
 import { computed } from 'vue';
-import { N8nIcon, N8nSelect2, N8nTooltip } from '@n8n/design-system';
-import type { SelectOptionBase, SelectValue } from '@n8n/design-system';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
+import N8nSelect2 from '@n8n/design-system/v2/components/Select/Select.vue';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import type { SelectOptionBase, SelectValue } from '@n8n/design-system/v2/components/Select/Select.types';
 import { useI18n } from '@n8n/i18n';
 import type {
 	RoleMappingRuleResponse,

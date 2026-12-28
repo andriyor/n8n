@@ -3,7 +3,7 @@
  * The line under a provider's name. The model names sit one tone below the provider's
  * name, and the words around them, like "and more", one tone below that.
  */
-import { N8nText } from '@n8n/design-system';
+import N8nText from '@n8n/design-system/components/N8nText';
 import { I18nT } from 'vue-i18n';
 
 import type { ProviderPreviewLine } from './modelPickerPreview';

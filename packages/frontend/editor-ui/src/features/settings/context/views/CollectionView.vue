@@ -6,14 +6,12 @@ import type {
 	KnowledgeStorageLimitMeta,
 } from '@n8n/api-types';
 import { useToast } from '@n8n/composables/useToast';
-import {
-	N8nDropdownMenu,
-	N8nIconButton,
-	N8nInlineTextEdit,
-	N8nSettingsLayout,
-	N8nText,
-} from '@n8n/design-system';
-import type { DropdownMenuItemProps } from '@n8n/design-system';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInlineTextEdit from '@n8n/design-system/components/N8nInlineTextEdit';
+import N8nSettingsLayout from '@n8n/design-system/components/N8nSettingsLayout/SettingsLayout.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { useI18n } from '@n8n/i18n';
 import { formatStorageSize } from '@n8n/utils/number/bytes';
 import { ResponseError } from '@n8n/rest-api-client';

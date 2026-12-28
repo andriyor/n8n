@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { N8nButton, N8nPopover } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nPopover from '@n8n/design-system/components/N8nPopover';
 import { useI18n } from '@n8n/i18n';
 import { useToast } from '@n8n/composables/useToast';
 import { onKeyStroke } from '@vueuse/core';

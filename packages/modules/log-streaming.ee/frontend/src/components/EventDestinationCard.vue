@@ -9,13 +9,11 @@ import type { EventBus } from '@n8n/utils/event-bus';
 import { useI18n } from '@n8n/i18n';
 import { assert } from '@n8n/utils/assert';
 
-import {
-	N8nActionDropdown,
-	N8nCard,
-	N8nSwitch,
-	N8nText,
-	type ActionDropdownItem,
-} from '@n8n/design-system';
+import N8nActionDropdown from '@n8n/design-system/components/N8nActionDropdown';
+import N8nCard from '@n8n/design-system/components/N8nCard';
+import N8nSwitch from '@n8n/design-system/components/N8nSwitch';
+import N8nText from '@n8n/design-system/components/N8nText';
+import { type ActionDropdownItem } from '@n8n/design-system/types/action-dropdown';
 import { useMessage } from '@n8n/design-system/legacy';
 import { MODAL_CONFIRM } from '../logStreaming.constants';
 

@@ -6,16 +6,14 @@ import {
 	type ExecutionLimitPeriodUnit,
 	type ExecutionLimitPolicyDto,
 } from '@n8n/api-types';
-import {
-	N8nIconButton,
-	N8nInfoTip,
-	N8nInputNumber,
-	N8nSegmentControl,
-	N8nSettingsRow,
-	N8nText,
-	N8nTooltip,
-	N8nVisuallyHidden,
-} from '@n8n/design-system';
+import N8nIconButton from '@n8n/design-system/components/N8nIconButton';
+import N8nInfoTip from '@n8n/design-system/components/N8nInfoTip';
+import N8nInputNumber from '@n8n/design-system/components/N8nInputNumber';
+import N8nSegmentControl from '@n8n/design-system/components/N8nSegmentControl';
+import N8nSettingsRow from '@n8n/design-system/components/N8nSettingsRow/SettingsRow.vue';
+import N8nText from '@n8n/design-system/components/N8nText';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import N8nVisuallyHidden from '@n8n/design-system/components/N8nVisuallyHidden/VisuallyHidden.vue';
 import { type BaseTextKey, useI18n } from '@n8n/i18n';
 import clamp from 'lodash/clamp';
 import { computed, ref, useId, useTemplateRef, watch } from 'vue';

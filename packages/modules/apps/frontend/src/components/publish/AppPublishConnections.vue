@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import type { AppPublishPreviewResource } from '@n8n/api-types';
-import { N8nCallout, N8nIcon } from '@n8n/design-system';
+import N8nCallout from '@n8n/design-system/components/N8nCallout';
+import N8nIcon from '@n8n/design-system/components/N8nIcon';
 
 import { BINDING_KINDS } from '../configure/connections/bindingKinds';
 

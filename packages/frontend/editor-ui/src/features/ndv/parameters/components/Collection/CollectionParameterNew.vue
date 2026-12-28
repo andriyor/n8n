@@ -20,16 +20,14 @@ import { useNodeHelpers } from '@/app/composables/useNodeHelpers';
 import { useAiGatewayStore } from '@/app/stores/aiGateway.store';
 import { useI18n } from '@n8n/i18n';
 
-import {
-	N8nButton,
-	N8nCollapsiblePanel,
-	N8nHeaderAction,
-	N8nDropdownMenu,
-	N8nSectionHeader,
-	N8nTooltip,
-	TOOLTIP_DELAY_MS,
-} from '@n8n/design-system';
-import type { DropdownMenuItemProps } from '@n8n/design-system';
+import N8nButton from '@n8n/design-system/components/N8nButton';
+import N8nCollapsiblePanel from '@n8n/design-system/components/N8nCollapsiblePanel';
+import N8nHeaderAction from '@n8n/design-system/components/N8nHeaderAction';
+import N8nDropdownMenu from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.vue';
+import N8nSectionHeader from '@n8n/design-system/components/N8nSectionHeader/SectionHeader.vue';
+import N8nTooltip from '@n8n/design-system/components/N8nTooltip';
+import { TOOLTIP_DELAY_MS } from '@n8n/design-system/constants';
+import type { DropdownMenuItemProps } from '@n8n/design-system/components/N8nDropdownMenu/DropdownMenu.types';
 import { isPresent } from '@/app/utils/typesUtils';
 
 export interface Props {
